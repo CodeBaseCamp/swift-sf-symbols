@@ -17,6 +17,7 @@ public extension SFSymbol {
     case communication
     case connectivity
     case devices
+    case draw
     case editing
     case fitness
     case gaming
@@ -25,6 +26,7 @@ public extension SFSymbol {
     case human
     case indices
     case keyboard
+    case maps
     case maths
     case media
     case multicolour
@@ -63,6 +65,8 @@ public extension SFSymbol.Category {
       return SFSymbol.connectivitySymbols
     case .devices:
       return SFSymbol.devicesSymbols
+    case .draw:
+      return SFSymbol.drawSymbols
     case .editing:
       return SFSymbol.editingSymbols
     case .fitness:
@@ -79,6 +83,8 @@ public extension SFSymbol.Category {
       return SFSymbol.indicesSymbols
     case .keyboard:
       return SFSymbol.keyboardSymbols
+    case .maps:
+      return SFSymbol.mapsSymbols
     case .maths:
       return SFSymbol.mathsSymbols
     case .media:

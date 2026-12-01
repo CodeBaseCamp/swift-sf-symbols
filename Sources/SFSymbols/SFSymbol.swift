@@ -7,6 +7,10 @@
 import Foundation
 
 public enum SFSymbol: String, CaseIterable, Codable, Sendable {
+  case sf_0_circle
+  case sf_0_circle_fill
+  case sf_0_square
+  case sf_0_square_fill
   case sf_00_circle
   case sf_00_circle_fill
   case sf_00_square
@@ -47,112 +51,145 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_09_circle_fill
   case sf_09_square
   case sf_09_square_fill
-  case sf_0_circle
-  case sf_0_circle_fill
-  case sf_0_square
-  case sf_0_square_fill
-  case sf_10_circle
-  case sf_10_circle_fill
-  case sf_10_lane
-  case sf_10_square
-  case sf_10_square_fill
-  case sf_11_circle
-  case sf_11_circle_fill
-  case sf_11_lane
-  case sf_11_square
-  case sf_11_square_fill
-  case sf_123_rectangle
-  case sf_123_rectangle_fill
-  case sf_12_circle
-  case sf_12_circle_fill
-  case sf_12_lane
-  case sf_12_square
-  case sf_12_square_fill
-  case sf_13_circle
-  case sf_13_circle_fill
-  case sf_13_square
-  case sf_13_square_fill
-  case sf_14_circle
-  case sf_14_circle_fill
-  case sf_14_square
-  case sf_14_square_fill
-  case sf_15_circle
-  case sf_15_circle_fill
-  case sf_15_square
-  case sf_15_square_fill
-  case sf_16_circle
-  case sf_16_circle_fill
-  case sf_16_square
-  case sf_16_square_fill
-  case sf_17_circle
-  case sf_17_circle_fill
-  case sf_17_square
-  case sf_17_square_fill
-  case sf_18_circle
-  case sf_18_circle_fill
-  case sf_18_square
-  case sf_18_square_fill
-  case sf_19_circle
-  case sf_19_circle_fill
-  case sf_19_square
-  case sf_19_square_fill
   case sf_1_brakesignal
+  case sf_1_calendar
   case sf_1_circle
   case sf_1_circle_fill
   case sf_1_lane
   case sf_1_magnifyingglass
   case sf_1_square
   case sf_1_square_fill
-  case sf_20_circle
-  case sf_20_circle_fill
-  case sf_20_square
-  case sf_20_square_fill
-  case sf_21_circle
-  case sf_21_circle_fill
-  case sf_21_square
-  case sf_21_square_fill
-  case sf_22_circle
-  case sf_22_circle_fill
-  case sf_22_square
-  case sf_22_square_fill
-  case sf_23_circle
-  case sf_23_circle_fill
-  case sf_23_square
-  case sf_23_square_fill
-  case sf_24_circle
-  case sf_24_circle_fill
-  case sf_24_square
-  case sf_24_square_fill
-  case sf_25_circle
-  case sf_25_circle_fill
-  case sf_25_square
-  case sf_25_square_fill
-  case sf_26_circle
-  case sf_26_circle_fill
-  case sf_26_square
-  case sf_26_square_fill
-  case sf_27_circle
-  case sf_27_circle_fill
-  case sf_27_square
-  case sf_27_square_fill
-  case sf_28_circle
-  case sf_28_circle_fill
-  case sf_28_square
-  case sf_28_square_fill
-  case sf_29_circle
-  case sf_29_circle_fill
-  case sf_29_square
-  case sf_29_square_fill
+  case sf_10_arrow_trianglehead_clockwise
+  case sf_10_arrow_trianglehead_counterclockwise
+  case sf_10_calendar
+  case sf_10_circle
+  case sf_10_circle_fill
+  case sf_10_lane
+  case sf_10_square
+  case sf_10_square_fill
+  case sf_11_calendar
+  case sf_11_circle
+  case sf_11_circle_fill
+  case sf_11_lane
+  case sf_11_square
+  case sf_11_square_fill
+  case sf_12_calendar
+  case sf_12_circle
+  case sf_12_circle_fill
+  case sf_12_lane
+  case sf_12_square
+  case sf_12_square_fill
+  case sf_13_calendar
+  case sf_13_circle
+  case sf_13_circle_fill
+  case sf_13_square
+  case sf_13_square_fill
+  case sf_14_calendar
+  case sf_14_circle
+  case sf_14_circle_fill
+  case sf_14_square
+  case sf_14_square_fill
+  case sf_15_arrow_trianglehead_clockwise
+  case sf_15_arrow_trianglehead_counterclockwise
+  case sf_15_calendar
+  case sf_15_circle
+  case sf_15_circle_fill
+  case sf_15_square
+  case sf_15_square_fill
+  case sf_16_calendar
+  case sf_16_circle
+  case sf_16_circle_fill
+  case sf_16_square
+  case sf_16_square_fill
+  case sf_17_calendar
+  case sf_17_circle
+  case sf_17_circle_fill
+  case sf_17_square
+  case sf_17_square_fill
+  case sf_18_calendar
+  case sf_18_circle
+  case sf_18_circle_fill
+  case sf_18_square
+  case sf_18_square_fill
+  case sf_19_calendar
+  case sf_19_circle
+  case sf_19_circle_fill
+  case sf_19_square
+  case sf_19_square_fill
   case sf_2_brakesignal
+  case sf_2_calendar
   case sf_2_circle
   case sf_2_circle_fill
   case sf_2_lane
   case sf_2_square
   case sf_2_square_fill
+  case sf_20_calendar
+  case sf_20_circle
+  case sf_20_circle_fill
+  case sf_20_square
+  case sf_20_square_fill
+  case sf_21_calendar
+  case sf_21_circle
+  case sf_21_circle_fill
+  case sf_21_square
+  case sf_21_square_fill
+  case sf_22_calendar
+  case sf_22_circle
+  case sf_22_circle_fill
+  case sf_22_square
+  case sf_22_square_fill
+  case sf_23_calendar
+  case sf_23_circle
+  case sf_23_circle_fill
+  case sf_23_square
+  case sf_23_square_fill
+  case sf_24_calendar
+  case sf_24_circle
+  case sf_24_circle_fill
+  case sf_24_square
+  case sf_24_square_fill
+  case sf_25_calendar
+  case sf_25_circle
+  case sf_25_circle_fill
+  case sf_25_square
+  case sf_25_square_fill
+  case sf_26_calendar
+  case sf_26_circle
+  case sf_26_circle_fill
+  case sf_26_square
+  case sf_26_square_fill
+  case sf_27_calendar
+  case sf_27_circle
+  case sf_27_circle_fill
+  case sf_27_square
+  case sf_27_square_fill
+  case sf_28_calendar
+  case sf_28_circle
+  case sf_28_circle_fill
+  case sf_28_square
+  case sf_28_square_fill
+  case sf_29_calendar
+  case sf_29_circle
+  case sf_29_circle_fill
+  case sf_29_square
+  case sf_29_square_fill
+  case sf_2h
+  case sf_2h_circle
+  case sf_2h_circle_fill
+  case sf_3_calendar
+  case sf_3_circle
+  case sf_3_circle_fill
+  case sf_3_lane
+  case sf_3_square
+  case sf_3_square_fill
+  case sf_30_arrow_trianglehead_clockwise
+  case sf_30_arrow_trianglehead_counterclockwise
+  case sf_30_calendar
   case sf_30_circle
   case sf_30_circle_fill
   case sf_30_square
   case sf_30_square_fill
+  case sf_31_calendar
   case sf_31_circle
   case sf_31_circle_fill
   case sf_31_square
@@ -189,11 +226,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_39_circle_fill
   case sf_39_square
   case sf_39_square_fill
-  case sf_3_circle
-  case sf_3_circle_fill
-  case sf_3_lane
-  case sf_3_square
-  case sf_3_square_fill
+  case sf_4_alt_circle
+  case sf_4_alt_circle_fill
+  case sf_4_alt_square
+  case sf_4_alt_square_fill
+  case sf_4_calendar
+  case sf_4_circle
+  case sf_4_circle_fill
+  case sf_4_lane
+  case sf_4_square
+  case sf_4_square_fill
   case sf_40_circle
   case sf_40_circle_fill
   case sf_40_square
@@ -214,6 +256,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_44_circle_fill
   case sf_44_square
   case sf_44_square_fill
+  case sf_45_arrow_trianglehead_clockwise
+  case sf_45_arrow_trianglehead_counterclockwise
   case sf_45_circle
   case sf_45_circle_fill
   case sf_45_square
@@ -234,40 +278,50 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_49_circle_fill
   case sf_49_square
   case sf_49_square_fill
-  case sf_4_alt_circle
-  case sf_4_alt_circle_fill
-  case sf_4_alt_square
-  case sf_4_alt_square_fill
-  case sf_4_circle
-  case sf_4_circle_fill
-  case sf_4_lane
-  case sf_4_square
-  case sf_4_square_fill
+  case sf_4a
+  case sf_4a_circle
+  case sf_4a_circle_fill
+  case sf_4h
+  case sf_4h_circle
+  case sf_4h_circle_fill
   case sf_4k_tv
   case sf_4k_tv_fill
-  case sf_50_circle
-  case sf_50_circle_fill
-  case sf_50_square
-  case sf_50_square_fill
+  case sf_4l
+  case sf_4l_circle
+  case sf_4l_circle_fill
+  case sf_5_arrow_trianglehead_clockwise
+  case sf_5_arrow_trianglehead_counterclockwise
+  case sf_5_calendar
   case sf_5_circle
   case sf_5_circle_fill
   case sf_5_lane
   case sf_5_square
   case sf_5_square_fill
+  case sf_50_circle
+  case sf_50_circle_fill
+  case sf_50_square
+  case sf_50_square_fill
   case sf_6_alt_circle
   case sf_6_alt_circle_fill
   case sf_6_alt_square
   case sf_6_alt_square_fill
+  case sf_6_calendar
   case sf_6_circle
   case sf_6_circle_fill
   case sf_6_lane
   case sf_6_square
   case sf_6_square_fill
+  case sf_60_arrow_trianglehead_clockwise
+  case sf_60_arrow_trianglehead_counterclockwise
+  case sf_7_calendar
   case sf_7_circle
   case sf_7_circle_fill
   case sf_7_lane
   case sf_7_square
   case sf_7_square_fill
+  case sf_75_arrow_trianglehead_clockwise
+  case sf_75_arrow_trianglehead_counterclockwise
+  case sf_8_calendar
   case sf_8_circle
   case sf_8_circle_fill
   case sf_8_lane
@@ -277,47 +331,71 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_9_alt_circle_fill
   case sf_9_alt_square
   case sf_9_alt_square_fill
+  case sf_9_calendar
   case sf_9_circle
   case sf_9_circle_fill
   case sf_9_lane
   case sf_9_square
   case sf_9_square_fill
+  case sf_90_arrow_trianglehead_clockwise
+  case sf_90_arrow_trianglehead_counterclockwise
   case sf_a_circle
   case sf_a_circle_fill
-  case sf_a_magnify
   case sf_a_square
   case sf_a_square_fill
-  case sf_abc
   case sf_abs
   case sf_abs_brakesignal
   case sf_abs_brakesignal_slash
   case sf_abs_circle
   case sf_abs_circle_fill
+  case sf_accessibility
+  case sf_accessibility_badge_arrow_up_right
+  case sf_accessibility_fill
+  case sf_air_car_side
+  case sf_air_car_side_fill
+  case sf_air_conditioner
   case sf_air_conditioner_horizontal
   case sf_air_conditioner_horizontal_fill
+  case sf_air_conditioner_slash
   case sf_air_conditioner_vertical
   case sf_air_conditioner_vertical_fill
+  case sf_air_convertible_side
+  case sf_air_convertible_side_fill
+  case sf_air_pickup_side
+  case sf_air_pickup_side_fill
   case sf_air_purifier
   case sf_air_purifier_fill
+  case sf_air_suv_side
+  case sf_air_suv_side_fill
   case sf_airplane
   case sf_airplane_arrival
   case sf_airplane_circle
   case sf_airplane_circle_fill
+  case sf_airplane_cloud
   case sf_airplane_departure
-  case sf_airplayaudio
-  case sf_airplayaudio_badge_exclamationmark
-  case sf_airplayaudio_circle
-  case sf_airplayaudio_circle_fill
-  case sf_airplayvideo
-  case sf_airplayvideo_badge_exclamationmark
-  case sf_airplayvideo_circle
-  case sf_airplayvideo_circle_fill
+  case sf_airplane_landed
+  case sf_airplane_path_dotted
+  case sf_airplane_ticket_perforated
+  case sf_airplane_ticket_perforated_fill
+  case sf_airplane_up_forward
+  case sf_airplane_up_forward_app
+  case sf_airplane_up_forward_app_fill
+  case sf_airplane_up_right
+  case sf_airplane_up_right_app
+  case sf_airplane_up_right_app_fill
+  case sf_airplaneseat
+  case sf_airplay_audio
+  case sf_airplay_audio_badge_exclamationmark
+  case sf_airplay_audio_circle
+  case sf_airplay_audio_circle_fill
+  case sf_airplay_video
+  case sf_airplay_video_badge_exclamationmark
+  case sf_airplay_video_circle
+  case sf_airplay_video_circle_fill
   case sf_airpod_gen3_left
   case sf_airpod_gen3_right
   case sf_airpod_left
   case sf_airpod_right
-  case sf_airpodpro_left
-  case sf_airpodpro_right
   case sf_airpods
   case sf_airpods_chargingcase
   case sf_airpods_chargingcase_fill
@@ -326,10 +404,33 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_airpods_gen3
   case sf_airpods_gen3_chargingcase_wireless
   case sf_airpods_gen3_chargingcase_wireless_fill
-  case sf_airpodsmax
-  case sf_airpodspro
-  case sf_airpodspro_chargingcase_wireless
-  case sf_airpodspro_chargingcase_wireless_fill
+  case sf_airpods_gen4
+  case sf_airpods_gen4_chargingcase_wireless
+  case sf_airpods_gen4_chargingcase_wireless_fill
+  case sf_airpods_gen4_left
+  case sf_airpods_gen4_right
+  case sf_airpods_max
+  case sf_airpods_pro
+  case sf_airpods_pro_chargingcase_wireless
+  case sf_airpods_pro_chargingcase_wireless_fill
+  case sf_airpods_pro_chargingcase_wireless_radiowaves_left_and_right
+  case sf_airpods_pro_chargingcase_wireless_radiowaves_left_and_right_fill
+  case sf_airpods_pro_gen1
+  case sf_airpods_pro_gen1_chargingcase_wireless
+  case sf_airpods_pro_gen1_chargingcase_wireless_fill
+  case sf_airpods_pro_gen1_chargingcase_wireless_radiowaves_left_and_right
+  case sf_airpods_pro_gen1_chargingcase_wireless_radiowaves_left_and_right_fill
+  case sf_airpods_pro_gen1_left
+  case sf_airpods_pro_gen1_right
+  case sf_airpods_pro_gen3
+  case sf_airpods_pro_gen3_chargingcase_wireless
+  case sf_airpods_pro_gen3_chargingcase_wireless_fill
+  case sf_airpods_pro_gen3_chargingcase_wireless_radiowaves_left_and_right
+  case sf_airpods_pro_gen3_chargingcase_wireless_radiowaves_left_and_right_fill
+  case sf_airpods_pro_gen3_left
+  case sf_airpods_pro_gen3_right
+  case sf_airpods_pro_left
+  case sf_airpods_pro_right
   case sf_airport_express
   case sf_airport_extreme
   case sf_airport_extreme_tower
@@ -338,7 +439,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_airtag_radiowaves_forward
   case sf_airtag_radiowaves_forward_fill
   case sf_alarm
+  case sf_alarm_badge_exclamationmark
+  case sf_alarm_badge_exclamationmark_fill
+  case sf_alarm_badge_minus
+  case sf_alarm_badge_minus_fill
+  case sf_alarm_badge_xmark
+  case sf_alarm_badge_xmark_fill
   case sf_alarm_fill
+  case sf_alarm_slash
+  case sf_alarm_slash_fill
   case sf_alarm_waves_left_and_right
   case sf_alarm_waves_left_and_right_fill
   case sf_align_horizontal_center
@@ -357,6 +466,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_allergens_fill
   case sf_alt
   case sf_alternatingcurrent
+  case sf_american_football
+  case sf_american_football_circle
+  case sf_american_football_circle_fill
+  case sf_american_football_fill
+  case sf_american_football_professional
+  case sf_american_football_professional_circle
+  case sf_american_football_professional_circle_fill
+  case sf_american_football_professional_fill
   case sf_amplifier
   case sf_angle
   case sf_ant
@@ -367,22 +484,85 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_antenna_radiowaves_left_and_right_circle
   case sf_antenna_radiowaves_left_and_right_circle_fill
   case sf_antenna_radiowaves_left_and_right_slash
+  case sf_antenna_radiowaves_left_and_right_slash_circle
+  case sf_antenna_radiowaves_left_and_right_slash_circle_fill
   case sf_app
+  case sf_app_background_dotted
   case sf_app_badge
   case sf_app_badge_checkmark
   case sf_app_badge_checkmark_fill
+  case sf_app_badge_clock
+  case sf_app_badge_clock_fill
   case sf_app_badge_fill
   case sf_app_connected_to_app_below_fill
   case sf_app_dashed
   case sf_app_fill
   case sf_app_gift
   case sf_app_gift_fill
+  case sf_app_grid
+  case sf_app_grid_2x2
+  case sf_app_grid_2x2_and_person_fill
+  case sf_app_grid_2x2_bottom_dashed
+  case sf_app_grid_2x2_bottom_dashed_fill
+  case sf_app_grid_2x2_fill
+  case sf_app_grid_2x2_topleading_dashed
+  case sf_app_grid_2x2_topleading_dashed_fill
+  case sf_app_grid_2x2_topleading_filled
+  case sf_app_grid_2x2_topleft_dashed
+  case sf_app_grid_2x2_topleft_dashed_fill
+  case sf_app_grid_2x2_topleft_filled
+  case sf_app_shadow
+  case sf_app_slash
+  case sf_app_slash_fill
+  case sf_app_specular
+  case sf_app_translucent
   case sf_appclip
+  case sf_append_page
+  case sf_append_page_fill
+  case sf_apple_books_pages
+  case sf_apple_books_pages_fill
+  case sf_apple_classical_pages
+  case sf_apple_classical_pages_fill
+  case sf_apple_haptics_and_exclamationmark_triangle
+  case sf_apple_haptics_and_music_note
+  case sf_apple_haptics_and_music_note_slash
+  case sf_apple_homekit
+  case sf_apple_image_playground
+  case sf_apple_image_playground_fill
+  case sf_apple_intelligence
+  case sf_apple_intelligence_badge_xmark
   case sf_apple_logo
+  case sf_apple_meditate
+  case sf_apple_meditate_circle
+  case sf_apple_meditate_circle_fill
+  case sf_apple_meditate_square_stack
+  case sf_apple_meditate_square_stack_fill
+  case sf_apple_podcasts_pages
+  case sf_apple_podcasts_pages_fill
+  case sf_apple_terminal
+  case sf_apple_terminal_circle
+  case sf_apple_terminal_circle_fill
+  case sf_apple_terminal_fill
+  case sf_apple_terminal_on_rectangle
+  case sf_apple_terminal_on_rectangle_fill
+  case sf_apple_writing_tools
   case sf_applepencil
+  case sf_applepencil_adapter_usb_c
+  case sf_applepencil_adapter_usb_c_fill
+  case sf_applepencil_and_scribble
+  case sf_applepencil_doubletap
+  case sf_applepencil_gen1
+  case sf_applepencil_gen2
+  case sf_applepencil_hover
+  case sf_applepencil_squeeze
+  case sf_applepencil_tip
   case sf_applescript
   case sf_applescript_fill
   case sf_appletv
+  case sf_appletv_badge_checkmark
+  case sf_appletv_badge_checkmark_fill
+  case sf_appletv_badge_exclamationmark
+  case sf_appletv_badge_exclamationmark_fill
   case sf_appletv_fill
   case sf_appletvremote_gen1
   case sf_appletvremote_gen1_fill
@@ -393,19 +573,49 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_appletvremote_gen4
   case sf_appletvremote_gen4_fill
   case sf_applewatch
-  case sf_applewatch_case_inset_filled
+  case sf_applewatch_and_arrow_forward
+  case sf_applewatch_badge_checkmark
+  case sf_applewatch_badge_exclamationmark
+  case sf_applewatch_case_sizes
   case sf_applewatch_radiowaves_left_and_right
   case sf_applewatch_side_right
   case sf_applewatch_slash
   case sf_applewatch_watchface
   case sf_apps_ipad
+  case sf_apps_ipad_badge_checkmark
+  case sf_apps_ipad_badge_exclamationmark
+  case sf_apps_ipad_badge_plus
   case sf_apps_ipad_landscape
+  case sf_apps_ipad_on_rectangle_portrait_dashed
   case sf_apps_iphone
+  case sf_apps_iphone_badge_checkmark
+  case sf_apps_iphone_badge_exclamationmark
   case sf_apps_iphone_badge_plus
+  case sf_apps_iphone_duo
+  case sf_apps_iphone_duo_badge_arrow_trianglehead_2_clockwise_rotate_90
+  case sf_apps_iphone_duo_badge_checkmark
+  case sf_apps_iphone_duo_badge_exclamationmark
+  case sf_apps_iphone_duo_badge_icloud
+  case sf_apps_iphone_duo_badge_paintbrush
+  case sf_apps_iphone_duo_badge_plus
+  case sf_apps_iphone_duo_open_landscape
+  case sf_apps_iphone_duo_open_portrait
+  case sf_apps_iphone_duo_slash
   case sf_apps_iphone_landscape
+  case sf_appwindow_swipe_rectangle
   case sf_aqi_high
   case sf_aqi_low
   case sf_aqi_medium
+  case sf_aqi_medium_gauge_open
+  case sf_arcade_stick
+  case sf_arcade_stick_and_arrow_down
+  case sf_arcade_stick_and_arrow_left
+  case sf_arcade_stick_and_arrow_left_and_arrow_right_outward
+  case sf_arcade_stick_and_arrow_right
+  case sf_arcade_stick_and_arrow_up
+  case sf_arcade_stick_and_arrow_up_and_arrow_down
+  case sf_arcade_stick_console
+  case sf_arcade_stick_console_fill
   case sf_archivebox
   case sf_archivebox_circle
   case sf_archivebox_circle_fill
@@ -416,52 +626,98 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_3_trianglepath
   case sf_arrow_backward
   case sf_arrow_backward_circle
+  case sf_arrow_backward_circle_dotted
   case sf_arrow_backward_circle_fill
   case sf_arrow_backward_square
   case sf_arrow_backward_square_fill
   case sf_arrow_backward_to_line
   case sf_arrow_backward_to_line_circle
   case sf_arrow_backward_to_line_circle_fill
+  case sf_arrow_backward_to_line_compact
+  case sf_arrow_backward_to_line_square
+  case sf_arrow_backward_to_line_square_fill
   case sf_arrow_clockwise
   case sf_arrow_clockwise_circle
   case sf_arrow_clockwise_circle_fill
-  case sf_arrow_clockwise_heart
-  case sf_arrow_clockwise_heart_fill
-  case sf_arrow_clockwise_icloud
-  case sf_arrow_clockwise_icloud_fill
+  case sf_arrow_clockwise_square
+  case sf_arrow_clockwise_square_fill
   case sf_arrow_counterclockwise
   case sf_arrow_counterclockwise_circle
   case sf_arrow_counterclockwise_circle_fill
-  case sf_arrow_counterclockwise_icloud
-  case sf_arrow_counterclockwise_icloud_fill
+  case sf_arrow_counterclockwise_square
+  case sf_arrow_counterclockwise_square_fill
   case sf_arrow_down
   case sf_arrow_down_and_line_horizontal_and_arrow_up
   case sf_arrow_down_app
+  case sf_arrow_down_app_dashed
+  case sf_arrow_down_app_dashed_trianglebadge_exclamationmark
   case sf_arrow_down_app_fill
+  case sf_arrow_down_applewatch
   case sf_arrow_down_backward
+  case sf_arrow_down_backward_and_arrow_up_forward
+  case sf_arrow_down_backward_and_arrow_up_forward_circle
+  case sf_arrow_down_backward_and_arrow_up_forward_circle_fill
+  case sf_arrow_down_backward_and_arrow_up_forward_rectangle
+  case sf_arrow_down_backward_and_arrow_up_forward_rectangle_fill
+  case sf_arrow_down_backward_and_arrow_up_forward_square
+  case sf_arrow_down_backward_and_arrow_up_forward_square_fill
   case sf_arrow_down_backward_circle
+  case sf_arrow_down_backward_circle_dotted
   case sf_arrow_down_backward_circle_fill
   case sf_arrow_down_backward_square
   case sf_arrow_down_backward_square_fill
+  case sf_arrow_down_backward_toptrailing_rectangle
+  case sf_arrow_down_backward_toptrailing_rectangle_fill
   case sf_arrow_down_circle
+  case sf_arrow_down_circle_badge_checkmark
+  case sf_arrow_down_circle_badge_checkmark_fill
+  case sf_arrow_down_circle_badge_clock
+  case sf_arrow_down_circle_badge_clock_fill
+  case sf_arrow_down_circle_badge_pause
+  case sf_arrow_down_circle_badge_pause_fill
+  case sf_arrow_down_circle_badge_xmark
+  case sf_arrow_down_circle_badge_xmark_fill
+  case sf_arrow_down_circle_dotted
   case sf_arrow_down_circle_fill
-  case sf_arrow_down_doc
-  case sf_arrow_down_doc_fill
+  case sf_arrow_down_document
+  case sf_arrow_down_document_fill
   case sf_arrow_down_forward
   case sf_arrow_down_forward_and_arrow_up_backward
   case sf_arrow_down_forward_and_arrow_up_backward_circle
   case sf_arrow_down_forward_and_arrow_up_backward_circle_fill
+  case sf_arrow_down_forward_and_arrow_up_backward_rectangle
+  case sf_arrow_down_forward_and_arrow_up_backward_rectangle_fill
+  case sf_arrow_down_forward_and_arrow_up_backward_square
+  case sf_arrow_down_forward_and_arrow_up_backward_square_fill
   case sf_arrow_down_forward_circle
+  case sf_arrow_down_forward_circle_dotted
   case sf_arrow_down_forward_circle_fill
   case sf_arrow_down_forward_square
   case sf_arrow_down_forward_square_fill
+  case sf_arrow_down_forward_topleading_rectangle
+  case sf_arrow_down_forward_topleading_rectangle_fill
   case sf_arrow_down_heart
   case sf_arrow_down_heart_fill
   case sf_arrow_down_left
+  case sf_arrow_down_left_and_arrow_up_right
+  case sf_arrow_down_left_and_arrow_up_right_circle
+  case sf_arrow_down_left_and_arrow_up_right_circle_fill
+  case sf_arrow_down_left_and_arrow_up_right_rectangle
+  case sf_arrow_down_left_and_arrow_up_right_rectangle_fill
+  case sf_arrow_down_left_and_arrow_up_right_square
+  case sf_arrow_down_left_and_arrow_up_right_square_fill
+  case sf_arrow_down_left_arrow_up_right
+  case sf_arrow_down_left_arrow_up_right_circle
+  case sf_arrow_down_left_arrow_up_right_circle_fill
+  case sf_arrow_down_left_arrow_up_right_square
+  case sf_arrow_down_left_arrow_up_right_square_fill
   case sf_arrow_down_left_circle
+  case sf_arrow_down_left_circle_dotted
   case sf_arrow_down_left_circle_fill
   case sf_arrow_down_left_square
   case sf_arrow_down_left_square_fill
+  case sf_arrow_down_left_topright_rectangle
+  case sf_arrow_down_left_topright_rectangle_fill
   case sf_arrow_down_left_video
   case sf_arrow_down_left_video_fill
   case sf_arrow_down_message
@@ -470,31 +726,44 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_down_right_and_arrow_up_left
   case sf_arrow_down_right_and_arrow_up_left_circle
   case sf_arrow_down_right_and_arrow_up_left_circle_fill
+  case sf_arrow_down_right_and_arrow_up_left_rectangle
+  case sf_arrow_down_right_and_arrow_up_left_rectangle_fill
+  case sf_arrow_down_right_and_arrow_up_left_square
+  case sf_arrow_down_right_and_arrow_up_left_square_fill
   case sf_arrow_down_right_circle
+  case sf_arrow_down_right_circle_dotted
   case sf_arrow_down_right_circle_fill
   case sf_arrow_down_right_square
   case sf_arrow_down_right_square_fill
+  case sf_arrow_down_right_topleft_rectangle
+  case sf_arrow_down_right_topleft_rectangle_fill
   case sf_arrow_down_square
   case sf_arrow_down_square_fill
   case sf_arrow_down_to_line
   case sf_arrow_down_to_line_circle
   case sf_arrow_down_to_line_circle_fill
   case sf_arrow_down_to_line_compact
+  case sf_arrow_down_to_line_square
+  case sf_arrow_down_to_line_square_fill
   case sf_arrow_forward
   case sf_arrow_forward_circle
+  case sf_arrow_forward_circle_dotted
   case sf_arrow_forward_circle_fill
+  case sf_arrow_forward_folder
+  case sf_arrow_forward_folder_fill
   case sf_arrow_forward_square
   case sf_arrow_forward_square_fill
   case sf_arrow_forward_to_line
   case sf_arrow_forward_to_line_circle
   case sf_arrow_forward_to_line_circle_fill
+  case sf_arrow_forward_to_line_compact
+  case sf_arrow_forward_to_line_square
+  case sf_arrow_forward_to_line_square_fill
   case sf_arrow_left
   case sf_arrow_left_and_line_vertical_and_arrow_right
   case sf_arrow_left_and_right
   case sf_arrow_left_and_right_circle
   case sf_arrow_left_and_right_circle_fill
-  case sf_arrow_left_and_right_righttriangle_left_righttriangle_right
-  case sf_arrow_left_and_right_righttriangle_left_righttriangle_right_fill
   case sf_arrow_left_and_right_square
   case sf_arrow_left_and_right_square_fill
   case sf_arrow_left_and_right_text_vertical
@@ -504,6 +773,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_left_arrow_right_square
   case sf_arrow_left_arrow_right_square_fill
   case sf_arrow_left_circle
+  case sf_arrow_left_circle_dotted
   case sf_arrow_left_circle_fill
   case sf_arrow_left_square
   case sf_arrow_left_square_fill
@@ -511,33 +781,60 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_left_to_line_circle
   case sf_arrow_left_to_line_circle_fill
   case sf_arrow_left_to_line_compact
-  case sf_arrow_rectanglepath
+  case sf_arrow_left_to_line_square
+  case sf_arrow_left_to_line_square_fill
   case sf_arrow_right
   case sf_arrow_right_and_line_vertical_and_arrow_left
   case sf_arrow_right_circle
+  case sf_arrow_right_circle_dotted
   case sf_arrow_right_circle_fill
-  case sf_arrow_right_doc_on_clipboard
+  case sf_arrow_right_filled_filter_arrow_right
+  case sf_arrow_right_page_on_clipboard
   case sf_arrow_right_square
   case sf_arrow_right_square_fill
   case sf_arrow_right_to_line
   case sf_arrow_right_to_line_circle
   case sf_arrow_right_to_line_circle_fill
   case sf_arrow_right_to_line_compact
-  case sf_arrow_triangle_2_circlepath
-  case sf_arrow_triangle_2_circlepath_camera
-  case sf_arrow_triangle_2_circlepath_camera_fill
-  case sf_arrow_triangle_2_circlepath_circle
-  case sf_arrow_triangle_2_circlepath_circle_fill
-  case sf_arrow_triangle_2_circlepath_doc_on_clipboard
-  case sf_arrow_triangle_branch
-  case sf_arrow_triangle_capsulepath
-  case sf_arrow_triangle_merge
-  case sf_arrow_triangle_pull
-  case sf_arrow_triangle_swap
-  case sf_arrow_triangle_turn_up_right_circle
-  case sf_arrow_triangle_turn_up_right_circle_fill
-  case sf_arrow_triangle_turn_up_right_diamond
-  case sf_arrow_triangle_turn_up_right_diamond_fill
+  case sf_arrow_right_to_line_square
+  case sf_arrow_right_to_line_square_fill
+  case sf_arrow_trianglehead_2_clockwise
+  case sf_arrow_trianglehead_2_clockwise_rotate_90
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_camera
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_camera_fill
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_circle
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_circle_fill
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_icloud
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_icloud_fill
+  case sf_arrow_trianglehead_2_clockwise_rotate_90_page_on_clipboard
+  case sf_arrow_trianglehead_2_counterclockwise
+  case sf_arrow_trianglehead_2_counterclockwise_rotate_90
+  case sf_arrow_trianglehead_bottomleft_capsulepath_clockwise
+  case sf_arrow_trianglehead_branch
+  case sf_arrow_trianglehead_clockwise
+  case sf_arrow_trianglehead_clockwise_heart
+  case sf_arrow_trianglehead_clockwise_heart_fill
+  case sf_arrow_trianglehead_clockwise_icloud
+  case sf_arrow_trianglehead_clockwise_icloud_fill
+  case sf_arrow_trianglehead_clockwise_rotate_90
+  case sf_arrow_trianglehead_counterclockwise
+  case sf_arrow_trianglehead_counterclockwise_icloud
+  case sf_arrow_trianglehead_counterclockwise_icloud_fill
+  case sf_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_arrow_trianglehead_left_and_right_righttriangle_left_righttriangle_right
+  case sf_arrow_trianglehead_left_and_right_righttriangle_left_righttriangle_right_fill
+  case sf_arrow_trianglehead_merge
+  case sf_arrow_trianglehead_pull
+  case sf_arrow_trianglehead_rectanglepath
+  case sf_arrow_trianglehead_swap
+  case sf_arrow_trianglehead_topright_capsulepath_clockwise
+  case sf_arrow_trianglehead_turn_up_right
+  case sf_arrow_trianglehead_turn_up_right_circle
+  case sf_arrow_trianglehead_turn_up_right_circle_fill
+  case sf_arrow_trianglehead_turn_up_right_diamond
+  case sf_arrow_trianglehead_turn_up_right_diamond_fill
+  case sf_arrow_trianglehead_up_and_down_righttriangle_up_righttriangle_down
+  case sf_arrow_trianglehead_up_and_down_righttriangle_up_righttriangle_down_fill
   case sf_arrow_turn_down_left
   case sf_arrow_turn_down_right
   case sf_arrow_turn_left_down
@@ -554,8 +851,6 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_up_and_down_and_sparkles
   case sf_arrow_up_and_down_circle
   case sf_arrow_up_and_down_circle_fill
-  case sf_arrow_up_and_down_righttriangle_up_righttriangle_down
-  case sf_arrow_up_and_down_righttriangle_up_righttriangle_down_fill
   case sf_arrow_up_and_down_square
   case sf_arrow_up_and_down_square_fill
   case sf_arrow_up_and_down_text_horizontal
@@ -572,7 +867,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_up_backward_and_arrow_down_forward
   case sf_arrow_up_backward_and_arrow_down_forward_circle
   case sf_arrow_up_backward_and_arrow_down_forward_circle_fill
+  case sf_arrow_up_backward_and_arrow_down_forward_rectangle
+  case sf_arrow_up_backward_and_arrow_down_forward_rectangle_fill
+  case sf_arrow_up_backward_and_arrow_down_forward_square
+  case sf_arrow_up_backward_and_arrow_down_forward_square_fill
+  case sf_arrow_up_backward_bottomtrailing_rectangle
+  case sf_arrow_up_backward_bottomtrailing_rectangle_fill
   case sf_arrow_up_backward_circle
+  case sf_arrow_up_backward_circle_dotted
   case sf_arrow_up_backward_circle_fill
   case sf_arrow_up_backward_square
   case sf_arrow_up_backward_square_fill
@@ -580,14 +882,26 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_up_bin_fill
   case sf_arrow_up_circle
   case sf_arrow_up_circle_badge_clock
+  case sf_arrow_up_circle_dotted
   case sf_arrow_up_circle_fill
-  case sf_arrow_up_doc
-  case sf_arrow_up_doc_fill
-  case sf_arrow_up_doc_on_clipboard
+  case sf_arrow_up_document
+  case sf_arrow_up_document_fill
+  case sf_arrow_up_folder
+  case sf_arrow_up_folder_fill
   case sf_arrow_up_forward
+  case sf_arrow_up_forward_and_arrow_down_backward
+  case sf_arrow_up_forward_and_arrow_down_backward_circle
+  case sf_arrow_up_forward_and_arrow_down_backward_circle_fill
+  case sf_arrow_up_forward_and_arrow_down_backward_rectangle
+  case sf_arrow_up_forward_and_arrow_down_backward_rectangle_fill
+  case sf_arrow_up_forward_and_arrow_down_backward_square
+  case sf_arrow_up_forward_and_arrow_down_backward_square_fill
   case sf_arrow_up_forward_app
   case sf_arrow_up_forward_app_fill
+  case sf_arrow_up_forward_bottomleading_rectangle
+  case sf_arrow_up_forward_bottomleading_rectangle_fill
   case sf_arrow_up_forward_circle
+  case sf_arrow_up_forward_circle_dotted
   case sf_arrow_up_forward_circle_fill
   case sf_arrow_up_forward_square
   case sf_arrow_up_forward_square_fill
@@ -597,18 +911,39 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_up_left_and_arrow_down_right
   case sf_arrow_up_left_and_arrow_down_right_circle
   case sf_arrow_up_left_and_arrow_down_right_circle_fill
+  case sf_arrow_up_left_and_arrow_down_right_rectangle
+  case sf_arrow_up_left_and_arrow_down_right_rectangle_fill
+  case sf_arrow_up_left_and_arrow_down_right_square
+  case sf_arrow_up_left_and_arrow_down_right_square_fill
   case sf_arrow_up_left_and_down_right_and_arrow_up_right_and_down_left
   case sf_arrow_up_left_and_down_right_magnifyingglass
+  case sf_arrow_up_left_arrow_down_right
+  case sf_arrow_up_left_arrow_down_right_circle
+  case sf_arrow_up_left_arrow_down_right_circle_fill
+  case sf_arrow_up_left_arrow_down_right_square
+  case sf_arrow_up_left_arrow_down_right_square_fill
+  case sf_arrow_up_left_bottomright_rectangle
+  case sf_arrow_up_left_bottomright_rectangle_fill
   case sf_arrow_up_left_circle
+  case sf_arrow_up_left_circle_dotted
   case sf_arrow_up_left_circle_fill
   case sf_arrow_up_left_square
   case sf_arrow_up_left_square_fill
   case sf_arrow_up_message
   case sf_arrow_up_message_fill
+  case sf_arrow_up_page_on_clipboard
   case sf_arrow_up_right
+  case sf_arrow_up_right_and_arrow_down_left
+  case sf_arrow_up_right_and_arrow_down_left_circle
+  case sf_arrow_up_right_and_arrow_down_left_circle_fill
   case sf_arrow_up_right_and_arrow_down_left_rectangle
   case sf_arrow_up_right_and_arrow_down_left_rectangle_fill
+  case sf_arrow_up_right_and_arrow_down_left_square
+  case sf_arrow_up_right_and_arrow_down_left_square_fill
+  case sf_arrow_up_right_bottomleft_rectangle
+  case sf_arrow_up_right_bottomleft_rectangle_fill
   case sf_arrow_up_right_circle
+  case sf_arrow_up_right_circle_dotted
   case sf_arrow_up_right_circle_fill
   case sf_arrow_up_right_square
   case sf_arrow_up_right_square_fill
@@ -620,6 +955,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_up_to_line_circle
   case sf_arrow_up_to_line_circle_fill
   case sf_arrow_up_to_line_compact
+  case sf_arrow_up_to_line_square
+  case sf_arrow_up_to_line_square_fill
+  case sf_arrow_up_trash
+  case sf_arrow_up_trash_fill
   case sf_arrow_uturn_backward
   case sf_arrow_uturn_backward_circle
   case sf_arrow_uturn_backward_circle_badge_ellipsis
@@ -652,17 +991,37 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrow_uturn_up_circle_fill
   case sf_arrow_uturn_up_square
   case sf_arrow_uturn_up_square_fill
+  case sf_arrowkeys
+  case sf_arrowkeys_down_filled
+  case sf_arrowkeys_fill
+  case sf_arrowkeys_left_filled
+  case sf_arrowkeys_right_filled
+  case sf_arrowkeys_up_filled
   case sf_arrowshape_backward
+  case sf_arrowshape_backward_circle
+  case sf_arrowshape_backward_circle_fill
   case sf_arrowshape_backward_fill
   case sf_arrowshape_bounce_forward
   case sf_arrowshape_bounce_forward_fill
   case sf_arrowshape_bounce_right
   case sf_arrowshape_bounce_right_fill
+  case sf_arrowshape_down
+  case sf_arrowshape_down_circle
+  case sf_arrowshape_down_circle_fill
+  case sf_arrowshape_down_fill
   case sf_arrowshape_forward
+  case sf_arrowshape_forward_circle
+  case sf_arrowshape_forward_circle_fill
   case sf_arrowshape_forward_fill
   case sf_arrowshape_left
+  case sf_arrowshape_left_arrowshape_right
+  case sf_arrowshape_left_arrowshape_right_fill
+  case sf_arrowshape_left_circle
+  case sf_arrowshape_left_circle_fill
   case sf_arrowshape_left_fill
   case sf_arrowshape_right
+  case sf_arrowshape_right_circle
+  case sf_arrowshape_right_circle_fill
   case sf_arrowshape_right_fill
   case sf_arrowshape_turn_up_backward
   case sf_arrowshape_turn_up_backward_2
@@ -690,6 +1049,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrowshape_turn_up_right_circle
   case sf_arrowshape_turn_up_right_circle_fill
   case sf_arrowshape_turn_up_right_fill
+  case sf_arrowshape_up
+  case sf_arrowshape_up_circle
+  case sf_arrowshape_up_circle_fill
+  case sf_arrowshape_up_fill
   case sf_arrowshape_zigzag_forward
   case sf_arrowshape_zigzag_forward_fill
   case sf_arrowshape_zigzag_right
@@ -698,9 +1061,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrowtriangle_backward_circle
   case sf_arrowtriangle_backward_circle_fill
   case sf_arrowtriangle_backward_fill
+  case sf_arrowtriangle_backward_inset_filled_leadingthird_rectangle
+  case sf_arrowtriangle_backward_leadingside_rectangle
   case sf_arrowtriangle_backward_square
   case sf_arrowtriangle_backward_square_fill
   case sf_arrowtriangle_down
+  case sf_arrowtriangle_down_2
+  case sf_arrowtriangle_down_2_fill
   case sf_arrowtriangle_down_circle
   case sf_arrowtriangle_down_circle_fill
   case sf_arrowtriangle_down_fill
@@ -710,14 +1077,18 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrowtriangle_forward_circle
   case sf_arrowtriangle_forward_circle_fill
   case sf_arrowtriangle_forward_fill
+  case sf_arrowtriangle_forward_inset_filled_trailingthird_rectangle
   case sf_arrowtriangle_forward_square
   case sf_arrowtriangle_forward_square_fill
+  case sf_arrowtriangle_forward_trailingside_rectangle
   case sf_arrowtriangle_left
   case sf_arrowtriangle_left_and_line_vertical_and_arrowtriangle_right
   case sf_arrowtriangle_left_and_line_vertical_and_arrowtriangle_right_fill
   case sf_arrowtriangle_left_circle
   case sf_arrowtriangle_left_circle_fill
   case sf_arrowtriangle_left_fill
+  case sf_arrowtriangle_left_inset_filled_leftthird_rectangle
+  case sf_arrowtriangle_left_leftside_rectangle
   case sf_arrowtriangle_left_square
   case sf_arrowtriangle_left_square_fill
   case sf_arrowtriangle_right
@@ -726,9 +1097,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_arrowtriangle_right_circle
   case sf_arrowtriangle_right_circle_fill
   case sf_arrowtriangle_right_fill
+  case sf_arrowtriangle_right_inset_filled_rightthird_rectangle
+  case sf_arrowtriangle_right_rightside_rectangle
   case sf_arrowtriangle_right_square
   case sf_arrowtriangle_right_square_fill
   case sf_arrowtriangle_up
+  case sf_arrowtriangle_up_2
+  case sf_arrowtriangle_up_2_fill
+  case sf_arrowtriangle_up_arrowtriangle_down_window_left
+  case sf_arrowtriangle_up_arrowtriangle_down_window_right
   case sf_arrowtriangle_up_circle
   case sf_arrowtriangle_up_circle_fill
   case sf_arrowtriangle_up_fill
@@ -745,25 +1122,54 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_at_circle
   case sf_at_circle_fill
   case sf_atom
+  case sf_audio_jack_mono
+  case sf_audio_jack_stereo
+  case sf_australian_football
+  case sf_australian_football_circle
+  case sf_australian_football_circle_fill
+  case sf_australian_football_fill
+  case sf_australiandollarsign
+  case sf_australiandollarsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_australiandollarsign_building_classical
+  case sf_australiandollarsign_building_classical_fill
+  case sf_australiandollarsign_circle
+  case sf_australiandollarsign_circle_fill
+  case sf_australiandollarsign_gauge_chart_lefthalf_righthalf
+  case sf_australiandollarsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_australiandollarsign_ring
+  case sf_australiandollarsign_ring_dashed
+  case sf_australiandollarsign_square
+  case sf_australiandollarsign_square_fill
   case sf_australsign
+  case sf_australsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_australsign_building_classical
+  case sf_australsign_building_classical_fill
   case sf_australsign_circle
   case sf_australsign_circle_fill
+  case sf_australsign_gauge_chart_lefthalf_righthalf
+  case sf_australsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_australsign_ring
+  case sf_australsign_ring_dashed
   case sf_australsign_square
   case sf_australsign_square_fill
-  case sf_auto_brakesignal
-  case sf_auto_headlight_high_beam
-  case sf_auto_headlight_high_beam_fill
-  case sf_auto_headlight_low_beam
-  case sf_auto_headlight_low_beam_fill
+  case sf_automatic_brakesignal
+  case sf_automatic_headlight_high_beam
+  case sf_automatic_headlight_high_beam_fill
+  case sf_automatic_headlight_low_beam
+  case sf_automatic_headlight_low_beam_fill
   case sf_autostartstop
   case sf_autostartstop_slash
   case sf_autostartstop_trianglebadge_exclamationmark
   case sf_av_remote
   case sf_av_remote_fill
-  case sf_axel_2
-  case sf_axel_2_front_and_rear_engaged
-  case sf_axel_2_front_engaged
-  case sf_axel_2_rear_engaged
+  case sf_axle_2
+  case sf_axle_2_driveshaft_disengaged
+  case sf_axle_2_front_and_rear_engaged
+  case sf_axle_2_front_disengaged
+  case sf_axle_2_front_engaged
+  case sf_axle_2_rear_disengaged
+  case sf_axle_2_rear_engaged
+  case sf_axle_2_rear_lock
   case sf_b_circle
   case sf_b_circle_fill
   case sf_b_square
@@ -772,7 +1178,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_backpack_circle
   case sf_backpack_circle_fill
   case sf_backpack_fill
+  case sf_backpack_sensor_tag_radiowaves_left_and_right
+  case sf_backpack_sensor_tag_radiowaves_left_and_right_fill
   case sf_backward
+  case sf_backward_bubble
+  case sf_backward_bubble_fill
   case sf_backward_circle
   case sf_backward_circle_fill
   case sf_backward_end
@@ -797,8 +1207,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bag_fill_badge_plus
   case sf_bag_fill_badge_questionmark
   case sf_bahtsign
+  case sf_bahtsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_bahtsign_building_classical
+  case sf_bahtsign_building_classical_fill
   case sf_bahtsign_circle
   case sf_bahtsign_circle_fill
+  case sf_bahtsign_gauge_chart_lefthalf_righthalf
+  case sf_bahtsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_bahtsign_ring
+  case sf_bahtsign_ring_dashed
   case sf_bahtsign_square
   case sf_bahtsign_square_fill
   case sf_balloon
@@ -812,10 +1229,12 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_barcode
   case sf_barcode_viewfinder
   case sf_barometer
+  case sf_base_unit
   case sf_baseball
   case sf_baseball_circle
   case sf_baseball_circle_fill
   case sf_baseball_diamond_bases
+  case sf_baseball_diamond_bases_outs_indicator
   case sf_baseball_fill
   case sf_basket
   case sf_basket_fill
@@ -825,52 +1244,86 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_basketball_fill
   case sf_bathtub
   case sf_bathtub_fill
-  case sf_battery_0
-  case sf_battery_100
-  case sf_battery_100_bolt
-  case sf_battery_100_circle
-  case sf_battery_100_circle_fill
-  case sf_battery_25
-  case sf_battery_50
-  case sf_battery_75
+  case sf_battery_0percent
+  case sf_battery_100percent
+  case sf_battery_100percent_bolt
+  case sf_battery_100percent_circle
+  case sf_battery_100percent_circle_fill
+  case sf_battery_25percent
+  case sf_battery_50percent
+  case sf_battery_75percent
   case sf_batteryblock
   case sf_batteryblock_fill
   case sf_batteryblock_slash
   case sf_batteryblock_slash_fill
+  case sf_batteryblock_stack
+  case sf_batteryblock_stack_badge_snowflake
+  case sf_batteryblock_stack_badge_snowflake_fill
+  case sf_batteryblock_stack_fill
+  case sf_batteryblock_stack_trianglebadge_exclamationmark
+  case sf_batteryblock_stack_trianglebadge_exclamationmark_fill
   case sf_beach_umbrella
   case sf_beach_umbrella_fill
   case sf_beats_earphones
-  case sf_beats_fit_pro
-  case sf_beats_fit_pro_chargingcase
-  case sf_beats_fit_pro_chargingcase_fill
-  case sf_beats_fit_pro_left
-  case sf_beats_fit_pro_right
+  case sf_beats_fitpro
+  case sf_beats_fitpro_chargingcase
+  case sf_beats_fitpro_chargingcase_fill
+  case sf_beats_fitpro_left
+  case sf_beats_fitpro_right
   case sf_beats_headphones
+  case sf_beats_pill
+  case sf_beats_pill_fill
   case sf_beats_powerbeats
+  case sf_beats_powerbeats_left
+  case sf_beats_powerbeats_pro
+  case sf_beats_powerbeats_pro_2
+  case sf_beats_powerbeats_pro_2_chargingcase
+  case sf_beats_powerbeats_pro_2_chargingcase_fill
+  case sf_beats_powerbeats_pro_2_left
+  case sf_beats_powerbeats_pro_2_right
+  case sf_beats_powerbeats_pro_chargingcase
+  case sf_beats_powerbeats_pro_chargingcase_fill
+  case sf_beats_powerbeats_pro_left
+  case sf_beats_powerbeats_pro_right
+  case sf_beats_powerbeats_right
   case sf_beats_powerbeats3
-  case sf_beats_powerbeatspro
-  case sf_beats_powerbeatspro_chargingcase
-  case sf_beats_powerbeatspro_chargingcase_fill
-  case sf_beats_powerbeatspro_left
-  case sf_beats_powerbeatspro_right
-  case sf_beats_studiobud_left
-  case sf_beats_studiobud_right
+  case sf_beats_powerbeats3_left
+  case sf_beats_powerbeats3_right
+  case sf_beats_solobuds
+  case sf_beats_solobuds_chargingcase
+  case sf_beats_solobuds_chargingcase_fill
+  case sf_beats_solobuds_left
+  case sf_beats_solobuds_right
+  case sf_beats_studio_pro
   case sf_beats_studiobuds
   case sf_beats_studiobuds_chargingcase
   case sf_beats_studiobuds_chargingcase_fill
+  case sf_beats_studiobuds_left
+  case sf_beats_studiobuds_plus
+  case sf_beats_studiobuds_plus_chargingcase
+  case sf_beats_studiobuds_plus_chargingcase_fill
+  case sf_beats_studiobuds_plus_left
+  case sf_beats_studiobuds_plus_right
+  case sf_beats_studiobuds_right
   case sf_bed_double
+  case sf_bed_double_badge_checkmark
+  case sf_bed_double_badge_checkmark_fill
   case sf_bed_double_circle
   case sf_bed_double_circle_fill
   case sf_bed_double_fill
   case sf_bell
-  case sf_bell_and_waveform
-  case sf_bell_and_waveform_fill
   case sf_bell_and_waves_left_and_right
   case sf_bell_and_waves_left_and_right_fill
   case sf_bell_badge
   case sf_bell_badge_circle
   case sf_bell_badge_circle_fill
   case sf_bell_badge_fill
+  case sf_bell_badge_slash
+  case sf_bell_badge_slash_fill
+  case sf_bell_badge_waveform
+  case sf_bell_badge_waveform_fill
+  case sf_bell_badge_waveform_slash
+  case sf_bell_badge_waveform_slash_fill
   case sf_bell_circle
   case sf_bell_circle_fill
   case sf_bell_fill
@@ -880,32 +1333,54 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bell_slash_fill
   case sf_bell_square
   case sf_bell_square_fill
+  case sf_beziercurve
   case sf_bicycle
   case sf_bicycle_circle
   case sf_bicycle_circle_fill
+  case sf_bicycle_sensor_tag_radiowaves_left_and_right
+  case sf_bicycle_sensor_tag_radiowaves_left_and_right_fill
   case sf_binoculars
+  case sf_binoculars_circle
+  case sf_binoculars_circle_fill
   case sf_binoculars_fill
   case sf_bird
+  case sf_bird_circle
+  case sf_bird_circle_fill
   case sf_bird_fill
   case sf_birthday_cake
   case sf_birthday_cake_fill
   case sf_bitcoinsign
+  case sf_bitcoinsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_bitcoinsign_building_classical
+  case sf_bitcoinsign_building_classical_fill
   case sf_bitcoinsign_circle
   case sf_bitcoinsign_circle_fill
+  case sf_bitcoinsign_gauge_chart_lefthalf_righthalf
+  case sf_bitcoinsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_bitcoinsign_ring
+  case sf_bitcoinsign_ring_dashed
   case sf_bitcoinsign_square
   case sf_bitcoinsign_square_fill
   case sf_blinds_horizontal_closed
   case sf_blinds_horizontal_open
   case sf_blinds_vertical_closed
   case sf_blinds_vertical_open
+  case sf_blood_pressure_cuff
+  case sf_blood_pressure_cuff_badge_gauge_with_needle
+  case sf_blood_pressure_cuff_badge_gauge_with_needle_fill
+  case sf_blood_pressure_cuff_fill
   case sf_bold
   case sf_bold_italic_underline
   case sf_bold_underline
   case sf_bolt
-  case sf_bolt_badge_a
-  case sf_bolt_badge_a_fill
+  case sf_bolt_badge_automatic
+  case sf_bolt_badge_automatic_fill
+  case sf_bolt_badge_checkmark
+  case sf_bolt_badge_checkmark_fill
   case sf_bolt_badge_clock
   case sf_bolt_badge_clock_fill
+  case sf_bolt_badge_xmark
+  case sf_bolt_badge_xmark_fill
   case sf_bolt_batteryblock
   case sf_bolt_batteryblock_fill
   case sf_bolt_brakesignal
@@ -924,6 +1399,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bolt_horizontal_fill
   case sf_bolt_horizontal_icloud
   case sf_bolt_horizontal_icloud_fill
+  case sf_bolt_house
+  case sf_bolt_house_fill
   case sf_bolt_ring_closed
   case sf_bolt_shield
   case sf_bolt_shield_fill
@@ -937,6 +1414,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bolt_trianglebadge_exclamationmark_fill
   case sf_bonjour
   case sf_book
+  case sf_book_and_wrench
+  case sf_book_and_wrench_fill
+  case sf_book_badge_plus
+  case sf_book_badge_plus_fill
   case sf_book_circle
   case sf_book_circle_fill
   case sf_book_closed
@@ -944,6 +1425,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_book_closed_circle_fill
   case sf_book_closed_fill
   case sf_book_fill
+  case sf_book_pages
+  case sf_book_pages_fill
   case sf_bookmark
   case sf_bookmark_circle
   case sf_bookmark_circle_fill
@@ -952,32 +1435,53 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bookmark_slash_fill
   case sf_bookmark_square
   case sf_bookmark_square_fill
+  case sf_bookmark_text_page
+  case sf_bookmark_text_page_fill
   case sf_books_vertical
   case sf_books_vertical_circle
   case sf_books_vertical_circle_fill
   case sf_books_vertical_fill
-  case sf_box_truck
-  case sf_box_truck_badge_clock
-  case sf_box_truck_badge_clock_fill
-  case sf_box_truck_fill
   case sf_brain
+  case sf_brain_fill
+  case sf_brain_filled_head_profile
   case sf_brain_head_profile
+  case sf_brain_head_profile_fill
   case sf_brakesignal
   case sf_brakesignal_dashed
   case sf_brazilianrealsign
+  case sf_brazilianrealsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_brazilianrealsign_building_classical
+  case sf_brazilianrealsign_building_classical_fill
   case sf_brazilianrealsign_circle
   case sf_brazilianrealsign_circle_fill
+  case sf_brazilianrealsign_gauge_chart_lefthalf_righthalf
+  case sf_brazilianrealsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_brazilianrealsign_ring
+  case sf_brazilianrealsign_ring_dashed
   case sf_brazilianrealsign_square
   case sf_brazilianrealsign_square_fill
   case sf_briefcase
   case sf_briefcase_circle
   case sf_briefcase_circle_fill
   case sf_briefcase_fill
+  case sf_briefcase_sensor_tag_radiowaves_left_and_right
+  case sf_briefcase_sensor_tag_radiowaves_left_and_right_fill
+  case sf_bubble
+  case sf_bubble_and_pencil
+  case sf_bubble_circle
+  case sf_bubble_circle_fill
+  case sf_bubble_fill
   case sf_bubble_left
   case sf_bubble_left_and_bubble_right
   case sf_bubble_left_and_bubble_right_fill
   case sf_bubble_left_and_exclamationmark_bubble_right
   case sf_bubble_left_and_exclamationmark_bubble_right_fill
+  case sf_bubble_left_and_heart_bubble_right
+  case sf_bubble_left_and_heart_bubble_right_badge
+  case sf_bubble_left_and_heart_bubble_right_badge_fill
+  case sf_bubble_left_and_heart_bubble_right_fill
+  case sf_bubble_left_and_text_bubble_right
+  case sf_bubble_left_and_text_bubble_right_fill
   case sf_bubble_left_circle
   case sf_bubble_left_circle_fill
   case sf_bubble_left_fill
@@ -996,10 +1500,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_building_2_crop_circle
   case sf_building_2_crop_circle_fill
   case sf_building_2_fill
-  case sf_building_columns
-  case sf_building_columns_circle
+  case sf_building_classical_columns
+  case sf_building_classical_columns_circle
+  case sf_building_classical_columns_fill
   case sf_building_columns_circle_fill
-  case sf_building_columns_fill
   case sf_building_fill
   case sf_burn
   case sf_burst
@@ -1008,41 +1512,91 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_bus_doubledecker
   case sf_bus_doubledecker_fill
   case sf_bus_fill
+  case sf_button_angledbottom_horizontal_left
+  case sf_button_angledbottom_horizontal_left_fill
+  case sf_button_angledbottom_horizontal_right
+  case sf_button_angledbottom_horizontal_right_fill
+  case sf_button_angledtop_vertical_left
+  case sf_button_angledtop_vertical_left_fill
+  case sf_button_angledtop_vertical_right
+  case sf_button_angledtop_vertical_right_fill
+  case sf_button_horizontal
+  case sf_button_horizontal_fill
+  case sf_button_horizontal_top
+  case sf_button_horizontal_top_fill
+  case sf_button_horizontal_top_press
+  case sf_button_horizontal_top_press_fill
   case sf_button_programmable
   case sf_button_programmable_square
   case sf_button_programmable_square_fill
+  case sf_button_roundedbottom_horizontal
+  case sf_button_roundedbottom_horizontal_fill
+  case sf_button_roundedtop_horizontal
+  case sf_button_roundedtop_horizontal_fill
+  case sf_button_vertical_left
+  case sf_button_vertical_left_fill
+  case sf_button_vertical_left_press
+  case sf_button_vertical_left_press_fill
+  case sf_button_vertical_right
+  case sf_button_vertical_right_fill
+  case sf_button_vertical_right_press
+  case sf_button_vertical_right_press_fill
   case sf_c_circle
   case sf_c_circle_fill
   case sf_c_square
   case sf_c_square_fill
   case sf_cabinet
   case sf_cabinet_fill
+  case sf_cable_coaxial
   case sf_cable_connector
   case sf_cable_connector_horizontal
+  case sf_cable_connector_slash
+  case sf_cable_connector_video
   case sf_cablecar
   case sf_cablecar_fill
   case sf_calendar
+  case sf_calendar_and_person
+  case sf_calendar_badge
+  case sf_calendar_badge_checkmark
   case sf_calendar_badge_clock
   case sf_calendar_badge_exclamationmark
+  case sf_calendar_badge_lock
   case sf_calendar_badge_minus
   case sf_calendar_badge_plus
   case sf_calendar_circle
   case sf_calendar_circle_fill
+  case sf_calendar_day
+  case sf_calendar_day_and_person
   case sf_calendar_day_timeline_leading
+  case sf_calendar_day_timeline_leading_circle
+  case sf_calendar_day_timeline_leading_circle_fill
   case sf_calendar_day_timeline_left
+  case sf_calendar_day_timeline_left_circle
+  case sf_calendar_day_timeline_left_circle_fill
   case sf_calendar_day_timeline_right
+  case sf_calendar_day_timeline_right_circle
+  case sf_calendar_day_timeline_right_circle_fill
   case sf_calendar_day_timeline_trailing
+  case sf_calendar_day_timeline_trailing_circle
+  case sf_calendar_day_timeline_trailing_circle_fill
   case sf_camera
   case sf_camera_aperture
+  case sf_camera_aperture_closed
+  case sf_camera_aperture_open
+  case sf_camera_badge_clock
+  case sf_camera_badge_clock_fill
   case sf_camera_badge_ellipsis
+  case sf_camera_badge_ellipsis_fill
   case sf_camera_circle
   case sf_camera_circle_fill
   case sf_camera_fill
-  case sf_camera_fill_badge_ellipsis
   case sf_camera_filters
   case sf_camera_macro
   case sf_camera_macro_circle
   case sf_camera_macro_circle_fill
+  case sf_camera_macro_slash
+  case sf_camera_macro_slash_circle
+  case sf_camera_macro_slash_circle_fill
   case sf_camera_metering_center_weighted
   case sf_camera_metering_center_weighted_average
   case sf_camera_metering_matrix
@@ -1053,21 +1607,30 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_camera_metering_unknown
   case sf_camera_on_rectangle
   case sf_camera_on_rectangle_fill
+  case sf_camera_sensor_tag_radiowaves_left_and_right
+  case sf_camera_sensor_tag_radiowaves_left_and_right_fill
   case sf_camera_shutter_button
   case sf_camera_shutter_button_fill
   case sf_camera_viewfinder
+  case sf_camera_viewfinder_badge_automatic
   case sf_candybarphone
   case sf_capslock
   case sf_capslock_fill
   case sf_capsule
   case sf_capsule_bottomhalf_filled
   case sf_capsule_fill
-  case sf_capsule_inset_filled
   case sf_capsule_lefthalf_filled
+  case sf_capsule_long
+  case sf_capsule_long_fill
+  case sf_capsule_on_capsule
+  case sf_capsule_on_capsule_fill
+  case sf_capsule_on_rectangle
+  case sf_capsule_on_rectangle_fill
+  case sf_capsule_on_rectangle_liquid_glass
+  case sf_capsule_on_rectangle_liquid_glass_fill
   case sf_capsule_portrait
   case sf_capsule_portrait_bottomhalf_filled
   case sf_capsule_portrait_fill
-  case sf_capsule_portrait_inset_filled
   case sf_capsule_portrait_lefthalf_filled
   case sf_capsule_portrait_righthalf_filled
   case sf_capsule_portrait_tophalf_filled
@@ -1078,19 +1641,46 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_car
   case sf_car_2
   case sf_car_2_fill
+  case sf_car_badge_gearshape
+  case sf_car_badge_gearshape_fill
+  case sf_car_card
+  case sf_car_card_fill
   case sf_car_circle
   case sf_car_circle_fill
   case sf_car_ferry
   case sf_car_ferry_fill
   case sf_car_fill
+  case sf_car_front_waves_down
+  case sf_car_front_waves_down_fill
+  case sf_car_front_waves_left_and_right_and_up
+  case sf_car_front_waves_left_and_right_and_up_fill
   case sf_car_front_waves_up
   case sf_car_front_waves_up_fill
   case sf_car_rear
+  case sf_car_rear_and_collision_road_lane
+  case sf_car_rear_and_collision_road_lane_slash
   case sf_car_rear_and_tire_marks
+  case sf_car_rear_and_tire_marks_off
   case sf_car_rear_and_tire_marks_slash
   case sf_car_rear_fill
+  case sf_car_rear_hazardsign
+  case sf_car_rear_hazardsign_fill
   case sf_car_rear_road_lane
   case sf_car_rear_road_lane_dashed
+  case sf_car_rear_road_lane_dashed_arrowtriangle_2_outward
+  case sf_car_rear_road_lane_distance_1
+  case sf_car_rear_road_lane_distance_1_and_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_car_rear_road_lane_distance_2
+  case sf_car_rear_road_lane_distance_2_and_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_car_rear_road_lane_distance_3
+  case sf_car_rear_road_lane_distance_3_and_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_car_rear_road_lane_distance_4
+  case sf_car_rear_road_lane_distance_4_and_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_car_rear_road_lane_distance_5
+  case sf_car_rear_road_lane_distance_5_and_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_car_rear_road_lane_off
+  case sf_car_rear_road_lane_wave_up
+  case sf_car_rear_tilt_road_lanes_curved_right
   case sf_car_rear_waves_up
   case sf_car_rear_waves_up_fill
   case sf_car_side
@@ -1100,6 +1690,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_car_side_air_fresh_fill
   case sf_car_side_and_exclamationmark
   case sf_car_side_and_exclamationmark_fill
+  case sf_car_side_arrow_left_and_right
+  case sf_car_side_arrow_left_and_right_fill
   case sf_car_side_arrowtriangle_down
   case sf_car_side_arrowtriangle_down_fill
   case sf_car_side_arrowtriangle_up
@@ -1108,9 +1700,48 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_car_side_arrowtriangle_up_fill
   case sf_car_side_fill
   case sf_car_side_front_open
+  case sf_car_side_front_open_crop
+  case sf_car_side_front_open_crop_fill
   case sf_car_side_front_open_fill
+  case sf_car_side_hill_descent_control
+  case sf_car_side_hill_descent_control_fill
+  case sf_car_side_hill_down
+  case sf_car_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle
+  case sf_car_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle_fill
+  case sf_car_side_hill_down_fill
+  case sf_car_side_hill_up
+  case sf_car_side_hill_up_fill
+  case sf_car_side_lock
+  case sf_car_side_lock_fill
+  case sf_car_side_lock_open
+  case sf_car_side_lock_open_fill
+  case sf_car_side_rear_and_collision_and_car_side_front
+  case sf_car_side_rear_and_collision_and_car_side_front_and_arrow_forward
+  case sf_car_side_rear_and_collision_and_car_side_front_and_steeringwheel
+  case sf_car_side_rear_and_collision_and_car_side_front_slash
+  case sf_car_side_rear_and_exclamationmark_and_car_side_front
+  case sf_car_side_rear_and_exclamationmark_and_car_side_front_off
+  case sf_car_side_rear_and_wave_3_and_car_side_front
+  case sf_car_side_rear_crop_trunk_partition
+  case sf_car_side_rear_crop_trunk_partition_fill
   case sf_car_side_rear_open
+  case sf_car_side_rear_open_crop
+  case sf_car_side_rear_open_crop_fill
   case sf_car_side_rear_open_fill
+  case sf_car_side_rear_tow_hitch
+  case sf_car_side_rear_tow_hitch_fill
+  case sf_car_side_roof_cargo_carrier
+  case sf_car_side_roof_cargo_carrier_fill
+  case sf_car_side_roof_cargo_carrier_slash
+  case sf_car_side_roof_cargo_carrier_slash_fill
+  case sf_car_top_arrowtriangle_front_left
+  case sf_car_top_arrowtriangle_front_left_fill
+  case sf_car_top_arrowtriangle_front_right
+  case sf_car_top_arrowtriangle_front_right_fill
+  case sf_car_top_arrowtriangle_rear_left
+  case sf_car_top_arrowtriangle_rear_left_fill
+  case sf_car_top_arrowtriangle_rear_right
+  case sf_car_top_arrowtriangle_rear_right_fill
   case sf_car_top_door_front_left_and_front_right_and_rear_left_and_rear_right_open
   case sf_car_top_door_front_left_and_front_right_and_rear_left_and_rear_right_open_fill
   case sf_car_top_door_front_left_and_front_right_and_rear_left_open
@@ -1141,14 +1772,28 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_car_top_door_rear_left_open_fill
   case sf_car_top_door_rear_right_open
   case sf_car_top_door_rear_right_open_fill
+  case sf_car_top_door_sliding_left_open
+  case sf_car_top_door_sliding_left_open_fill
+  case sf_car_top_door_sliding_right_open
+  case sf_car_top_door_sliding_right_open_fill
+  case sf_car_top_front_radiowaves_front_left_and_front_and_front_right
+  case sf_car_top_front_radiowaves_front_left_and_front_and_front_right_fill
   case sf_car_top_lane_dashed_arrowtriangle_inward
   case sf_car_top_lane_dashed_arrowtriangle_inward_fill
   case sf_car_top_lane_dashed_badge_steeringwheel
   case sf_car_top_lane_dashed_badge_steeringwheel_fill
   case sf_car_top_lane_dashed_departure_left
   case sf_car_top_lane_dashed_departure_left_fill
+  case sf_car_top_lane_dashed_departure_left_slash
+  case sf_car_top_lane_dashed_departure_left_slash_fill
   case sf_car_top_lane_dashed_departure_right
   case sf_car_top_lane_dashed_departure_right_fill
+  case sf_car_top_lane_dashed_departure_right_slash
+  case sf_car_top_lane_dashed_departure_right_slash_fill
+  case sf_car_top_radiowaves_2_front_left_front_front_right
+  case sf_car_top_radiowaves_2_front_left_front_front_right_fill
+  case sf_car_top_radiowaves_2_rear_left_rear_rear_right
+  case sf_car_top_radiowaves_2_rear_left_rear_rear_right_fill
   case sf_car_top_radiowaves_front
   case sf_car_top_radiowaves_front_fill
   case sf_car_top_radiowaves_rear
@@ -1156,16 +1801,84 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_car_top_radiowaves_rear_left
   case sf_car_top_radiowaves_rear_left_and_rear_right
   case sf_car_top_radiowaves_rear_left_and_rear_right_fill
+  case sf_car_top_radiowaves_rear_left_car_top_front
+  case sf_car_top_radiowaves_rear_left_car_top_front_fill
   case sf_car_top_radiowaves_rear_left_fill
   case sf_car_top_radiowaves_rear_right
+  case sf_car_top_radiowaves_rear_right_badge_exclamationmark
+  case sf_car_top_radiowaves_rear_right_badge_exclamationmark_fill
+  case sf_car_top_radiowaves_rear_right_badge_xmark
+  case sf_car_top_radiowaves_rear_right_badge_xmark_fill
+  case sf_car_top_radiowaves_rear_right_car_top_front
+  case sf_car_top_radiowaves_rear_right_car_top_front_fill
   case sf_car_top_radiowaves_rear_right_fill
+  case sf_car_top_rear_radiowaves_rear_left_and_rear_and_rear_right
+  case sf_car_top_rear_radiowaves_rear_left_and_rear_and_rear_right_fill
+  case sf_car_top_video_rear_left
+  case sf_car_top_video_rear_left_fill
+  case sf_car_top_video_rear_right
+  case sf_car_top_video_rear_right_fill
+  case sf_car_window_left
+  case sf_car_window_left_badge_exclamationmark
+  case sf_car_window_left_badge_lock
+  case sf_car_window_left_badge_xmark
+  case sf_car_window_left_exclamationmark
+  case sf_car_window_left_xmark
+  case sf_car_window_right
+  case sf_car_window_right_badge_exclamationmark
+  case sf_car_window_right_badge_lock
+  case sf_car_window_right_badge_xmark
+  case sf_car_window_right_exclamationmark
+  case sf_car_window_right_xmark
   case sf_carbon_dioxide_cloud
   case sf_carbon_dioxide_cloud_fill
   case sf_carbon_monoxide_cloud
   case sf_carbon_monoxide_cloud_fill
   case sf_carrot
   case sf_carrot_fill
+  case sf_carseat_left
+  case sf_carseat_left_1
+  case sf_carseat_left_1_fill
+  case sf_carseat_left_2
+  case sf_carseat_left_2_fill
+  case sf_carseat_left_3
+  case sf_carseat_left_3_fill
+  case sf_carseat_left_and_heat_waves
+  case sf_carseat_left_and_heat_waves_fill
+  case sf_carseat_left_backrest_up_and_down
+  case sf_carseat_left_backrest_up_and_down_fill
+  case sf_carseat_left_fan
+  case sf_carseat_left_fan_fill
+  case sf_carseat_left_fill
+  case sf_carseat_left_forward_and_backward
+  case sf_carseat_left_forward_and_backward_fill
+  case sf_carseat_left_massage
+  case sf_carseat_left_massage_fill
+  case sf_carseat_left_up_and_down
+  case sf_carseat_left_up_and_down_fill
+  case sf_carseat_right
+  case sf_carseat_right_1
+  case sf_carseat_right_1_fill
+  case sf_carseat_right_2
+  case sf_carseat_right_2_fill
+  case sf_carseat_right_3
+  case sf_carseat_right_3_fill
+  case sf_carseat_right_and_heat_waves
+  case sf_carseat_right_and_heat_waves_fill
+  case sf_carseat_right_backrest_up_and_down
+  case sf_carseat_right_backrest_up_and_down_fill
+  case sf_carseat_right_fan
+  case sf_carseat_right_fan_fill
+  case sf_carseat_right_fill
+  case sf_carseat_right_forward_and_backward
+  case sf_carseat_right_forward_and_backward_fill
+  case sf_carseat_right_massage
+  case sf_carseat_right_massage_fill
+  case sf_carseat_right_up_and_down
+  case sf_carseat_right_up_and_down_fill
   case sf_cart
+  case sf_cart_badge_clock
+  case sf_cart_badge_clock_fill
   case sf_cart_badge_minus
   case sf_cart_badge_plus
   case sf_cart_badge_questionmark
@@ -1177,15 +1890,36 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_cart_fill_badge_questionmark
   case sf_case
   case sf_case_fill
+  case sf_cat
+  case sf_cat_circle
+  case sf_cat_circle_fill
+  case sf_cat_fill
   case sf_cedisign
+  case sf_cedisign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_cedisign_building_classical
+  case sf_cedisign_building_classical_fill
   case sf_cedisign_circle
   case sf_cedisign_circle_fill
+  case sf_cedisign_gauge_chart_lefthalf_righthalf
+  case sf_cedisign_gauge_chart_leftthird_topthird_rightthird
+  case sf_cedisign_ring
+  case sf_cedisign_ring_dashed
   case sf_cedisign_square
   case sf_cedisign_square_fill
   case sf_cellularbars
+  case sf_cellularbars_circle
+  case sf_cellularbars_circle_fill
+  case sf_cellularbars_short_cellularbars
   case sf_centsign
+  case sf_centsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_centsign_building_classical
+  case sf_centsign_building_classical_fill
   case sf_centsign_circle
   case sf_centsign_circle_fill
+  case sf_centsign_gauge_chart_lefthalf_righthalf
+  case sf_centsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_centsign_ring
+  case sf_centsign_ring_dashed
   case sf_centsign_square
   case sf_centsign_square_fill
   case sf_chair
@@ -1199,16 +1933,29 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_character_book_closed_fill
   case sf_character_bubble
   case sf_character_bubble_fill
+  case sf_character_circle
+  case sf_character_circle_fill
   case sf_character_cursor_ibeam
   case sf_character_duployan
+  case sf_character_magnify
   case sf_character_phonetic
+  case sf_character_square
+  case sf_character_square_fill
   case sf_character_sutton
+  case sf_character_text_justify
   case sf_character_textbox
+  case sf_character_textbox_badge_sparkles
+  case sf_characters_lowercase
+  case sf_characters_uppercase
   case sf_chart_bar
-  case sf_chart_bar_doc_horizontal
-  case sf_chart_bar_doc_horizontal_fill
   case sf_chart_bar_fill
+  case sf_chart_bar_horizontal_page
+  case sf_chart_bar_horizontal_page_fill
   case sf_chart_bar_xaxis
+  case sf_chart_bar_xaxis_ascending
+  case sf_chart_bar_xaxis_ascending_badge_clock
+  case sf_chart_bar_xaxis_descending
+  case sf_chart_bar_yaxis
   case sf_chart_dots_scatter
   case sf_chart_line_downtrend_xyaxis
   case sf_chart_line_downtrend_xyaxis_circle
@@ -1216,27 +1963,39 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_chart_line_flattrend_xyaxis
   case sf_chart_line_flattrend_xyaxis_circle
   case sf_chart_line_flattrend_xyaxis_circle_fill
+  case sf_chart_line_text_clipboard
+  case sf_chart_line_text_clipboard_fill
   case sf_chart_line_uptrend_xyaxis
   case sf_chart_line_uptrend_xyaxis_circle
   case sf_chart_line_uptrend_xyaxis_circle_fill
   case sf_chart_pie
   case sf_chart_pie_fill
+  case sf_chart_stackedarea
   case sf_chart_xyaxis_line
-  case sf_checkerboard_rectangle
-  case sf_checkerboard_shield
   case sf_checklist
   case sf_checklist_checked
   case sf_checklist_unchecked
   case sf_checkmark
+  case sf_checkmark_app
+  case sf_checkmark_app_fill
+  case sf_checkmark_applewatch
+  case sf_checkmark_arrow_trianglehead_clockwise
+  case sf_checkmark_arrow_trianglehead_counterclockwise
   case sf_checkmark_bubble
   case sf_checkmark_bubble_fill
   case sf_checkmark_circle
+  case sf_checkmark_circle_badge_airplane
+  case sf_checkmark_circle_badge_airplane_fill
+  case sf_checkmark_circle_badge_plus
+  case sf_checkmark_circle_badge_plus_fill
   case sf_checkmark_circle_badge_questionmark
   case sf_checkmark_circle_badge_questionmark_fill
   case sf_checkmark_circle_badge_xmark
   case sf_checkmark_circle_badge_xmark_fill
+  case sf_checkmark_circle_dotted
   case sf_checkmark_circle_fill
   case sf_checkmark_circle_trianglebadge_exclamationmark
+  case sf_checkmark_circle_trianglebadge_exclamationmark_fill
   case sf_checkmark_diamond
   case sf_checkmark_diamond_fill
   case sf_checkmark_icloud
@@ -1247,37 +2006,56 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_checkmark_rectangle_fill
   case sf_checkmark_rectangle_portrait
   case sf_checkmark_rectangle_portrait_fill
+  case sf_checkmark_rectangle_stack
+  case sf_checkmark_rectangle_stack_fill
   case sf_checkmark_seal
   case sf_checkmark_seal_fill
+  case sf_checkmark_seal_text_page
+  case sf_checkmark_seal_text_page_fill
   case sf_checkmark_shield
   case sf_checkmark_shield_fill
   case sf_checkmark_square
   case sf_checkmark_square_fill
   case sf_chevron_backward
   case sf_chevron_backward_2
+  case sf_chevron_backward_chevron_backward_dotted
   case sf_chevron_backward_circle
   case sf_chevron_backward_circle_fill
   case sf_chevron_backward_square
   case sf_chevron_backward_square_fill
   case sf_chevron_backward_to_line
+  case sf_chevron_compact_backward
   case sf_chevron_compact_down
+  case sf_chevron_compact_forward
   case sf_chevron_compact_left
+  case sf_chevron_compact_left_chevron_compact_right
   case sf_chevron_compact_right
   case sf_chevron_compact_up
+  case sf_chevron_compact_up_chevron_compact_down
+  case sf_chevron_compact_up_chevron_compact_right_chevron_compact_down_chevron_compact_left
   case sf_chevron_down
+  case sf_chevron_down_2
   case sf_chevron_down_circle
   case sf_chevron_down_circle_fill
+  case sf_chevron_down_dotted_2
+  case sf_chevron_down_forward_2
+  case sf_chevron_down_forward_dotted_2
+  case sf_chevron_down_right_2
+  case sf_chevron_down_right_dotted_2
   case sf_chevron_down_square
   case sf_chevron_down_square_fill
   case sf_chevron_forward
   case sf_chevron_forward_2
   case sf_chevron_forward_circle
   case sf_chevron_forward_circle_fill
+  case sf_chevron_forward_dotted_chevron_forward
   case sf_chevron_forward_square
   case sf_chevron_forward_square_fill
   case sf_chevron_forward_to_line
   case sf_chevron_left
   case sf_chevron_left_2
+  case sf_chevron_left_chevron_left_dotted
+  case sf_chevron_left_chevron_right
   case sf_chevron_left_circle
   case sf_chevron_left_circle_fill
   case sf_chevron_left_forwardslash_chevron_right
@@ -1288,26 +2066,71 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_chevron_right_2
   case sf_chevron_right_circle
   case sf_chevron_right_circle_fill
+  case sf_chevron_right_dotted_chevron_right
   case sf_chevron_right_square
   case sf_chevron_right_square_fill
   case sf_chevron_right_to_line
   case sf_chevron_up
+  case sf_chevron_up_2
   case sf_chevron_up_chevron_down
+  case sf_chevron_up_chevron_down_square
+  case sf_chevron_up_chevron_down_square_fill
+  case sf_chevron_up_chevron_right_chevron_down_chevron_left
   case sf_chevron_up_circle
   case sf_chevron_up_circle_fill
+  case sf_chevron_up_dotted_2
+  case sf_chevron_up_forward_2
+  case sf_chevron_up_forward_dotted_2
+  case sf_chevron_up_right_2
+  case sf_chevron_up_right_dotted_2
   case sf_chevron_up_square
   case sf_chevron_up_square_fill
+  case sf_chineseyuanrenminbisign
+  case sf_chineseyuanrenminbisign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_chineseyuanrenminbisign_building_classical
+  case sf_chineseyuanrenminbisign_building_classical_fill
+  case sf_chineseyuanrenminbisign_circle
+  case sf_chineseyuanrenminbisign_circle_fill
+  case sf_chineseyuanrenminbisign_gauge_chart_lefthalf_righthalf
+  case sf_chineseyuanrenminbisign_gauge_chart_leftthird_topthird_rightthird
+  case sf_chineseyuanrenminbisign_ring
+  case sf_chineseyuanrenminbisign_ring_dashed
+  case sf_chineseyuanrenminbisign_square
+  case sf_chineseyuanrenminbisign_square_fill
   case sf_circle
   case sf_circle_and_line_horizontal
   case sf_circle_and_line_horizontal_fill
+  case sf_circle_badge_checkmark
+  case sf_circle_badge_checkmark_fill
+  case sf_circle_badge_exclamationmark
+  case sf_circle_badge_exclamationmark_fill
+  case sf_circle_badge_minus
+  case sf_circle_badge_minus_fill
+  case sf_circle_badge_plus
+  case sf_circle_badge_plus_fill
+  case sf_circle_badge_questionmark
+  case sf_circle_badge_questionmark_fill
+  case sf_circle_badge_xmark
+  case sf_circle_badge_xmark_fill
   case sf_circle_bottomhalf_filled
+  case sf_circle_bottomhalf_filled_inverse
+  case sf_circle_bottomrighthalf_pattern_checkered
   case sf_circle_circle
   case sf_circle_circle_fill
   case sf_circle_dashed
-  case sf_circle_dashed_inset_filled
   case sf_circle_dashed_rectangle
   case sf_circle_dotted
+  case sf_circle_dotted_and_circle
+  case sf_circle_dotted_and_line_horizontal
+  case sf_circle_dotted_circle
+  case sf_circle_dotted_circle_fill
   case sf_circle_fill
+  case sf_circle_filled_ipad
+  case sf_circle_filled_ipad_fill
+  case sf_circle_filled_ipad_landscape
+  case sf_circle_filled_ipad_landscape_fill
+  case sf_circle_filled_iphone
+  case sf_circle_filled_iphone_fill
   case sf_circle_filled_pattern_diagonalline_rectangle
   case sf_circle_grid_2x1
   case sf_circle_grid_2x1_fill
@@ -1315,7 +2138,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_circle_grid_2x1_right_filled
   case sf_circle_grid_2x2
   case sf_circle_grid_2x2_fill
+  case sf_circle_grid_2x2_topleft_checkmark_filled
   case sf_circle_grid_3x3
+  case sf_circle_grid_3x3_chevron_compact_down_fill
   case sf_circle_grid_3x3_circle
   case sf_circle_grid_3x3_circle_fill
   case sf_circle_grid_3x3_fill
@@ -1331,16 +2156,27 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_circle_hexagongrid_fill
   case sf_circle_hexagonpath
   case sf_circle_hexagonpath_fill
-  case sf_circle_inset_filled
   case sf_circle_lefthalf_filled
+  case sf_circle_lefthalf_filled_inverse
+  case sf_circle_lefthalf_filled_righthalf_striped_horizontal
+  case sf_circle_lefthalf_filled_righthalf_striped_horizontal_inverse
+  case sf_circle_lefthalf_striped_horizontal
+  case sf_circle_lefthalf_striped_horizontal_inverse
+  case sf_circle_on_app_liquid_glass
+  case sf_circle_on_app_liquid_glass_fill
+  case sf_circle_on_square
+  case sf_circle_on_square_intersection_dotted
+  case sf_circle_on_square_merge
   case sf_circle_rectangle_dashed
   case sf_circle_rectangle_filled_pattern_diagonalline
   case sf_circle_righthalf_filled
+  case sf_circle_righthalf_filled_inverse
   case sf_circle_slash
   case sf_circle_slash_fill
   case sf_circle_square
   case sf_circle_square_fill
   case sf_circle_tophalf_filled
+  case sf_circle_tophalf_filled_inverse
   case sf_circlebadge
   case sf_circlebadge_2
   case sf_circlebadge_2_fill
@@ -1350,9 +2186,12 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_clipboard
   case sf_clipboard_fill
   case sf_clock
-  case sf_clock_arrow_2_circlepath
-  case sf_clock_arrow_circlepath
+  case sf_clock_arrow_trianglehead_2_counterclockwise_rotate_90
+  case sf_clock_arrow_trianglehead_clockwise_rotate_90_path_dotted
+  case sf_clock_arrow_trianglehead_counterclockwise_rotate_90
   case sf_clock_badge
+  case sf_clock_badge_airplane
+  case sf_clock_badge_airplane_fill
   case sf_clock_badge_checkmark
   case sf_clock_badge_checkmark_fill
   case sf_clock_badge_exclamationmark
@@ -1409,6 +2248,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_cloud_rain_circle
   case sf_cloud_rain_circle_fill
   case sf_cloud_rain_fill
+  case sf_cloud_rainbow_crop
+  case sf_cloud_rainbow_crop_fill
   case sf_cloud_sleet
   case sf_cloud_sleet_circle
   case sf_cloud_sleet_circle_fill
@@ -1429,9 +2270,20 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_cloud_sun_rain_circle
   case sf_cloud_sun_rain_circle_fill
   case sf_cloud_sun_rain_fill
+  case sf_coat
+  case sf_coat_circle
+  case sf_coat_circle_fill
+  case sf_coat_fill
   case sf_coloncurrencysign
+  case sf_coloncurrencysign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_coloncurrencysign_building_classical
+  case sf_coloncurrencysign_building_classical_fill
   case sf_coloncurrencysign_circle
   case sf_coloncurrencysign_circle_fill
+  case sf_coloncurrencysign_gauge_chart_lefthalf_righthalf
+  case sf_coloncurrencysign_gauge_chart_leftthird_topthird_rightthird
+  case sf_coloncurrencysign_ring
+  case sf_coloncurrencysign_ring_dashed
   case sf_coloncurrencysign_square
   case sf_coloncurrencysign_square_fill
   case sf_comb
@@ -1448,18 +2300,62 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_cone_fill
   case sf_contact_sensor
   case sf_contact_sensor_fill
-  case sf_contextualmenu_and_cursorarrow
+  case sf_contextualmenu_and_pointer_arrow
   case sf_control
+  case sf_convertible_side
+  case sf_convertible_side_air_circulate
+  case sf_convertible_side_air_circulate_fill
+  case sf_convertible_side_air_fresh
+  case sf_convertible_side_air_fresh_fill
+  case sf_convertible_side_and_exclamationmark
+  case sf_convertible_side_and_exclamationmark_fill
+  case sf_convertible_side_arrow_left_and_right
+  case sf_convertible_side_arrow_left_and_right_fill
+  case sf_convertible_side_arrow_trianglehead_backward
+  case sf_convertible_side_arrow_trianglehead_backward_fill
+  case sf_convertible_side_arrow_trianglehead_forward
+  case sf_convertible_side_arrow_trianglehead_forward_and_backward
+  case sf_convertible_side_arrow_trianglehead_forward_and_backward_fill
+  case sf_convertible_side_arrow_trianglehead_forward_fill
+  case sf_convertible_side_arrowtriangle_down
+  case sf_convertible_side_arrowtriangle_down_fill
+  case sf_convertible_side_arrowtriangle_up
+  case sf_convertible_side_arrowtriangle_up_arrowtriangle_down
+  case sf_convertible_side_arrowtriangle_up_arrowtriangle_down_fill
+  case sf_convertible_side_arrowtriangle_up_fill
+  case sf_convertible_side_fill
+  case sf_convertible_side_front_open
+  case sf_convertible_side_front_open_crop
+  case sf_convertible_side_front_open_crop_fill
+  case sf_convertible_side_front_open_fill
+  case sf_convertible_side_hill_descent_control
+  case sf_convertible_side_hill_descent_control_fill
+  case sf_convertible_side_hill_down
+  case sf_convertible_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle
+  case sf_convertible_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle_fill
+  case sf_convertible_side_hill_down_fill
+  case sf_convertible_side_hill_up
+  case sf_convertible_side_hill_up_fill
+  case sf_convertible_side_lock
+  case sf_convertible_side_lock_fill
+  case sf_convertible_side_lock_open
+  case sf_convertible_side_lock_open_fill
   case sf_cooktop
   case sf_cooktop_fill
   case sf_cpu
   case sf_cpu_fill
   case sf_creditcard
-  case sf_creditcard_and_123
+  case sf_creditcard_and_numbers
+  case sf_creditcard_arrow_trianglehead_2_clockwise_rotate_90
+  case sf_creditcard_badge_plus
+  case sf_creditcard_badge_plus_fill
   case sf_creditcard_circle
   case sf_creditcard_circle_fill
   case sf_creditcard_fill
+  case sf_creditcard_rewards
+  case sf_creditcard_rewards_fill
   case sf_creditcard_trianglebadge_exclamationmark
+  case sf_creditcard_trianglebadge_exclamationmark_fill
   case sf_creditcard_viewfinder
   case sf_cricket_ball
   case sf_cricket_ball_circle
@@ -1480,29 +2376,34 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_crown
   case sf_crown_fill
   case sf_cruzeirosign
+  case sf_cruzeirosign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_cruzeirosign_building_classical
+  case sf_cruzeirosign_building_classical_fill
   case sf_cruzeirosign_circle
   case sf_cruzeirosign_circle_fill
+  case sf_cruzeirosign_gauge_chart_lefthalf_righthalf
+  case sf_cruzeirosign_gauge_chart_leftthird_topthird_rightthird
+  case sf_cruzeirosign_ring
+  case sf_cruzeirosign_ring_dashed
   case sf_cruzeirosign_square
   case sf_cruzeirosign_square_fill
   case sf_cube
+  case sf_cube_badge_paintbrush
+  case sf_cube_badge_paintbrush_fill
+  case sf_cube_circle
+  case sf_cube_circle_fill
   case sf_cube_fill
+  case sf_cube_plane_bottom_right_detached
+  case sf_cube_plane_bottom_right_detached_fill
   case sf_cube_transparent
   case sf_cube_transparent_fill
+  case sf_cup_and_heat_waves
+  case sf_cup_and_heat_waves_fill
   case sf_cup_and_saucer
   case sf_cup_and_saucer_fill
   case sf_curlybraces
   case sf_curlybraces_square
   case sf_curlybraces_square_fill
-  case sf_cursorarrow
-  case sf_cursorarrow_and_square_on_square_dashed
-  case sf_cursorarrow_click
-  case sf_cursorarrow_click_2
-  case sf_cursorarrow_click_badge_clock
-  case sf_cursorarrow_motionlines
-  case sf_cursorarrow_motionlines_click
-  case sf_cursorarrow_rays
-  case sf_cursorarrow_square
-  case sf_cursorarrow_square_fill
   case sf_curtains_closed
   case sf_curtains_open
   case sf_cylinder
@@ -1513,8 +2414,22 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_d_circle_fill
   case sf_d_square
   case sf_d_square_fill
+  case sf_danishkronesign
+  case sf_danishkronesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_danishkronesign_building_classical
+  case sf_danishkronesign_building_classical_fill
+  case sf_danishkronesign_circle
+  case sf_danishkronesign_circle_fill
+  case sf_danishkronesign_gauge_chart_lefthalf_righthalf
+  case sf_danishkronesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_danishkronesign_ring
+  case sf_danishkronesign_ring_dashed
+  case sf_danishkronesign_square
+  case sf_danishkronesign_square_fill
   case sf_decrease_indent
   case sf_decrease_quotelevel
+  case sf_degreesign_celsius
+  case sf_degreesign_fahrenheit
   case sf_dehumidifier
   case sf_dehumidifier_fill
   case sf_delete_backward
@@ -1529,6 +2444,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_deskclock_fill
   case sf_desktopcomputer
   case sf_desktopcomputer_and_arrow_down
+  case sf_desktopcomputer_and_macbook
+  case sf_desktopcomputer_badge_checkmark
+  case sf_desktopcomputer_badge_shield_checkmark
   case sf_desktopcomputer_trianglebadge_exclamationmark
   case sf_deskview
   case sf_deskview_fill
@@ -1543,7 +2461,6 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_diamond_circle
   case sf_diamond_circle_fill
   case sf_diamond_fill
-  case sf_diamond_inset_filled
   case sf_diamond_lefthalf_filled
   case sf_diamond_righthalf_filled
   case sf_diamond_tophalf_filled
@@ -1561,35 +2478,48 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_die_face_5_fill
   case sf_die_face_6
   case sf_die_face_6_fill
+  case sf_digitalcrown
   case sf_digitalcrown_arrow_clockwise
   case sf_digitalcrown_arrow_clockwise_fill
   case sf_digitalcrown_arrow_counterclockwise
   case sf_digitalcrown_arrow_counterclockwise_fill
+  case sf_digitalcrown_fill
+  case sf_digitalcrown_horizontal
   case sf_digitalcrown_horizontal_arrow_clockwise
   case sf_digitalcrown_horizontal_arrow_clockwise_fill
   case sf_digitalcrown_horizontal_arrow_counterclockwise
   case sf_digitalcrown_horizontal_arrow_counterclockwise_fill
+  case sf_digitalcrown_horizontal_fill
   case sf_digitalcrown_horizontal_press
   case sf_digitalcrown_horizontal_press_fill
   case sf_digitalcrown_press
   case sf_digitalcrown_press_fill
   case sf_directcurrent
   case sf_dishwasher
+  case sf_dishwasher_circle
+  case sf_dishwasher_circle_fill
   case sf_dishwasher_fill
   case sf_display
   case sf_display_2
   case sf_display_and_arrow_down
+  case sf_display_and_screwdriver
+  case sf_display_badge_checkmark
+  case sf_display_badge_exclamationmark
   case sf_display_trianglebadge_exclamationmark
+  case sf_distribute_horizontal
   case sf_distribute_horizontal_center
   case sf_distribute_horizontal_center_fill
+  case sf_distribute_horizontal_fill
   case sf_distribute_horizontal_left
   case sf_distribute_horizontal_left_fill
   case sf_distribute_horizontal_right
   case sf_distribute_horizontal_right_fill
+  case sf_distribute_vertical
   case sf_distribute_vertical_bottom
   case sf_distribute_vertical_bottom_fill
   case sf_distribute_vertical_center
   case sf_distribute_vertical_center_fill
+  case sf_distribute_vertical_fill
   case sf_distribute_vertical_top
   case sf_distribute_vertical_top_fill
   case sf_divide
@@ -1597,50 +2527,59 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_divide_circle_fill
   case sf_divide_square
   case sf_divide_square_fill
-  case sf_doc
-  case sf_doc_append
-  case sf_doc_append_fill
-  case sf_doc_badge_arrow_up
-  case sf_doc_badge_arrow_up_fill
-  case sf_doc_badge_ellipsis
-  case sf_doc_badge_gearshape
-  case sf_doc_badge_gearshape_fill
-  case sf_doc_badge_plus
-  case sf_doc_circle
-  case sf_doc_circle_fill
-  case sf_doc_fill
-  case sf_doc_fill_badge_ellipsis
-  case sf_doc_fill_badge_plus
-  case sf_doc_on_clipboard
-  case sf_doc_on_clipboard_fill
-  case sf_doc_on_doc
-  case sf_doc_on_doc_fill
-  case sf_doc_plaintext
-  case sf_doc_plaintext_fill
-  case sf_doc_richtext
-  case sf_doc_richtext_fill
-  case sf_doc_text
-  case sf_doc_text_below_ecg
-  case sf_doc_text_below_ecg_fill
-  case sf_doc_text_fill
-  case sf_doc_text_image
-  case sf_doc_text_image_fill
-  case sf_doc_text_magnifyingglass
-  case sf_doc_viewfinder
-  case sf_doc_viewfinder_fill
-  case sf_doc_zipper
   case sf_dock_arrow_down_rectangle
   case sf_dock_arrow_up_rectangle
   case sf_dock_rectangle
+  case sf_document
+  case sf_document_badge_arrow_down
+  case sf_document_badge_arrow_down_fill
+  case sf_document_badge_arrow_up
+  case sf_document_badge_arrow_up_fill
+  case sf_document_badge_clock
+  case sf_document_badge_clock_fill
+  case sf_document_badge_ellipsis
+  case sf_document_badge_ellipsis_fill
+  case sf_document_badge_gearshape
+  case sf_document_badge_gearshape_fill
+  case sf_document_badge_plus
+  case sf_document_badge_plus_fill
+  case sf_document_circle
+  case sf_document_circle_fill
+  case sf_document_fill
+  case sf_document_on_clipboard
+  case sf_document_on_clipboard_fill
+  case sf_document_on_document
+  case sf_document_on_document_fill
+  case sf_document_on_trash
+  case sf_document_on_trash_fill
+  case sf_document_viewfinder
+  case sf_document_viewfinder_fill
+  case sf_dog
+  case sf_dog_circle
+  case sf_dog_circle_fill
+  case sf_dog_fill
   case sf_dollarsign
-  case sf_dollarsign_arrow_circlepath
+  case sf_dollarsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_dollarsign_building_classical
+  case sf_dollarsign_building_classical_fill
   case sf_dollarsign_circle
   case sf_dollarsign_circle_fill
+  case sf_dollarsign_gauge_chart_lefthalf_righthalf
+  case sf_dollarsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_dollarsign_ring
+  case sf_dollarsign_ring_dashed
   case sf_dollarsign_square
   case sf_dollarsign_square_fill
   case sf_dongsign
+  case sf_dongsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_dongsign_building_classical
+  case sf_dongsign_building_classical_fill
   case sf_dongsign_circle
   case sf_dongsign_circle_fill
+  case sf_dongsign_gauge_chart_lefthalf_righthalf
+  case sf_dongsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_dongsign_ring
+  case sf_dongsign_ring_dashed
   case sf_dongsign_square
   case sf_dongsign_square_fill
   case sf_door_french_closed
@@ -1661,27 +2600,36 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_door_sliding_left_hand_open
   case sf_door_sliding_right_hand_closed
   case sf_door_sliding_right_hand_open
-  case sf_dot_arrowtriangles_up_right_down_left_circle
-  case sf_dot_circle_and_cursorarrow
+  case sf_dot_car_top_radiowaves_2_rear_left_rear_rear_right
+  case sf_dot_car_top_radiowaves_2_rear_left_rear_rear_right_fill
   case sf_dot_circle_and_hand_point_up_left_fill
+  case sf_dot_circle_and_pointer_arrow
   case sf_dot_circle_viewfinder
+  case sf_dot_crosshair
+  case sf_dot_list_bullet_page
+  case sf_dot_list_bullet_page_fill
   case sf_dot_radiowaves_forward
   case sf_dot_radiowaves_left_and_right
   case sf_dot_radiowaves_right
   case sf_dot_radiowaves_up_forward
+  case sf_dot_scope
+  case sf_dot_scope_display
+  case sf_dot_scope_laptopcomputer
   case sf_dot_square
   case sf_dot_square_fill
   case sf_dot_squareshape
   case sf_dot_squareshape_fill
   case sf_dot_squareshape_split_2x2
   case sf_dot_viewfinder
-  case sf_dots_and_line_vertical_and_cursorarrow_rectangle
+  case sf_dots_and_line_vertical_and_pointer_arrow_rectangle
   case sf_dpad
   case sf_dpad_down_filled
   case sf_dpad_fill
   case sf_dpad_left_filled
   case sf_dpad_right_filled
   case sf_dpad_up_filled
+  case sf_drone
+  case sf_drone_fill
   case sf_drop
   case sf_drop_circle
   case sf_drop_circle_fill
@@ -1690,12 +2638,18 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_drop_degreesign_slash
   case sf_drop_degreesign_slash_fill
   case sf_drop_fill
+  case sf_drop_halffull
   case sf_drop_keypad_rectangle
   case sf_drop_keypad_rectangle_fill
+  case sf_drop_transmission
   case sf_drop_triangle
   case sf_drop_triangle_fill
   case sf_dryer
+  case sf_dryer_circle
+  case sf_dryer_circle_fill
   case sf_dryer_fill
+  case sf_duffle_bag
+  case sf_duffle_bag_fill
   case sf_dumbbell
   case sf_dumbbell_fill
   case sf_e_circle
@@ -1703,22 +2657,43 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_e_square
   case sf_e_square_fill
   case sf_ear
-  case sf_ear_and_waveform
   case sf_ear_badge_checkmark
+  case sf_ear_badge_waveform
   case sf_ear_fill
   case sf_ear_trianglebadge_exclamationmark
+  case sf_earbud_left
+  case sf_earbud_right
   case sf_earbuds
+  case sf_earbuds_bone_conduction
+  case sf_earbuds_bone_conduction_left
+  case sf_earbuds_bone_conduction_right
   case sf_earbuds_case
   case sf_earbuds_case_fill
+  case sf_earbuds_in_ear
+  case sf_earbuds_in_ear_left
+  case sf_earbuds_in_ear_right
+  case sf_earbuds_stemless
+  case sf_earbuds_stemless_left
+  case sf_earbuds_stemless_right
   case sf_earpods
   case sf_eject
   case sf_eject_circle
   case sf_eject_circle_fill
   case sf_eject_fill
+  case sf_electronic_toll_collection
+  case sf_electronic_toll_collection_rectangle
+  case sf_electronic_toll_collection_rectangle_fill
+  case sf_electronic_toll_collection_rectangle_slash
+  case sf_electronic_toll_collection_rectangle_slash_fill
+  case sf_electronic_toll_collection_rectangle_trianglebadge_exclamationmark
+  case sf_electronic_toll_collection_rectangle_trianglebadge_exclamationmark_fill
   case sf_ellipsis
   case sf_ellipsis_bubble
   case sf_ellipsis_bubble_fill
+  case sf_ellipsis_calendar
   case sf_ellipsis_circle
+  case sf_ellipsis_circle_badge
+  case sf_ellipsis_circle_badge_fill
   case sf_ellipsis_circle_fill
   case sf_ellipsis_curlybraces
   case sf_ellipsis_message
@@ -1729,47 +2704,128 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_ellipsis_vertical_bubble_fill
   case sf_ellipsis_viewfinder
   case sf_engine_combustion
+  case sf_engine_combustion_badge_exclamationmark
+  case sf_engine_combustion_badge_exclamationmark_fill
   case sf_engine_combustion_fill
+  case sf_engine_emission_and_drop_2_water_wave_below
+  case sf_engine_emission_and_exclamationmark
+  case sf_engine_emission_and_filter
   case sf_entry_lever_keypad
   case sf_entry_lever_keypad_fill
   case sf_entry_lever_keypad_trianglebadge_exclamationmark
   case sf_entry_lever_keypad_trianglebadge_exclamationmark_fill
   case sf_envelope
-  case sf_envelope_arrow_triangle_branch
-  case sf_envelope_arrow_triangle_branch_fill
+  case sf_envelope_and_arrow_3_down
+  case sf_envelope_and_arrow_3_down_fill
+  case sf_envelope_and_arrow_trianglehead_branch
+  case sf_envelope_and_arrow_trianglehead_branch_fill
+  case sf_envelope_and_hand_raised
+  case sf_envelope_and_hand_raised_fill
   case sf_envelope_badge
   case sf_envelope_badge_fill
+  case sf_envelope_badge_minus
+  case sf_envelope_badge_minus_fill
+  case sf_envelope_badge_person_crop
+  case sf_envelope_badge_person_crop_fill
+  case sf_envelope_badge_plus
+  case sf_envelope_badge_plus_fill
   case sf_envelope_badge_shield_half_filled
   case sf_envelope_badge_shield_half_filled_fill
   case sf_envelope_circle
   case sf_envelope_circle_fill
   case sf_envelope_fill
+  case sf_envelope_front
+  case sf_envelope_front_fill
   case sf_envelope_open
   case sf_envelope_open_badge_clock
+  case sf_envelope_open_badge_clock_fill
   case sf_envelope_open_fill
+  case sf_envelope_stack
+  case sf_envelope_stack_fill
+  case sf_environments
+  case sf_environments_circle
+  case sf_environments_circle_fill
+  case sf_environments_fill
+  case sf_environments_slash
+  case sf_environments_slash_circle
+  case sf_environments_slash_circle_fill
+  case sf_environments_slash_fill
   case sf_equal
   case sf_equal_circle
   case sf_equal_circle_fill
   case sf_equal_square
   case sf_equal_square_fill
   case sf_eraser
+  case sf_eraser_badge_xmark
+  case sf_eraser_badge_xmark_fill
   case sf_eraser_fill
   case sf_eraser_line_dashed
   case sf_eraser_line_dashed_fill
+  case sf_eraser_slash
+  case sf_eraser_slash_fill
+  case sf_eraser_trianglebadge_exclamationmark
+  case sf_eraser_trianglebadge_exclamationmark_fill
   case sf_escape
   case sf_esim
   case sf_esim_fill
   case sf_eurosign
+  case sf_eurosign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_eurosign_building_classical
+  case sf_eurosign_building_classical_fill
   case sf_eurosign_circle
   case sf_eurosign_circle_fill
+  case sf_eurosign_gauge_chart_lefthalf_righthalf
+  case sf_eurosign_gauge_chart_leftthird_topthird_rightthird
+  case sf_eurosign_ring
+  case sf_eurosign_ring_dashed
   case sf_eurosign_square
   case sf_eurosign_square_fill
+  case sf_eurozonesign
+  case sf_eurozonesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_eurozonesign_building_classical
+  case sf_eurozonesign_building_classical_fill
+  case sf_eurozonesign_circle
+  case sf_eurozonesign_circle_fill
+  case sf_eurozonesign_gauge_chart_lefthalf_righthalf
+  case sf_eurozonesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_eurozonesign_ring
+  case sf_eurozonesign_ring_dashed
+  case sf_eurozonesign_square
+  case sf_eurozonesign_square_fill
+  case sf_ev_charger
+  case sf_ev_charger_arrowtriangle_left
+  case sf_ev_charger_arrowtriangle_left_fill
+  case sf_ev_charger_arrowtriangle_right
+  case sf_ev_charger_arrowtriangle_right_fill
+  case sf_ev_charger_exclamationmark
+  case sf_ev_charger_exclamationmark_fill
+  case sf_ev_charger_fill
+  case sf_ev_charger_slash
+  case sf_ev_charger_slash_fill
+  case sf_ev_charging_plug
+  case sf_ev_charging_plug_fill
+  case sf_ev_plug_ac_gb_t
+  case sf_ev_plug_ac_gb_t_fill
+  case sf_ev_plug_ac_type_1
+  case sf_ev_plug_ac_type_1_fill
+  case sf_ev_plug_ac_type_2
+  case sf_ev_plug_ac_type_2_fill
+  case sf_ev_plug_dc_ccs1
+  case sf_ev_plug_dc_ccs1_fill
+  case sf_ev_plug_dc_ccs2
+  case sf_ev_plug_dc_ccs2_fill
+  case sf_ev_plug_dc_chademo
+  case sf_ev_plug_dc_chademo_fill
+  case sf_ev_plug_dc_gb_t
+  case sf_ev_plug_dc_gb_t_fill
+  case sf_ev_plug_dc_nacs
+  case sf_ev_plug_dc_nacs_fill
   case sf_exclamationmark
   case sf_exclamationmark_2
   case sf_exclamationmark_3
   case sf_exclamationmark_applewatch
-  case sf_exclamationmark_arrow_circlepath
-  case sf_exclamationmark_arrow_triangle_2_circlepath
+  case sf_exclamationmark_arrow_trianglehead_2_clockwise_rotate_90
+  case sf_exclamationmark_arrow_trianglehead_counterclockwise_rotate_90
   case sf_exclamationmark_brakesignal
   case sf_exclamationmark_bubble
   case sf_exclamationmark_bubble_circle
@@ -1781,6 +2837,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_exclamationmark_icloud_fill
   case sf_exclamationmark_lock
   case sf_exclamationmark_lock_fill
+  case sf_exclamationmark_magnifyingglass
+  case sf_exclamationmark_message
+  case sf_exclamationmark_message_fill
   case sf_exclamationmark_octagon
   case sf_exclamationmark_octagon_fill
   case sf_exclamationmark_questionmark
@@ -1788,9 +2847,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_exclamationmark_shield_fill
   case sf_exclamationmark_square
   case sf_exclamationmark_square_fill
+  case sf_exclamationmark_tirepressure
   case sf_exclamationmark_transmission
   case sf_exclamationmark_triangle
   case sf_exclamationmark_triangle_fill
+  case sf_exclamationmark_triangle_text_page
+  case sf_exclamationmark_triangle_text_page_fill
+  case sf_exclamationmark_viewfinder
+  case sf_exclamationmark_warninglight
+  case sf_exclamationmark_warninglight_fill
   case sf_externaldrive
   case sf_externaldrive_badge_checkmark
   case sf_externaldrive_badge_exclamationmark
@@ -1821,6 +2886,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_eye_circle
   case sf_eye_circle_fill
   case sf_eye_fill
+  case sf_eye_half_closed
+  case sf_eye_half_closed_fill
   case sf_eye_slash
   case sf_eye_slash_circle
   case sf_eye_slash_circle_fill
@@ -1831,9 +2898,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_eye_trianglebadge_exclamationmark_fill
   case sf_eyebrow
   case sf_eyedropper
+  case sf_eyedropper_and_sparkles
   case sf_eyedropper_full
   case sf_eyedropper_halffull
   case sf_eyeglasses
+  case sf_eyeglasses_slash
   case sf_eyes
   case sf_eyes_inverse
   case sf_f_circle
@@ -1841,6 +2910,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_f_cursive
   case sf_f_cursive_circle
   case sf_f_cursive_circle_fill
+  case sf_f_cursive_slash
   case sf_f_square
   case sf_f_square_fill
   case sf_face_dashed
@@ -1850,121 +2920,388 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_faceid
   case sf_facemask
   case sf_facemask_fill
+  case sf_fan
   case sf_fan_and_light_ceiling
   case sf_fan_and_light_ceiling_fill
+  case sf_fan_badge_arrow_up_and_down_and_arrow_left_and_right
+  case sf_fan_badge_arrow_up_and_down_and_arrow_left_and_right_fill
+  case sf_fan_badge_automatic
+  case sf_fan_badge_automatic_fill
   case sf_fan_ceiling
   case sf_fan_ceiling_fill
+  case sf_fan_circle
+  case sf_fan_circle_fill
   case sf_fan_desk
   case sf_fan_desk_fill
+  case sf_fan_fill
   case sf_fan_floor
   case sf_fan_floor_fill
+  case sf_fan_gauge_open
   case sf_fan_oscillation
   case sf_fan_oscillation_fill
-  case sf_fanblades
-  case sf_fanblades_fill
-  case sf_fanblades_slash
-  case sf_fanblades_slash_fill
+  case sf_fan_slash
+  case sf_fan_slash_fill
   case sf_faxmachine
   case sf_faxmachine_fill
   case sf_ferry
   case sf_ferry_fill
   case sf_fibrechannel
+  case sf_field_of_view_ultrawide
+  case sf_field_of_view_ultrawide_fill
+  case sf_field_of_view_wide
+  case sf_field_of_view_wide_fill
+  case sf_figure
+  case sf_figure_2
   case sf_figure_2_and_child_holdinghands
   case sf_figure_2_arms_open
+  case sf_figure_2_ascending
+  case sf_figure_2_circle
+  case sf_figure_2_circle_fill
+  case sf_figure_2_descending
+  case sf_figure_2_left_holdinghands
+  case sf_figure_2_right_holdinghands
   case sf_figure_american_football
+  case sf_figure_american_football_circle
+  case sf_figure_american_football_circle_fill
   case sf_figure_and_child_holdinghands
   case sf_figure_archery
+  case sf_figure_archery_circle
+  case sf_figure_archery_circle_fill
   case sf_figure_arms_open
   case sf_figure_australian_football
+  case sf_figure_australian_football_circle
+  case sf_figure_australian_football_circle_fill
   case sf_figure_badminton
+  case sf_figure_badminton_circle
+  case sf_figure_badminton_circle_fill
   case sf_figure_barre
+  case sf_figure_barre_circle
+  case sf_figure_barre_circle_fill
   case sf_figure_baseball
+  case sf_figure_baseball_circle
+  case sf_figure_baseball_circle_fill
   case sf_figure_basketball
+  case sf_figure_basketball_circle
+  case sf_figure_basketball_circle_fill
   case sf_figure_bowling
+  case sf_figure_bowling_circle
+  case sf_figure_bowling_circle_fill
   case sf_figure_boxing
+  case sf_figure_boxing_circle
+  case sf_figure_boxing_circle_fill
+  case sf_figure_child
+  case sf_figure_child_and_lock
+  case sf_figure_child_and_lock_fill
+  case sf_figure_child_and_lock_open
+  case sf_figure_child_and_lock_open_fill
+  case sf_figure_child_circle
+  case sf_figure_child_circle_fill
+  case sf_figure_child_shield
+  case sf_figure_child_shield_fill
   case sf_figure_climbing
+  case sf_figure_climbing_circle
+  case sf_figure_climbing_circle_fill
   case sf_figure_cooldown
+  case sf_figure_cooldown_circle
+  case sf_figure_cooldown_circle_fill
   case sf_figure_core_training
+  case sf_figure_core_training_circle
+  case sf_figure_core_training_circle_fill
   case sf_figure_cricket
+  case sf_figure_cricket_circle
+  case sf_figure_cricket_circle_fill
   case sf_figure_cross_training
+  case sf_figure_cross_training_circle
+  case sf_figure_cross_training_circle_fill
   case sf_figure_curling
+  case sf_figure_curling_circle
+  case sf_figure_curling_circle_fill
   case sf_figure_dance
+  case sf_figure_dance_circle
+  case sf_figure_dance_circle_fill
   case sf_figure_disc_sports
-  case sf_figure_dress_line_vertical_figure
+  case sf_figure_disc_sports_circle
+  case sf_figure_disc_sports_circle_fill
   case sf_figure_elliptical
+  case sf_figure_elliptical_circle
+  case sf_figure_elliptical_circle_fill
   case sf_figure_equestrian_sports
+  case sf_figure_equestrian_sports_circle
+  case sf_figure_equestrian_sports_circle_fill
   case sf_figure_fall
   case sf_figure_fall_circle
   case sf_figure_fall_circle_fill
   case sf_figure_fencing
+  case sf_figure_fencing_circle
+  case sf_figure_fencing_circle_fill
+  case sf_figure_field_hockey
+  case sf_figure_field_hockey_circle
+  case sf_figure_field_hockey_circle_fill
   case sf_figure_fishing
+  case sf_figure_fishing_circle
+  case sf_figure_fishing_circle_fill
   case sf_figure_flexibility
+  case sf_figure_flexibility_circle
+  case sf_figure_flexibility_circle_fill
   case sf_figure_golf
+  case sf_figure_golf_circle
+  case sf_figure_golf_circle_fill
   case sf_figure_gymnastics
+  case sf_figure_gymnastics_circle
+  case sf_figure_gymnastics_circle_fill
   case sf_figure_hand_cycling
+  case sf_figure_hand_cycling_circle
+  case sf_figure_hand_cycling_circle_fill
   case sf_figure_handball
+  case sf_figure_handball_circle
+  case sf_figure_handball_circle_fill
   case sf_figure_highintensity_intervaltraining
+  case sf_figure_highintensity_intervaltraining_circle
+  case sf_figure_highintensity_intervaltraining_circle_fill
   case sf_figure_hiking
+  case sf_figure_hiking_circle
+  case sf_figure_hiking_circle_fill
   case sf_figure_hockey
+  case sf_figure_hockey_circle
+  case sf_figure_hockey_circle_fill
   case sf_figure_hunting
+  case sf_figure_hunting_circle
+  case sf_figure_hunting_circle_fill
+  case sf_figure_ice_hockey
+  case sf_figure_ice_hockey_circle
+  case sf_figure_ice_hockey_circle_fill
+  case sf_figure_ice_skating
+  case sf_figure_ice_skating_circle
+  case sf_figure_ice_skating_circle_fill
   case sf_figure_indoor_cycle
+  case sf_figure_indoor_cycle_circle
+  case sf_figure_indoor_cycle_circle_fill
+  case sf_figure_indoor_rowing
+  case sf_figure_indoor_rowing_circle
+  case sf_figure_indoor_rowing_circle_fill
+  case sf_figure_indoor_soccer
+  case sf_figure_indoor_soccer_circle
+  case sf_figure_indoor_soccer_circle_fill
   case sf_figure_jumprope
+  case sf_figure_jumprope_circle
+  case sf_figure_jumprope_circle_fill
   case sf_figure_kickboxing
+  case sf_figure_kickboxing_circle
+  case sf_figure_kickboxing_circle_fill
   case sf_figure_lacrosse
+  case sf_figure_lacrosse_circle
+  case sf_figure_lacrosse_circle_fill
   case sf_figure_martial_arts
+  case sf_figure_martial_arts_circle
+  case sf_figure_martial_arts_circle_fill
   case sf_figure_mind_and_body
+  case sf_figure_mind_and_body_circle
+  case sf_figure_mind_and_body_circle_fill
   case sf_figure_mixed_cardio
+  case sf_figure_mixed_cardio_circle
+  case sf_figure_mixed_cardio_circle_fill
   case sf_figure_open_water_swim
+  case sf_figure_open_water_swim_circle
+  case sf_figure_open_water_swim_circle_fill
   case sf_figure_outdoor_cycle
+  case sf_figure_outdoor_cycle_circle
+  case sf_figure_outdoor_cycle_circle_fill
+  case sf_figure_outdoor_rowing
+  case sf_figure_outdoor_rowing_circle
+  case sf_figure_outdoor_rowing_circle_fill
+  case sf_figure_outdoor_soccer
+  case sf_figure_outdoor_soccer_circle
+  case sf_figure_outdoor_soccer_circle_fill
   case sf_figure_pickleball
+  case sf_figure_pickleball_circle
+  case sf_figure_pickleball_circle_fill
   case sf_figure_pilates
+  case sf_figure_pilates_circle
+  case sf_figure_pilates_circle_fill
   case sf_figure_play
+  case sf_figure_play_circle
+  case sf_figure_play_circle_fill
   case sf_figure_pool_swim
+  case sf_figure_pool_swim_circle
+  case sf_figure_pool_swim_circle_fill
   case sf_figure_racquetball
+  case sf_figure_racquetball_circle
+  case sf_figure_racquetball_circle_fill
   case sf_figure_roll
+  case sf_figure_roll_circle
+  case sf_figure_roll_circle_fill
   case sf_figure_roll_runningpace
+  case sf_figure_roll_runningpace_circle
+  case sf_figure_roll_runningpace_circle_fill
   case sf_figure_rolling
-  case sf_figure_rower
+  case sf_figure_rolling_circle
+  case sf_figure_rolling_circle_fill
   case sf_figure_rugby
+  case sf_figure_rugby_circle
+  case sf_figure_rugby_circle_fill
   case sf_figure_run
   case sf_figure_run_circle
   case sf_figure_run_circle_fill
   case sf_figure_run_square_stack
   case sf_figure_run_square_stack_fill
+  case sf_figure_run_treadmill
+  case sf_figure_run_treadmill_circle
+  case sf_figure_run_treadmill_circle_fill
   case sf_figure_sailing
+  case sf_figure_sailing_circle
+  case sf_figure_sailing_circle_fill
   case sf_figure_seated_seatbelt
   case sf_figure_seated_seatbelt_and_airbag_off
   case sf_figure_seated_seatbelt_and_airbag_on
-  case sf_figure_seated_side_air_lower
-  case sf_figure_seated_side_air_upper
-  case sf_figure_seated_side_air_upper_and_lower
-  case sf_figure_seated_side_air_windshield
-  case sf_figure_seated_side_airbag_off
-  case sf_figure_seated_side_airbag_off_2
-  case sf_figure_seated_side_airbag_on
-  case sf_figure_seated_side_airbag_on_2
-  case sf_figure_seated_side_windshield_front_and_heat_waves
-  case sf_figure_skating
+  case sf_figure_seated_seatbelt_left_drive_seats_1
+  case sf_figure_seated_seatbelt_left_drive_seats_1_1
+  case sf_figure_seated_seatbelt_left_drive_seats_1_1_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_1_2
+  case sf_figure_seated_seatbelt_left_drive_seats_1_2_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_1_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2_2
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2_2_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2_3
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2_3_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_2_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3_2
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3_2_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3_3
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3_3_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_3_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_2_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_3
+  case sf_figure_seated_seatbelt_left_drive_seats_3_3
+  case sf_figure_seated_seatbelt_left_drive_seats_3_3_3
+  case sf_figure_seated_seatbelt_left_drive_seats_3_3_3_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_3_3_fill
+  case sf_figure_seated_seatbelt_left_drive_seats_3_fill
+  case sf_figure_seated_side_left
+  case sf_figure_seated_side_left_air_distribution_indirect
+  case sf_figure_seated_side_left_air_distribution_lower
+  case sf_figure_seated_side_left_air_distribution_lower_angled_and_upper_angled
+  case sf_figure_seated_side_left_air_distribution_middle
+  case sf_figure_seated_side_left_air_distribution_middle_and_lower
+  case sf_figure_seated_side_left_air_distribution_middle_and_lower_angled
+  case sf_figure_seated_side_left_air_distribution_upper
+  case sf_figure_seated_side_left_air_distribution_upper_and_middle_and_lower
+  case sf_figure_seated_side_left_air_distribution_upper_angled_and_dottedline_and_lower_angled
+  case sf_figure_seated_side_left_air_distribution_upper_angled_and_lower_angled
+  case sf_figure_seated_side_left_air_distribution_upper_angled_and_middle
+  case sf_figure_seated_side_left_air_distribution_upper_angled_and_middle_and_lower_angled
+  case sf_figure_seated_side_left_airbag_off
+  case sf_figure_seated_side_left_airbag_off_2
+  case sf_figure_seated_side_left_airbag_on
+  case sf_figure_seated_side_left_airbag_on_2
+  case sf_figure_seated_side_left_automatic
+  case sf_figure_seated_side_left_fan
+  case sf_figure_seated_side_left_steeringwheel
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_lower
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_middle
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_middle_and_lower
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_upper
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_upper_and_lower
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_upper_and_middle
+  case sf_figure_seated_side_left_windshield_front_and_heat_waves_air_distribution_upper_and_middle_and_lower
+  case sf_figure_seated_side_right
+  case sf_figure_seated_side_right_air_distribution_indirect
+  case sf_figure_seated_side_right_air_distribution_lower
+  case sf_figure_seated_side_right_air_distribution_lower_angled_and_upper_angled
+  case sf_figure_seated_side_right_air_distribution_middle
+  case sf_figure_seated_side_right_air_distribution_middle_and_lower
+  case sf_figure_seated_side_right_air_distribution_middle_and_lower_angled
+  case sf_figure_seated_side_right_air_distribution_upper
+  case sf_figure_seated_side_right_air_distribution_upper_and_middle_and_lower
+  case sf_figure_seated_side_right_air_distribution_upper_angled_and_dottedline_and_lower_angled
+  case sf_figure_seated_side_right_air_distribution_upper_angled_and_lower_angled
+  case sf_figure_seated_side_right_air_distribution_upper_angled_and_middle
+  case sf_figure_seated_side_right_air_distribution_upper_angled_and_middle_and_lower_angled
+  case sf_figure_seated_side_right_airbag_off
+  case sf_figure_seated_side_right_airbag_off_2
+  case sf_figure_seated_side_right_airbag_on
+  case sf_figure_seated_side_right_airbag_on_2
+  case sf_figure_seated_side_right_automatic
+  case sf_figure_seated_side_right_child_lap
+  case sf_figure_seated_side_right_fan
+  case sf_figure_seated_side_right_steeringwheel
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_lower
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_middle
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_middle_and_lower
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_upper
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_upper_and_lower
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_upper_and_middle
+  case sf_figure_seated_side_right_windshield_front_and_heat_waves_air_distribution_upper_and_middle_and_lower
+  case sf_figure_skateboarding
+  case sf_figure_skateboarding_circle
+  case sf_figure_skateboarding_circle_fill
   case sf_figure_skiing_crosscountry
+  case sf_figure_skiing_crosscountry_circle
+  case sf_figure_skiing_crosscountry_circle_fill
   case sf_figure_skiing_downhill
+  case sf_figure_skiing_downhill_circle
+  case sf_figure_skiing_downhill_circle_fill
   case sf_figure_snowboarding
-  case sf_figure_soccer
+  case sf_figure_snowboarding_circle
+  case sf_figure_snowboarding_circle_fill
   case sf_figure_socialdance
+  case sf_figure_socialdance_circle
+  case sf_figure_socialdance_circle_fill
   case sf_figure_softball
+  case sf_figure_softball_circle
+  case sf_figure_softball_circle_fill
   case sf_figure_squash
+  case sf_figure_squash_circle
+  case sf_figure_squash_circle_fill
   case sf_figure_stair_stepper
+  case sf_figure_stair_stepper_circle
+  case sf_figure_stair_stepper_circle_fill
   case sf_figure_stairs
+  case sf_figure_stairs_circle
+  case sf_figure_stairs_circle_fill
   case sf_figure_stand
+  case sf_figure_stand_and_figure_teen
+  case sf_figure_stand_dress
+  case sf_figure_stand_dress_line_vertical_figure
   case sf_figure_stand_line_dotted_figure_stand
   case sf_figure_step_training
+  case sf_figure_step_training_circle
+  case sf_figure_step_training_circle_fill
   case sf_figure_strengthtraining_functional
+  case sf_figure_strengthtraining_functional_circle
+  case sf_figure_strengthtraining_functional_circle_fill
   case sf_figure_strengthtraining_traditional
+  case sf_figure_strengthtraining_traditional_circle
+  case sf_figure_strengthtraining_traditional_circle_fill
   case sf_figure_surfing
+  case sf_figure_surfing_circle
+  case sf_figure_surfing_circle_fill
   case sf_figure_table_tennis
+  case sf_figure_table_tennis_circle
+  case sf_figure_table_tennis_circle_fill
   case sf_figure_taichi
+  case sf_figure_taichi_circle
+  case sf_figure_taichi_circle_fill
+  case sf_figure_teen
+  case sf_figure_teen_and_lock
+  case sf_figure_teen_and_lock_fill
+  case sf_figure_teen_and_lock_open
+  case sf_figure_teen_and_lock_open_fill
+  case sf_figure_teen_shield
+  case sf_figure_teen_shield_fill
   case sf_figure_tennis
+  case sf_figure_tennis_circle
+  case sf_figure_tennis_circle_fill
   case sf_figure_track_and_field
+  case sf_figure_track_and_field_circle
+  case sf_figure_track_and_field_circle_fill
   case sf_figure_volleyball
+  case sf_figure_volleyball_circle
+  case sf_figure_volleyball_circle_fill
   case sf_figure_walk
   case sf_figure_walk_arrival
   case sf_figure_walk_circle
@@ -1973,14 +3310,31 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_figure_walk_diamond
   case sf_figure_walk_diamond_fill
   case sf_figure_walk_motion
+  case sf_figure_walk_motion_trianglebadge_exclamationmark
+  case sf_figure_walk_suitcase_rolling
+  case sf_figure_walk_suitcase_rolling_circle
+  case sf_figure_walk_suitcase_rolling_circle_fill
+  case sf_figure_walk_treadmill
+  case sf_figure_walk_treadmill_circle
+  case sf_figure_walk_treadmill_circle_fill
+  case sf_figure_walk_triangle
+  case sf_figure_walk_triangle_fill
   case sf_figure_water_fitness
+  case sf_figure_water_fitness_circle
+  case sf_figure_water_fitness_circle_fill
   case sf_figure_waterpolo
+  case sf_figure_waterpolo_circle
+  case sf_figure_waterpolo_circle_fill
   case sf_figure_wave
   case sf_figure_wave_circle
   case sf_figure_wave_circle_fill
   case sf_figure_wrestling
+  case sf_figure_wrestling_circle
+  case sf_figure_wrestling_circle_fill
   case sf_figure_yoga
-  case sf_filemenu_and_cursorarrow
+  case sf_figure_yoga_circle
+  case sf_figure_yoga_circle_fill
+  case sf_filemenu_and_pointer_arrow
   case sf_filemenu_and_selection
   case sf_film
   case sf_film_circle
@@ -1988,10 +3342,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_film_fill
   case sf_film_stack
   case sf_film_stack_fill
+  case sf_finder
+  case sf_fire_extinguisher
+  case sf_fire_extinguisher_fill
   case sf_fireplace
   case sf_fireplace_fill
   case sf_firewall
   case sf_firewall_fill
+  case sf_fireworks
   case sf_fish
   case sf_fish_circle
   case sf_fish_circle_fill
@@ -2004,14 +3362,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_flag_and_flag_filled_crossed
   case sf_flag_badge_ellipsis
   case sf_flag_badge_ellipsis_fill
-  case sf_flag_checkered
-  case sf_flag_checkered_2_crossed
-  case sf_flag_checkered_circle
-  case sf_flag_checkered_circle_fill
   case sf_flag_circle
   case sf_flag_circle_fill
   case sf_flag_fill
   case sf_flag_filled_and_flag_crossed
+  case sf_flag_pattern_checkered
+  case sf_flag_pattern_checkered_2_crossed
+  case sf_flag_pattern_checkered_circle
+  case sf_flag_pattern_checkered_circle_fill
+  case sf_flag_pattern_checkered_lc
   case sf_flag_slash
   case sf_flag_slash_circle
   case sf_flag_slash_circle_fill
@@ -2022,22 +3381,43 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_flame_circle
   case sf_flame_circle_fill
   case sf_flame_fill
+  case sf_flame_gauge_open
+  case sf_flashlight_off_circle
+  case sf_flashlight_off_circle_fill
   case sf_flashlight_off_fill
+  case sf_flashlight_on_circle
+  case sf_flashlight_on_circle_fill
   case sf_flashlight_on_fill
+  case sf_flashlight_slash
+  case sf_flashlight_slash_circle
+  case sf_flashlight_slash_circle_fill
+  case sf_flask
+  case sf_flask_fill
   case sf_fleuron
   case sf_fleuron_fill
   case sf_flipphone
   case sf_florinsign
+  case sf_florinsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_florinsign_building_classical
+  case sf_florinsign_building_classical_fill
   case sf_florinsign_circle
   case sf_florinsign_circle_fill
+  case sf_florinsign_gauge_chart_lefthalf_righthalf
+  case sf_florinsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_florinsign_ring
+  case sf_florinsign_ring_dashed
   case sf_florinsign_square
   case sf_florinsign_square_fill
   case sf_flowchart
   case sf_flowchart_fill
+  case sf_fluid_batteryblock
   case sf_fluid_brakesignal
+  case sf_fluid_coolant
   case sf_fluid_transmission
   case sf_fn
   case sf_folder
+  case sf_folder_and_person
+  case sf_folder_and_person_fill
   case sf_folder_badge_gearshape
   case sf_folder_badge_minus
   case sf_folder_badge_person_crop
@@ -2051,13 +3431,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_folder_fill_badge_person_crop
   case sf_folder_fill_badge_plus
   case sf_folder_fill_badge_questionmark
-  case sf_football
-  case sf_football_circle
-  case sf_football_circle_fill
-  case sf_football_fill
   case sf_fork_knife
   case sf_fork_knife_circle
   case sf_fork_knife_circle_fill
+  case sf_formfitting_gamecontroller
+  case sf_formfitting_gamecontroller_fill
   case sf_forward
   case sf_forward_circle
   case sf_forward_circle_fill
@@ -2073,16 +3451,36 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_fossil_shell
   case sf_fossil_shell_fill
   case sf_francsign
+  case sf_francsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_francsign_building_classical
+  case sf_francsign_building_classical_fill
   case sf_francsign_circle
   case sf_francsign_circle_fill
+  case sf_francsign_gauge_chart_lefthalf_righthalf
+  case sf_francsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_francsign_ring
+  case sf_francsign_ring_dashed
   case sf_francsign_square
   case sf_francsign_square_fill
   case sf_frying_pan
   case sf_frying_pan_fill
+  case sf_fuel_filter_water
   case sf_fuelpump
+  case sf_fuelpump_and_filter
+  case sf_fuelpump_arrowtriangle_left
+  case sf_fuelpump_arrowtriangle_left_fill
+  case sf_fuelpump_arrowtriangle_right
+  case sf_fuelpump_arrowtriangle_right_fill
   case sf_fuelpump_circle
   case sf_fuelpump_circle_fill
+  case sf_fuelpump_exclamationmark
+  case sf_fuelpump_exclamationmark_fill
   case sf_fuelpump_fill
+  case sf_fuelpump_nozzle_and_drop
+  case sf_fuelpump_slash
+  case sf_fuelpump_slash_fill
+  case sf_fuelpump_thermometer
+  case sf_fuelpump_thermometer_fill
   case sf_function
   case sf_fx
   case sf_g_circle
@@ -2090,12 +3488,32 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_g_square
   case sf_g_square_fill
   case sf_gamecontroller
+  case sf_gamecontroller_circle
+  case sf_gamecontroller_circle_fill
   case sf_gamecontroller_fill
-  case sf_gauge_high
-  case sf_gauge_low
-  case sf_gauge_medium
-  case sf_gauge_medium_badge_minus
-  case sf_gauge_medium_badge_plus
+  case sf_gauge_chart_lefthalf_righthalf
+  case sf_gauge_chart_leftthird_topthird_rightthird
+  case sf_gauge_open
+  case sf_gauge_open_righthalf_dotted_with_needle_and_arrow_trianglehead_backward
+  case sf_gauge_open_with_lines_needle_33percent
+  case sf_gauge_open_with_lines_needle_33percent_and_arrow_trianglehead_from_0percent_to_50percent
+  case sf_gauge_open_with_lines_needle_33percent_and_arrowtriangle
+  case sf_gauge_open_with_lines_needle_67percent_and_arrowtriangle
+  case sf_gauge_open_with_lines_needle_67percent_and_arrowtriangle_and_car
+  case sf_gauge_open_with_lines_needle_84percent_exclamation
+  case sf_gauge_range_33to100_dotted_with_needle
+  case sf_gauge_with_dots_needle_0percent
+  case sf_gauge_with_dots_needle_100percent
+  case sf_gauge_with_dots_needle_33percent
+  case sf_gauge_with_dots_needle_50percent
+  case sf_gauge_with_dots_needle_67percent
+  case sf_gauge_with_dots_needle_bottom_0percent
+  case sf_gauge_with_dots_needle_bottom_100percent
+  case sf_gauge_with_dots_needle_bottom_50percent
+  case sf_gauge_with_dots_needle_bottom_50percent_badge_minus
+  case sf_gauge_with_dots_needle_bottom_50percent_badge_plus
+  case sf_gauge_with_needle
+  case sf_gauge_with_needle_fill
   case sf_gear
   case sf_gear_badge
   case sf_gear_badge_checkmark
@@ -2106,10 +3524,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_gearshape
   case sf_gearshape_2
   case sf_gearshape_2_fill
-  case sf_gearshape_arrow_triangle_2_circlepath
+  case sf_gearshape_arrow_trianglehead_2_clockwise_rotate_90
   case sf_gearshape_circle
   case sf_gearshape_circle_fill
   case sf_gearshape_fill
+  case sf_gearshift_layout_sixspeed
   case sf_gift
   case sf_gift_circle
   case sf_gift_circle_fill
@@ -2119,55 +3538,57 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_globe
   case sf_globe_americas
   case sf_globe_americas_fill
+  case sf_globe_and_person
   case sf_globe_asia_australia
   case sf_globe_asia_australia_fill
   case sf_globe_badge_chevron_backward
+  case sf_globe_badge_clock
+  case sf_globe_badge_clock_fill
   case sf_globe_central_south_asia
   case sf_globe_central_south_asia_fill
   case sf_globe_desk
   case sf_globe_desk_fill
   case sf_globe_europe_africa
   case sf_globe_europe_africa_fill
+  case sf_globe_fill
   case sf_glowplug
-  case sf_gobackward
-  case sf_gobackward_10
-  case sf_gobackward_15
-  case sf_gobackward_30
-  case sf_gobackward_45
-  case sf_gobackward_5
-  case sf_gobackward_60
-  case sf_gobackward_75
-  case sf_gobackward_90
-  case sf_gobackward_minus
-  case sf_goforward
-  case sf_goforward_10
-  case sf_goforward_15
-  case sf_goforward_30
-  case sf_goforward_45
-  case sf_goforward_5
-  case sf_goforward_60
-  case sf_goforward_75
-  case sf_goforward_90
-  case sf_goforward_plus
   case sf_graduationcap
   case sf_graduationcap_circle
   case sf_graduationcap_circle_fill
   case sf_graduationcap_fill
+  case sf_graph_2d
+  case sf_graph_3d
   case sf_greaterthan
   case sf_greaterthan_circle
   case sf_greaterthan_circle_fill
   case sf_greaterthan_square
   case sf_greaterthan_square_fill
+  case sf_greaterthanorequalto
+  case sf_greaterthanorequalto_circle
+  case sf_greaterthanorequalto_circle_fill
+  case sf_greaterthanorequalto_square
+  case sf_greaterthanorequalto_square_fill
   case sf_greetingcard
   case sf_greetingcard_fill
   case sf_grid
   case sf_grid_circle
   case sf_grid_circle_fill
   case sf_guaranisign
+  case sf_guaranisign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_guaranisign_building_classical
+  case sf_guaranisign_building_classical_fill
   case sf_guaranisign_circle
   case sf_guaranisign_circle_fill
+  case sf_guaranisign_gauge_chart_lefthalf_righthalf
+  case sf_guaranisign_gauge_chart_leftthird_topthird_rightthird
+  case sf_guaranisign_ring
+  case sf_guaranisign_ring_dashed
   case sf_guaranisign_square
   case sf_guaranisign_square_fill
+  case sf_guidepoint_horizontal
+  case sf_guidepoint_vertical
+  case sf_guidepoint_vertical_arrowtriangle_forward
+  case sf_guidepoint_vertical_numbers
   case sf_guitars
   case sf_guitars_fill
   case sf_gyroscope
@@ -2181,8 +3602,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_hammer_circle
   case sf_hammer_circle_fill
   case sf_hammer_fill
+  case sf_hammer_slash
+  case sf_hammer_slash_fill
   case sf_hand_draw
+  case sf_hand_draw_badge_ellipsis
+  case sf_hand_draw_badge_ellipsis_fill
   case sf_hand_draw_fill
+  case sf_hand_palm_facing
+  case sf_hand_palm_facing_fill
+  case sf_hand_pinch
+  case sf_hand_pinch_fill
   case sf_hand_point_down
   case sf_hand_point_down_fill
   case sf_hand_point_left
@@ -2191,9 +3620,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_hand_point_right_fill
   case sf_hand_point_up
   case sf_hand_point_up_braille
+  case sf_hand_point_up_braille_badge_ellipsis
+  case sf_hand_point_up_braille_badge_ellipsis_fill
   case sf_hand_point_up_braille_fill
   case sf_hand_point_up_fill
   case sf_hand_point_up_left
+  case sf_hand_point_up_left_and_text
+  case sf_hand_point_up_left_and_text_fill
   case sf_hand_point_up_left_fill
   case sf_hand_raised
   case sf_hand_raised_app
@@ -2205,34 +3638,58 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_hand_raised_fill
   case sf_hand_raised_fingers_spread
   case sf_hand_raised_fingers_spread_fill
+  case sf_hand_raised_palm_facing
+  case sf_hand_raised_palm_facing_fill
   case sf_hand_raised_slash
   case sf_hand_raised_slash_fill
   case sf_hand_raised_square
   case sf_hand_raised_square_fill
   case sf_hand_raised_square_on_square
   case sf_hand_raised_square_on_square_fill
+  case sf_hand_rays
+  case sf_hand_rays_fill
   case sf_hand_tap
   case sf_hand_tap_fill
   case sf_hand_thumbsdown
   case sf_hand_thumbsdown_circle
   case sf_hand_thumbsdown_circle_fill
   case sf_hand_thumbsdown_fill
+  case sf_hand_thumbsdown_filled_hand_thumbsup
+  case sf_hand_thumbsdown_hand_thumbsup
+  case sf_hand_thumbsdown_hand_thumbsup_fill
+  case sf_hand_thumbsdown_hand_thumbsup_filled
+  case sf_hand_thumbsdown_slash
+  case sf_hand_thumbsdown_slash_fill
   case sf_hand_thumbsup
   case sf_hand_thumbsup_circle
   case sf_hand_thumbsup_circle_fill
   case sf_hand_thumbsup_fill
+  case sf_hand_thumbsup_slash
+  case sf_hand_thumbsup_slash_fill
   case sf_hand_wave
   case sf_hand_wave_fill
   case sf_handbag
+  case sf_handbag_circle
+  case sf_handbag_circle_fill
   case sf_handbag_fill
+  case sf_handbag_sensor_tag_radiowaves_left_and_right
+  case sf_handbag_sensor_tag_radiowaves_left_and_right_fill
+  case sf_hands_and_sparkles
+  case sf_hands_and_sparkles_fill
   case sf_hands_clap
   case sf_hands_clap_fill
-  case sf_hands_sparkles
-  case sf_hands_sparkles_fill
+  case sf_hanger
   case sf_hare
+  case sf_hare_circle
+  case sf_hare_circle_fill
   case sf_hare_fill
+  case sf_hat_cap
+  case sf_hat_cap_fill
+  case sf_hat_widebrim
+  case sf_hat_widebrim_fill
   case sf_hazardsign
   case sf_hazardsign_fill
+  case sf_head_profile_vision_pro_remove
   case sf_headlight_daytime
   case sf_headlight_daytime_fill
   case sf_headlight_fog
@@ -2244,14 +3701,27 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_headphones
   case sf_headphones_circle
   case sf_headphones_circle_fill
+  case sf_headphones_dots
+  case sf_headphones_over_ear
+  case sf_headphones_sensor_tag_radiowaves_left_and_right
+  case sf_headphones_sensor_tag_radiowaves_left_and_right_fill
+  case sf_headphones_slash
+  case sf_headset
+  case sf_headset_circle
+  case sf_headset_circle_fill
   case sf_hearingdevice_and_signal_meter
   case sf_hearingdevice_and_signal_meter_fill
   case sf_hearingdevice_ear
   case sf_hearingdevice_ear_fill
   case sf_heart
+  case sf_heart_badge_bolt
+  case sf_heart_badge_bolt_fill
+  case sf_heart_badge_bolt_slash
+  case sf_heart_badge_bolt_slash_fill
   case sf_heart_circle
   case sf_heart_circle_fill
   case sf_heart_fill
+  case sf_heart_gauge_open
   case sf_heart_rectangle
   case sf_heart_rectangle_fill
   case sf_heart_slash
@@ -2260,12 +3730,21 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_heart_slash_fill
   case sf_heart_square
   case sf_heart_square_fill
+  case sf_heart_text_clipboard
+  case sf_heart_text_clipboard_fill
   case sf_heart_text_square
   case sf_heart_text_square_fill
   case sf_heat_element_windshield
+  case sf_heat_waves
+  case sf_heat_waves_and_fan
+  case sf_heat_waves_circle
+  case sf_heat_waves_circle_fill
+  case sf_heat_waves_gauge_open
   case sf_heater_vertical
   case sf_heater_vertical_fill
   case sf_helm
+  case sf_helmet
+  case sf_helmet_fill
   case sf_hexagon
   case sf_hexagon_bottomhalf_filled
   case sf_hexagon_fill
@@ -2276,36 +3755,120 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_hifireceiver_fill
   case sf_hifispeaker
   case sf_hifispeaker_2
+  case sf_hifispeaker_2_badge_checkmark
+  case sf_hifispeaker_2_badge_checkmark_fill
+  case sf_hifispeaker_2_badge_exclamationmark
+  case sf_hifispeaker_2_badge_exclamationmark_fill
+  case sf_hifispeaker_2_badge_minus
+  case sf_hifispeaker_2_badge_minus_fill
+  case sf_hifispeaker_2_badge_plus
+  case sf_hifispeaker_2_badge_plus_fill
   case sf_hifispeaker_2_fill
   case sf_hifispeaker_and_appletv
   case sf_hifispeaker_and_appletv_fill
   case sf_hifispeaker_and_homepod
+  case sf_hifispeaker_and_homepod_badge_checkmark
+  case sf_hifispeaker_and_homepod_badge_checkmark_fill
+  case sf_hifispeaker_and_homepod_badge_exclamationmark
+  case sf_hifispeaker_and_homepod_badge_exclamationmark_fill
+  case sf_hifispeaker_and_homepod_badge_minus
+  case sf_hifispeaker_and_homepod_badge_minus_fill
+  case sf_hifispeaker_and_homepod_badge_plus
+  case sf_hifispeaker_and_homepod_badge_plus_fill
   case sf_hifispeaker_and_homepod_fill
-  case sf_hifispeaker_and_homepodmini
-  case sf_hifispeaker_and_homepodmini_fill
+  case sf_hifispeaker_and_homepod_mini
+  case sf_hifispeaker_and_homepod_mini_badge_checkmark
+  case sf_hifispeaker_and_homepod_mini_badge_checkmark_fill
+  case sf_hifispeaker_and_homepod_mini_badge_exclamationmark
+  case sf_hifispeaker_and_homepod_mini_badge_exclamationmark_fill
+  case sf_hifispeaker_and_homepod_mini_badge_minus
+  case sf_hifispeaker_and_homepod_mini_badge_minus_fill
+  case sf_hifispeaker_and_homepod_mini_badge_plus
+  case sf_hifispeaker_and_homepod_mini_badge_plus_fill
+  case sf_hifispeaker_and_homepod_mini_fill
+  case sf_hifispeaker_arrow_forward
+  case sf_hifispeaker_arrow_forward_fill
+  case sf_hifispeaker_badge_checkmark
+  case sf_hifispeaker_badge_checkmark_fill
+  case sf_hifispeaker_badge_exclamationmark
+  case sf_hifispeaker_badge_exclamationmark_fill
+  case sf_hifispeaker_badge_minus
+  case sf_hifispeaker_badge_minus_fill
+  case sf_hifispeaker_badge_plus
+  case sf_hifispeaker_badge_plus_fill
   case sf_hifispeaker_fill
   case sf_highlighter
+  case sf_highlighter_badge_ellipsis
   case sf_hockey_puck
   case sf_hockey_puck_circle
   case sf_hockey_puck_circle_fill
   case sf_hockey_puck_fill
   case sf_hold_brakesignal
-  case sf_homekit
   case sf_homepod
   case sf_homepod_2
+  case sf_homepod_2_badge_checkmark
+  case sf_homepod_2_badge_checkmark_fill
+  case sf_homepod_2_badge_exclamationmark
+  case sf_homepod_2_badge_exclamationmark_fill
+  case sf_homepod_2_badge_minus
+  case sf_homepod_2_badge_minus_fill
+  case sf_homepod_2_badge_plus
+  case sf_homepod_2_badge_plus_fill
   case sf_homepod_2_fill
   case sf_homepod_and_appletv
   case sf_homepod_and_appletv_fill
-  case sf_homepod_and_homepodmini
-  case sf_homepod_and_homepodmini_fill
+  case sf_homepod_and_homepod_mini
+  case sf_homepod_and_homepod_mini_badge_checkmark
+  case sf_homepod_and_homepod_mini_badge_checkmark_fill
+  case sf_homepod_and_homepod_mini_badge_exclamationmark
+  case sf_homepod_and_homepod_mini_badge_exclamationmark_fill
+  case sf_homepod_and_homepod_mini_badge_minus
+  case sf_homepod_and_homepod_mini_badge_minus_fill
+  case sf_homepod_and_homepod_mini_badge_plus
+  case sf_homepod_and_homepod_mini_badge_plus_fill
+  case sf_homepod_and_homepod_mini_fill
+  case sf_homepod_arrow_forward
+  case sf_homepod_arrow_forward_fill
+  case sf_homepod_badge_checkmark
+  case sf_homepod_badge_checkmark_fill
+  case sf_homepod_badge_exclamationmark
+  case sf_homepod_badge_exclamationmark_fill
+  case sf_homepod_badge_minus
+  case sf_homepod_badge_minus_fill
+  case sf_homepod_badge_plus
+  case sf_homepod_badge_plus_fill
   case sf_homepod_fill
-  case sf_homepodmini
-  case sf_homepodmini_2
-  case sf_homepodmini_2_fill
-  case sf_homepodmini_and_appletv
-  case sf_homepodmini_and_appletv_fill
-  case sf_homepodmini_fill
+  case sf_homepod_mini
+  case sf_homepod_mini_2
+  case sf_homepod_mini_2_badge_checkmark
+  case sf_homepod_mini_2_badge_checkmark_fill
+  case sf_homepod_mini_2_badge_exclamationmark
+  case sf_homepod_mini_2_badge_exclamationmark_fill
+  case sf_homepod_mini_2_badge_minus
+  case sf_homepod_mini_2_badge_minus_fill
+  case sf_homepod_mini_2_badge_plus
+  case sf_homepod_mini_2_badge_plus_fill
+  case sf_homepod_mini_2_fill
+  case sf_homepod_mini_and_appletv
+  case sf_homepod_mini_and_appletv_fill
+  case sf_homepod_mini_arrow_forward
+  case sf_homepod_mini_arrow_forward_fill
+  case sf_homepod_mini_badge_checkmark
+  case sf_homepod_mini_badge_checkmark_fill
+  case sf_homepod_mini_badge_exclamationmark
+  case sf_homepod_mini_badge_exclamationmark_fill
+  case sf_homepod_mini_badge_minus
+  case sf_homepod_mini_badge_minus_fill
+  case sf_homepod_mini_badge_plus
+  case sf_homepod_mini_badge_plus_fill
+  case sf_homepod_mini_fill
+  case sf_horn
+  case sf_horn_blast
+  case sf_horn_blast_fill
+  case sf_horn_fill
   case sf_hourglass
+  case sf_hourglass_badge_eye
+  case sf_hourglass_badge_lock
   case sf_hourglass_badge_plus
   case sf_hourglass_bottomhalf_filled
   case sf_hourglass_circle
@@ -2316,6 +3879,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_house_and_flag_circle
   case sf_house_and_flag_circle_fill
   case sf_house_and_flag_fill
+  case sf_house_badge_exclamationmark
+  case sf_house_badge_exclamationmark_fill
+  case sf_house_badge_wifi
+  case sf_house_badge_wifi_fill
   case sf_house_circle
   case sf_house_circle_fill
   case sf_house_fill
@@ -2323,20 +3890,36 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_house_lodge_circle
   case sf_house_lodge_circle_fill
   case sf_house_lodge_fill
+  case sf_house_slash
+  case sf_house_slash_fill
   case sf_hryvniasign
+  case sf_hryvniasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_hryvniasign_building_classical
+  case sf_hryvniasign_building_classical_fill
   case sf_hryvniasign_circle
   case sf_hryvniasign_circle_fill
+  case sf_hryvniasign_gauge_chart_lefthalf_righthalf
+  case sf_hryvniasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_hryvniasign_ring
+  case sf_hryvniasign_ring_dashed
   case sf_hryvniasign_square
   case sf_hryvniasign_square_fill
   case sf_humidifier
   case sf_humidifier_and_droplets
   case sf_humidifier_and_droplets_fill
+  case sf_humidifier_and_ellipsis
+  case sf_humidifier_and_ellipsis_fill
   case sf_humidifier_fill
   case sf_humidity
   case sf_humidity_fill
   case sf_hurricane
   case sf_hurricane_circle
   case sf_hurricane_circle_fill
+  case sf_hydrogen
+  case sf_hydrogen_circle
+  case sf_hydrogen_circle_fill
+  case sf_hydrogen_square
+  case sf_hydrogen_square_fill
   case sf_i_circle
   case sf_i_circle_fill
   case sf_i_square
@@ -2348,6 +3931,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_icloud_and_arrow_up_fill
   case sf_icloud_circle
   case sf_icloud_circle_fill
+  case sf_icloud_dashed
   case sf_icloud_fill
   case sf_icloud_slash
   case sf_icloud_slash_fill
@@ -2356,95 +3940,316 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_increase_indent
   case sf_increase_quotelevel
   case sf_indianrupeesign
+  case sf_indianrupeesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_indianrupeesign_building_classical
+  case sf_indianrupeesign_building_classical_fill
   case sf_indianrupeesign_circle
   case sf_indianrupeesign_circle_fill
+  case sf_indianrupeesign_gauge_chart_lefthalf_righthalf
+  case sf_indianrupeesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_indianrupeesign_ring
+  case sf_indianrupeesign_ring_dashed
   case sf_indianrupeesign_square
   case sf_indianrupeesign_square_fill
   case sf_infinity
   case sf_infinity_circle
   case sf_infinity_circle_fill
   case sf_info
+  case sf_info_app
+  case sf_info_app_fill
   case sf_info_bubble
   case sf_info_bubble_fill
   case sf_info_circle
+  case sf_info_circle_badge
+  case sf_info_circle_badge_fill
   case sf_info_circle_fill
+  case sf_info_circle_text_page
+  case sf_info_circle_text_page_fill
   case sf_info_square
   case sf_info_square_fill
+  case sf_info_triangle
+  case sf_info_triangle_fill
   case sf_info_windshield
+  case sf_inhaler
+  case sf_inhaler_fill
+  case sf_inset_filled_applewatch_case
+  case sf_inset_filled_bottomhalf_rectangle
+  case sf_inset_filled_bottomhalf_rectangle_portrait
+  case sf_inset_filled_bottomhalf_tophalf_rectangle
+  case sf_inset_filled_bottomleading_bottomtrailing_rectangle
+  case sf_inset_filled_bottomleading_rectangle
+  case sf_inset_filled_bottomleading_rectangle_portrait
+  case sf_inset_filled_bottomleft_bottomright_rectangle
+  case sf_inset_filled_bottomleft_rectangle
+  case sf_inset_filled_bottomleft_rectangle_portrait
+  case sf_inset_filled_bottomright_rectangle
+  case sf_inset_filled_bottomright_rectangle_portrait
+  case sf_inset_filled_bottomthird_rectangle
+  case sf_inset_filled_bottomthird_rectangle_portrait
+  case sf_inset_filled_bottomthird_square
+  case sf_inset_filled_bottomtrailing_rectangle
+  case sf_inset_filled_bottomtrailing_rectangle_portrait
+  case sf_inset_filled_bubble
+  case sf_inset_filled_capsule
+  case sf_inset_filled_capsule_portrait
+  case sf_inset_filled_center_rectangle
+  case sf_inset_filled_center_rectangle_badge_plus
+  case sf_inset_filled_center_rectangle_portrait
+  case sf_inset_filled_circle
+  case sf_inset_filled_circle_dashed
+  case sf_inset_filled_circle_slash
+  case sf_inset_filled_diamond
+  case sf_inset_filled_leadinghalf_arrow_leading_rectangle
+  case sf_inset_filled_leadinghalf_arrowtriangle_backward_rectangle
+  case sf_inset_filled_leadinghalf_rectangle
+  case sf_inset_filled_leadinghalf_rectangle_portrait
+  case sf_inset_filled_leadinghalf_toptrailing_bottomtrailing_rectangle
+  case sf_inset_filled_leadinghalf_trailinghalf_rectangle
+  case sf_inset_filled_leadingthird_rectangle
+  case sf_inset_filled_leadingthird_rectangle_badge_xmark
+  case sf_inset_filled_leadingthird_rectangle_portrait
+  case sf_inset_filled_leadingthird_square
+  case sf_inset_filled_lefthalf_arrow_left_rectangle
+  case sf_inset_filled_lefthalf_arrowtriangle_left_rectangle
+  case sf_inset_filled_lefthalf_rectangle
+  case sf_inset_filled_lefthalf_rectangle_portrait
+  case sf_inset_filled_lefthalf_righthalf_rectangle
+  case sf_inset_filled_lefthalf_topright_bottomright_rectangle
+  case sf_inset_filled_leftthird_middlethird_rightthird_rectangle
+  case sf_inset_filled_leftthird_rectangle
+  case sf_inset_filled_leftthird_rectangle_badge_xmark
+  case sf_inset_filled_leftthird_rectangle_portrait
+  case sf_inset_filled_leftthird_square
+  case sf_inset_filled_oval
+  case sf_inset_filled_oval_portrait
+  case sf_inset_filled_pano
+  case sf_inset_filled_rectangle
+  case sf_inset_filled_rectangle_and_person
+  case sf_inset_filled_rectangle_and_person_filled_circle
+  case sf_inset_filled_rectangle_and_person_filled_circle_fill
+  case sf_inset_filled_rectangle_and_person_slash
+  case sf_inset_filled_rectangle_and_pointer_arrow
+  case sf_inset_filled_rectangle_badge_record
+  case sf_inset_filled_rectangle_on_rectangle
+  case sf_inset_filled_rectangle_portrait
+  case sf_inset_filled_righthalf_arrow_right_rectangle
+  case sf_inset_filled_righthalf_arrowtriangle_right_rectangle
+  case sf_inset_filled_righthalf_lefthalf_rectangle
+  case sf_inset_filled_righthalf_rectangle
+  case sf_inset_filled_righthalf_rectangle_portrait
+  case sf_inset_filled_rightthird_rectangle
+  case sf_inset_filled_rightthird_rectangle_badge_xmark
+  case sf_inset_filled_rightthird_rectangle_portrait
+  case sf_inset_filled_rightthird_square
+  case sf_inset_filled_square
+  case sf_inset_filled_square_dashed
+  case sf_inset_filled_square_dashed_micro
+  case sf_inset_filled_tophalf_bottomhalf_rectangle
+  case sf_inset_filled_tophalf_bottomleft_bottomright_rectangle
+  case sf_inset_filled_tophalf_rectangle
+  case sf_inset_filled_tophalf_rectangle_portrait
+  case sf_inset_filled_topleading_bottomleading_trailinghalf_rectangle
+  case sf_inset_filled_topleading_rectangle
+  case sf_inset_filled_topleading_rectangle_portrait
+  case sf_inset_filled_topleft_bottomleft_righthalf_rectangle
+  case sf_inset_filled_topleft_rectangle
+  case sf_inset_filled_topleft_rectangle_portrait
+  case sf_inset_filled_topleft_topright_bottomhalf_rectangle
+  case sf_inset_filled_topleft_topright_bottomleft_bottomright_rectangle
+  case sf_inset_filled_topright_rectangle
+  case sf_inset_filled_topright_rectangle_portrait
+  case sf_inset_filled_topthird_middlethird_bottomthird_rectangle
+  case sf_inset_filled_topthird_middlethird_bottomthird_trailinghalf_rectangle_split_2x1
+  case sf_inset_filled_topthird_rectangle
+  case sf_inset_filled_topthird_rectangle_portrait
+  case sf_inset_filled_topthird_square
+  case sf_inset_filled_toptrailing_rectangle
+  case sf_inset_filled_toptrailing_rectangle_portrait
+  case sf_inset_filled_trailinghalf_arrow_trailing_rectangle
+  case sf_inset_filled_trailinghalf_arrowtriangle_forward_rectangle
+  case sf_inset_filled_trailinghalf_leadinghalf_rectangle
+  case sf_inset_filled_trailinghalf_rectangle
+  case sf_inset_filled_trailinghalf_rectangle_portrait
+  case sf_inset_filled_trailingthird_rectangle
+  case sf_inset_filled_trailingthird_rectangle_badge_xmark
+  case sf_inset_filled_trailingthird_rectangle_portrait
+  case sf_inset_filled_trailingthird_square
+  case sf_inset_filled_triangle
+  case sf_inset_filled_tv
+  case sf_inset_left_half_filled_square_dashed_micro
+  case sf_inset_left_half_square_dashed_micro
+  case sf_inset_square_dashed_micro
+  case sf_interface_window
+  case sf_interface_window_and_pointer_arrow
+  case sf_interface_window_badge_plus
+  case sf_interface_window_dashed
+  case sf_interface_window_on_rectangle
+  case sf_interface_window_on_rectangle_dashed
+  case sf_interface_window_stack
   case sf_internaldrive
   case sf_internaldrive_fill
   case sf_ipad
   case sf_ipad_and_arrow_forward
-  case sf_ipad_and_iphone
-  case sf_ipad_and_iphone_slash
+  case sf_ipad_badge_checkmark
+  case sf_ipad_badge_exclamationmark
+  case sf_ipad_badge_location
   case sf_ipad_badge_play
+  case sf_ipad_case
+  case sf_ipad_case_and_iphone_case
   case sf_ipad_gen1
+  case sf_ipad_gen1_badge_exclamationmark
+  case sf_ipad_gen1_badge_location
   case sf_ipad_gen1_badge_play
+  case sf_ipad_gen1_crop_homebutton_circle
   case sf_ipad_gen1_landscape
+  case sf_ipad_gen1_landscape_badge_exclamationmark
+  case sf_ipad_gen1_landscape_badge_location
   case sf_ipad_gen1_landscape_badge_play
+  case sf_ipad_gen1_landscape_slash
+  case sf_ipad_gen1_sizes
+  case sf_ipad_gen1_slash
   case sf_ipad_gen2
+  case sf_ipad_gen2_badge_exclamationmark
+  case sf_ipad_gen2_badge_location
   case sf_ipad_gen2_badge_play
   case sf_ipad_gen2_landscape
+  case sf_ipad_gen2_landscape_badge_exclamationmark
+  case sf_ipad_gen2_landscape_badge_location
   case sf_ipad_gen2_landscape_badge_play
+  case sf_ipad_gen2_landscape_slash
+  case sf_ipad_gen2_sizes
+  case sf_ipad_gen2_slash
   case sf_ipad_landscape
+  case sf_ipad_landscape_and_applewatch
+  case sf_ipad_landscape_and_iphone
+  case sf_ipad_landscape_and_iphone_slash
+  case sf_ipad_landscape_and_ipod
+  case sf_ipad_landscape_badge_exclamationmark
+  case sf_ipad_landscape_badge_location
   case sf_ipad_landscape_badge_play
   case sf_ipad_rear_camera
+  case sf_ipad_sizes
   case sf_iphone
-  case sf_iphone_and_arrow_forward
+  case sf_iphone_and_arrow_forward_inward
+  case sf_iphone_and_arrow_forward_outward
+  case sf_iphone_and_arrow_left_and_arrow_right_inward
+  case sf_iphone_and_arrow_right_inward
+  case sf_iphone_and_arrow_right_outward
+  case sf_iphone_and_ipod
+  case sf_iphone_and_vision_pro
+  case sf_iphone_app_switcher
+  case sf_iphone_badge_checkmark
+  case sf_iphone_badge_exclamationmark
+  case sf_iphone_badge_location
   case sf_iphone_badge_play
+  case sf_iphone_case
   case sf_iphone_circle
   case sf_iphone_circle_fill
+  case sf_iphone_crop_circle
+  case sf_iphone_duo
+  case sf_iphone_duo_and_arrow_top_and_arrow_right_inward
+  case sf_iphone_duo_badge_checkmark
+  case sf_iphone_duo_badge_exclamationmark
+  case sf_iphone_duo_badge_location
+  case sf_iphone_duo_badge_play
+  case sf_iphone_duo_case
+  case sf_iphone_duo_case_open_landscape
+  case sf_iphone_duo_case_open_portrait
+  case sf_iphone_duo_motion
+  case sf_iphone_duo_open_landscape
+  case sf_iphone_duo_open_partial_landscape
+  case sf_iphone_duo_open_partial_portrait
+  case sf_iphone_duo_open_portrait
+  case sf_iphone_duo_radiowaves_left_and_right
+  case sf_iphone_duo_rear_camera
+  case sf_iphone_duo_rear_camera_badge_checkmark
+  case sf_iphone_duo_rear_camera_badge_plus
+  case sf_iphone_duo_rear_camera_badge_scope
+  case sf_iphone_duo_rear_camera_trianglebadge_exclamationmark
+  case sf_iphone_duo_rear_open_landscape
+  case sf_iphone_duo_seated
+  case sf_iphone_duo_slash
+  case sf_iphone_duo_standing_landscape
+  case sf_iphone_duo_standing_portrait
   case sf_iphone_gen1
+  case sf_iphone_gen1_and_arrow_left
+  case sf_iphone_gen1_badge_exclamationmark
+  case sf_iphone_gen1_badge_location
   case sf_iphone_gen1_badge_play
   case sf_iphone_gen1_circle
   case sf_iphone_gen1_circle_fill
+  case sf_iphone_gen1_crop_circle
+  case sf_iphone_gen1_crop_homebutton_circle
   case sf_iphone_gen1_landscape
+  case sf_iphone_gen1_landscape_slash
+  case sf_iphone_gen1_motion
   case sf_iphone_gen1_radiowaves_left_and_right
   case sf_iphone_gen1_radiowaves_left_and_right_circle
   case sf_iphone_gen1_radiowaves_left_and_right_circle_fill
+  case sf_iphone_gen1_sizes
   case sf_iphone_gen1_slash
   case sf_iphone_gen1_slash_circle
   case sf_iphone_gen1_slash_circle_fill
   case sf_iphone_gen2
+  case sf_iphone_gen2_and_arrow_left_and_arrow_right_inward
+  case sf_iphone_gen2_badge_exclamationmark
+  case sf_iphone_gen2_badge_location
   case sf_iphone_gen2_badge_play
   case sf_iphone_gen2_circle
   case sf_iphone_gen2_circle_fill
+  case sf_iphone_gen2_crop_circle
   case sf_iphone_gen2_landscape
+  case sf_iphone_gen2_landscape_slash
+  case sf_iphone_gen2_motion
   case sf_iphone_gen2_radiowaves_left_and_right
   case sf_iphone_gen2_radiowaves_left_and_right_circle
   case sf_iphone_gen2_radiowaves_left_and_right_circle_fill
+  case sf_iphone_gen2_sizes
   case sf_iphone_gen2_slash
   case sf_iphone_gen2_slash_circle
   case sf_iphone_gen2_slash_circle_fill
   case sf_iphone_gen3
+  case sf_iphone_gen3_and_arrow_left_and_arrow_right_inward
+  case sf_iphone_gen3_badge_exclamationmark
+  case sf_iphone_gen3_badge_location
   case sf_iphone_gen3_badge_play
   case sf_iphone_gen3_circle
   case sf_iphone_gen3_circle_fill
+  case sf_iphone_gen3_crop_circle
   case sf_iphone_gen3_landscape
+  case sf_iphone_gen3_landscape_slash
+  case sf_iphone_gen3_motion
   case sf_iphone_gen3_radiowaves_left_and_right
   case sf_iphone_gen3_radiowaves_left_and_right_circle
   case sf_iphone_gen3_radiowaves_left_and_right_circle_fill
+  case sf_iphone_gen3_sizes
   case sf_iphone_gen3_slash
   case sf_iphone_gen3_slash_circle
   case sf_iphone_gen3_slash_circle_fill
   case sf_iphone_landscape
+  case sf_iphone_motion
+  case sf_iphone_pattern_diagonalline
+  case sf_iphone_pattern_diagonalline_on_rectangle_portrait_dashed
   case sf_iphone_radiowaves_left_and_right
   case sf_iphone_radiowaves_left_and_right_circle
   case sf_iphone_radiowaves_left_and_right_circle_fill
   case sf_iphone_rear_camera
+  case sf_iphone_sizes
   case sf_iphone_slash
   case sf_iphone_slash_circle
   case sf_iphone_slash_circle_fill
   case sf_iphone_smartbatterycase_gen1
   case sf_iphone_smartbatterycase_gen2
   case sf_ipod
-  case sf_ipodshuffle_gen1
-  case sf_ipodshuffle_gen2
-  case sf_ipodshuffle_gen3
-  case sf_ipodshuffle_gen4
-  case sf_ipodtouch
-  case sf_ipodtouch_landscape
-  case sf_ipodtouch_slash
+  case sf_ipod_and_applewatch
+  case sf_ipod_and_vision_pro
+  case sf_ipod_shuffle_gen1
+  case sf_ipod_shuffle_gen2
+  case sf_ipod_shuffle_gen3
+  case sf_ipod_shuffle_gen4
+  case sf_ipod_touch
+  case sf_ipod_touch_landscape
+  case sf_ipod_touch_slash
   case sf_italic
   case sf_ivfluid_bag
   case sf_ivfluid_bag_fill
@@ -2454,12 +4259,31 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_j_square_fill
   case sf_j_square_on_square
   case sf_j_square_on_square_fill
+  case sf_jacket
+  case sf_jacket_circle
+  case sf_jacket_circle_fill
+  case sf_jacket_fill
+  case sf_jacket_sensor_tag_radiowaves_left_and_right
+  case sf_jacket_sensor_tag_radiowaves_left_and_right_fill
   case sf_k
   case sf_k_circle
   case sf_k_circle_fill
   case sf_k_square
   case sf_k_square_fill
+  case sf_kashida_arabic
   case sf_key
+  case sf_key_2_on_ring
+  case sf_key_2_on_ring_fill
+  case sf_key_car_radiowaves_forward
+  case sf_key_car_radiowaves_forward_fill
+  case sf_key_car_side
+  case sf_key_car_side_fill
+  case sf_key_card
+  case sf_key_card_fill
+  case sf_key_circle
+  case sf_key_circle_fill
+  case sf_key_convertible_side
+  case sf_key_convertible_side_fill
   case sf_key_fill
   case sf_key_horizontal
   case sf_key_horizontal_fill
@@ -2467,6 +4291,18 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_key_icloud_fill
   case sf_key_radiowaves_forward
   case sf_key_radiowaves_forward_fill
+  case sf_key_radiowaves_forward_slash
+  case sf_key_radiowaves_forward_slash_fill
+  case sf_key_sensor_tag_radiowaves_left_and_right
+  case sf_key_sensor_tag_radiowaves_left_and_right_fill
+  case sf_key_shield
+  case sf_key_shield_fill
+  case sf_key_slash
+  case sf_key_slash_fill
+  case sf_key_suv_side
+  case sf_key_suv_side_fill
+  case sf_key_truck_pickup_side
+  case sf_key_truck_pickup_side_fill
   case sf_key_viewfinder
   case sf_keyboard
   case sf_keyboard_badge_ellipsis
@@ -2478,23 +4314,28 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_keyboard_chevron_compact_left
   case sf_keyboard_chevron_compact_left_fill
   case sf_keyboard_fill
-  case sf_keyboard_macwindow
+  case sf_keyboard_interface_window
   case sf_keyboard_onehanded_left
   case sf_keyboard_onehanded_left_fill
   case sf_keyboard_onehanded_right
   case sf_keyboard_onehanded_right_fill
   case sf_kipsign
+  case sf_kipsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_kipsign_building_classical
+  case sf_kipsign_building_classical_fill
   case sf_kipsign_circle
   case sf_kipsign_circle_fill
+  case sf_kipsign_gauge_chart_lefthalf_righthalf
+  case sf_kipsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_kipsign_ring
+  case sf_kipsign_ring_dashed
   case sf_kipsign_square
   case sf_kipsign_square_fill
   case sf_kph
   case sf_kph_circle
   case sf_kph_circle_fill
-  case sf_l1_rectangle_roundedbottom
-  case sf_l1_rectangle_roundedbottom_fill
-  case sf_l2_rectangle_roundedtop
-  case sf_l2_rectangle_roundedtop_fill
+  case sf_l_button_roundedbottom_horizontal
+  case sf_l_button_roundedbottom_horizontal_fill
   case sf_l_circle
   case sf_l_circle_fill
   case sf_l_joystick
@@ -2509,12 +4350,30 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_l_joystick_tilt_right_fill
   case sf_l_joystick_tilt_up
   case sf_l_joystick_tilt_up_fill
-  case sf_l_rectangle_roundedbottom
-  case sf_l_rectangle_roundedbottom_fill
   case sf_l_square
   case sf_l_square_fill
+  case sf_l1_button_roundedbottom_horizontal
+  case sf_l1_button_roundedbottom_horizontal_fill
+  case sf_l1_circle
+  case sf_l1_circle_fill
+  case sf_l2_button_angledtop_vertical_left
+  case sf_l2_button_angledtop_vertical_left_fill
+  case sf_l2_button_roundedtop_horizontal
+  case sf_l2_button_roundedtop_horizontal_fill
+  case sf_l2_circle
+  case sf_l2_circle_fill
+  case sf_l3_button_angledbottom_horizontal_left
+  case sf_l3_button_angledbottom_horizontal_left_fill
+  case sf_l4_button_horizontal
+  case sf_l4_button_horizontal_fill
   case sf_ladybug
+  case sf_ladybug_circle
+  case sf_ladybug_circle_fill
   case sf_ladybug_fill
+  case sf_ladybug_slash
+  case sf_ladybug_slash_circle
+  case sf_ladybug_slash_circle_fill
+  case sf_ladybug_slash_fill
   case sf_lamp_ceiling
   case sf_lamp_ceiling_fill
   case sf_lamp_ceiling_inverse
@@ -2529,33 +4388,56 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_lanyardcard_fill
   case sf_laptopcomputer
   case sf_laptopcomputer_and_arrow_down
+  case sf_laptopcomputer_badge_checkmark
+  case sf_laptopcomputer_display_clean
   case sf_laptopcomputer_slash
   case sf_laptopcomputer_trianglebadge_exclamationmark
   case sf_larisign
+  case sf_larisign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_larisign_building_classical
+  case sf_larisign_building_classical_fill
   case sf_larisign_circle
   case sf_larisign_circle_fill
+  case sf_larisign_gauge_chart_lefthalf_righthalf
+  case sf_larisign_gauge_chart_leftthird_topthird_rightthird
+  case sf_larisign_ring
+  case sf_larisign_ring_dashed
   case sf_larisign_square
   case sf_larisign_square_fill
+  case sf_laser_burst
   case sf_lasso
-  case sf_lasso_and_sparkles
+  case sf_lasso_badge_sparkles
   case sf_latch_2_case
   case sf_latch_2_case_fill
   case sf_laurel_leading
+  case sf_laurel_leading_laurel_trailing
   case sf_laurel_trailing
-  case sf_lb_rectangle_roundedbottom
-  case sf_lb_rectangle_roundedbottom_fill
+  case sf_lb_button_roundedbottom_horizontal
+  case sf_lb_button_roundedbottom_horizontal_fill
+  case sf_lb_circle
+  case sf_lb_circle_fill
   case sf_leaf
-  case sf_leaf_arrow_triangle_circlepath
+  case sf_leaf_arrow_trianglehead_clockwise
   case sf_leaf_circle
   case sf_leaf_circle_fill
   case sf_leaf_fill
+  case sf_left
+  case sf_left_circle
+  case sf_left_circle_fill
   case sf_lessthan
   case sf_lessthan_circle
   case sf_lessthan_circle_fill
   case sf_lessthan_square
   case sf_lessthan_square_fill
+  case sf_lessthanorequalto
+  case sf_lessthanorequalto_circle
+  case sf_lessthanorequalto_circle_fill
+  case sf_lessthanorequalto_square
+  case sf_lessthanorequalto_square_fill
   case sf_level
   case sf_level_fill
+  case sf_licenseplate
+  case sf_licenseplate_fill
   case sf_lifepreserver
   case sf_lifepreserver_fill
   case sf_light_beacon_max
@@ -2583,6 +4465,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_light_ribbon_fill
   case sf_light_strip_2
   case sf_light_strip_2_fill
+  case sf_light_tube_rays
   case sf_lightbulb
   case sf_lightbulb_2
   case sf_lightbulb_2_fill
@@ -2593,8 +4476,17 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_lightbulb_led_fill
   case sf_lightbulb_led_wide
   case sf_lightbulb_led_wide_fill
+  case sf_lightbulb_max
+  case sf_lightbulb_max_fill
+  case sf_lightbulb_min
+  case sf_lightbulb_min_badge_exclamationmark
+  case sf_lightbulb_min_badge_exclamationmark_fill
+  case sf_lightbulb_min_fill
   case sf_lightbulb_slash
   case sf_lightbulb_slash_fill
+  case sf_lightrail
+  case sf_lightrail_fill
+  case sf_lightspectrum_horizontal
   case sf_lightswitch_off
   case sf_lightswitch_off_fill
   case sf_lightswitch_off_square
@@ -2608,15 +4500,20 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_line_3_crossed_swirl_circle
   case sf_line_3_crossed_swirl_circle_fill
   case sf_line_3_horizontal
+  case sf_line_3_horizontal_button_angledtop_vertical_right
+  case sf_line_3_horizontal_button_angledtop_vertical_right_fill
   case sf_line_3_horizontal_circle
   case sf_line_3_horizontal_circle_fill
   case sf_line_3_horizontal_decrease
   case sf_line_3_horizontal_decrease_circle
   case sf_line_3_horizontal_decrease_circle_fill
   case sf_line_diagonal
-  case sf_line_diagonal_arrow
+  case sf_line_diagonal_trianglehead_up_right
+  case sf_line_diagonal_trianglehead_up_right_left_down
   case sf_line_horizontal_star_fill_line_horizontal
   case sf_lines_measurement_horizontal
+  case sf_lines_measurement_horizontal_aligned_bottom
+  case sf_lines_measurement_vertical
   case sf_lineweight
   case sf_link
   case sf_link_badge_plus
@@ -2625,36 +4522,53 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_link_icloud
   case sf_link_icloud_fill
   case sf_lirasign
+  case sf_lirasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_lirasign_building_classical
+  case sf_lirasign_building_classical_fill
   case sf_lirasign_circle
   case sf_lirasign_circle_fill
+  case sf_lirasign_gauge_chart_lefthalf_righthalf
+  case sf_lirasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_lirasign_ring
+  case sf_lirasign_ring_dashed
   case sf_lirasign_square
   case sf_lirasign_square_fill
   case sf_list_and_film
   case sf_list_bullet
+  case sf_list_bullet_badge_ellipsis
   case sf_list_bullet_below_rectangle
   case sf_list_bullet_circle
   case sf_list_bullet_circle_fill
   case sf_list_bullet_clipboard
   case sf_list_bullet_clipboard_fill
   case sf_list_bullet_indent
+  case sf_list_bullet_page
+  case sf_list_bullet_page_fill
   case sf_list_bullet_rectangle
   case sf_list_bullet_rectangle_fill
-  case sf_list_bullet_rectangle_portrait
-  case sf_list_bullet_rectangle_portrait_fill
   case sf_list_clipboard
   case sf_list_clipboard_fill
   case sf_list_dash
+  case sf_list_dash_badge_ellipsis
   case sf_list_dash_header_rectangle
+  case sf_list_dash_header_rectangle_fill
   case sf_list_number
+  case sf_list_number_badge_ellipsis
   case sf_list_star
   case sf_list_triangle
   case sf_livephoto
-  case sf_livephoto_badge_a
+  case sf_livephoto_badge_automatic
   case sf_livephoto_play
   case sf_livephoto_slash
   case sf_lizard
+  case sf_lizard_circle
+  case sf_lizard_circle_fill
   case sf_lizard_fill
+  case sf_lm_button_horizontal
+  case sf_lm_button_horizontal_fill
   case sf_location
+  case sf_location_app
+  case sf_location_app_fill
   case sf_location_circle
   case sf_location_circle_fill
   case sf_location_fill
@@ -2674,18 +4588,29 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_location_square_fill
   case sf_location_viewfinder
   case sf_lock
+  case sf_lock_app_dashed
   case sf_lock_applewatch
+  case sf_lock_badge_checkmark
+  case sf_lock_badge_checkmark_fill
+  case sf_lock_badge_clock
+  case sf_lock_badge_clock_fill
+  case sf_lock_badge_xmark
+  case sf_lock_badge_xmark_fill
   case sf_lock_circle
+  case sf_lock_circle_dotted
   case sf_lock_circle_fill
   case sf_lock_desktopcomputer
   case sf_lock_display
-  case sf_lock_doc
-  case sf_lock_doc_fill
+  case sf_lock_document
+  case sf_lock_document_fill
   case sf_lock_fill
+  case sf_lock_heart
+  case sf_lock_heart_fill
   case sf_lock_icloud
   case sf_lock_icloud_fill
   case sf_lock_ipad
   case sf_lock_iphone
+  case sf_lock_iphone_duo
   case sf_lock_laptopcomputer
   case sf_lock_open
   case sf_lock_open_applewatch
@@ -2694,13 +4619,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_lock_open_fill
   case sf_lock_open_ipad
   case sf_lock_open_iphone
+  case sf_lock_open_iphone_duo
   case sf_lock_open_laptopcomputer
   case sf_lock_open_rotation
   case sf_lock_open_trianglebadge_exclamationmark
   case sf_lock_open_trianglebadge_exclamationmark_fill
   case sf_lock_rectangle
+  case sf_lock_rectangle_dashed
   case sf_lock_rectangle_fill
   case sf_lock_rectangle_on_rectangle
+  case sf_lock_rectangle_on_rectangle_dashed
   case sf_lock_rectangle_on_rectangle_fill
   case sf_lock_rectangle_stack
   case sf_lock_rectangle_stack_fill
@@ -2710,36 +4638,100 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_lock_slash
   case sf_lock_slash_fill
   case sf_lock_square
+  case sf_lock_square_dashed
   case sf_lock_square_fill
   case sf_lock_square_stack
   case sf_lock_square_stack_fill
   case sf_lock_trianglebadge_exclamationmark
   case sf_lock_trianglebadge_exclamationmark_fill
+  case sf_long_text_page_and_pencil
+  case sf_long_text_page_and_pencil_fill
   case sf_loupe
-  case sf_lt_rectangle_roundedtop
-  case sf_lt_rectangle_roundedtop_fill
+  case sf_lsb_button_angledbottom_horizontal_left
+  case sf_lsb_button_angledbottom_horizontal_left_fill
+  case sf_lt_button_roundedtop_horizontal
+  case sf_lt_button_roundedtop_horizontal_fill
+  case sf_lt_circle
+  case sf_lt_circle_fill
   case sf_lungs
   case sf_lungs_fill
   case sf_m_circle
   case sf_m_circle_fill
   case sf_m_square
   case sf_m_square_fill
+  case sf_m1_button_horizontal
+  case sf_m1_button_horizontal_fill
+  case sf_m2_button_horizontal
+  case sf_m2_button_horizontal_fill
+  case sf_m3_button_horizontal
+  case sf_m3_button_horizontal_fill
+  case sf_m4_button_horizontal
+  case sf_m4_button_horizontal_fill
+  case sf_macbook
+  case sf_macbook_and_applewatch
   case sf_macbook_and_ipad
   case sf_macbook_and_iphone
+  case sf_macbook_and_ipod
+  case sf_macbook_and_vision_pro
+  case sf_macbook_badge_checkmark
+  case sf_macbook_badge_exclamationmark
+  case sf_macbook_badge_shield_checkmark
+  case sf_macbook_gen1
+  case sf_macbook_gen1_badge_checkmark
+  case sf_macbook_gen1_badge_exclamationmark
+  case sf_macbook_gen1_sizes
+  case sf_macbook_gen2
+  case sf_macbook_gen2_badge_checkmark
+  case sf_macbook_gen2_badge_exclamationmark
+  case sf_macbook_gen2_sizes
+  case sf_macbook_sizes
+  case sf_macbook_slash
+  case sf_macbook_trianglebadge_exclamationmark
   case sf_macmini
+  case sf_macmini_badge_checkmark
+  case sf_macmini_badge_checkmark_fill
+  case sf_macmini_badge_exclamationmark
+  case sf_macmini_badge_exclamationmark_fill
   case sf_macmini_fill
+  case sf_macmini_gen2
+  case sf_macmini_gen2_badge_checkmark
+  case sf_macmini_gen2_badge_checkmark_fill
+  case sf_macmini_gen2_badge_exclamationmark
+  case sf_macmini_gen2_badge_exclamationmark_fill
+  case sf_macmini_gen2_fill
+  case sf_macmini_gen3
+  case sf_macmini_gen3_badge_checkmark
+  case sf_macmini_gen3_badge_checkmark_fill
+  case sf_macmini_gen3_badge_exclamationmark
+  case sf_macmini_gen3_badge_exclamationmark_fill
+  case sf_macmini_gen3_fill
   case sf_macpro_gen1
+  case sf_macpro_gen1_badge_checkmark
+  case sf_macpro_gen1_badge_checkmark_fill
+  case sf_macpro_gen1_badge_exclamationmark
+  case sf_macpro_gen1_badge_exclamationmark_fill
   case sf_macpro_gen1_fill
   case sf_macpro_gen2
+  case sf_macpro_gen2_badge_checkmark
+  case sf_macpro_gen2_badge_checkmark_fill
+  case sf_macpro_gen2_badge_exclamationmark
+  case sf_macpro_gen2_badge_exclamationmark_fill
   case sf_macpro_gen2_fill
   case sf_macpro_gen3
+  case sf_macpro_gen3_badge_checkmark
+  case sf_macpro_gen3_badge_checkmark_fill
+  case sf_macpro_gen3_badge_exclamationmark
+  case sf_macpro_gen3_badge_exclamationmark_fill
   case sf_macpro_gen3_fill
   case sf_macpro_gen3_server
+  case sf_macpro_gen3_server_badge_checkmark
+  case sf_macpro_gen3_server_badge_exclamationmark
   case sf_macstudio
+  case sf_macstudio_badge_checkmark
+  case sf_macstudio_badge_checkmark_fill
+  case sf_macstudio_badge_exclamationmark
+  case sf_macstudio_badge_exclamationmark_fill
   case sf_macstudio_fill
-  case sf_macwindow
-  case sf_macwindow_badge_plus
-  case sf_macwindow_on_rectangle
   case sf_magazine
   case sf_magazine_fill
   case sf_magicmouse
@@ -2754,9 +4746,28 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_mail_fill
   case sf_mail_stack
   case sf_mail_stack_fill
+  case sf_malaysianringgitsign
+  case sf_malaysianringgitsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_malaysianringgitsign_building_classical
+  case sf_malaysianringgitsign_building_classical_fill
+  case sf_malaysianringgitsign_circle
+  case sf_malaysianringgitsign_circle_fill
+  case sf_malaysianringgitsign_gauge_chart_lefthalf_righthalf
+  case sf_malaysianringgitsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_malaysianringgitsign_ring
+  case sf_malaysianringgitsign_ring_dashed
+  case sf_malaysianringgitsign_square
+  case sf_malaysianringgitsign_square_fill
   case sf_manatsign
+  case sf_manatsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_manatsign_building_classical
+  case sf_manatsign_building_classical_fill
   case sf_manatsign_circle
   case sf_manatsign_circle_fill
+  case sf_manatsign_gauge_chart_lefthalf_righthalf
+  case sf_manatsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_manatsign_ring
+  case sf_manatsign_ring_dashed
   case sf_manatsign_square
   case sf_manatsign_square_fill
   case sf_map
@@ -2765,6 +4776,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_map_fill
   case sf_mappin
   case sf_mappin_and_ellipse
+  case sf_mappin_and_ellipse_circle
+  case sf_mappin_and_ellipse_circle_fill
   case sf_mappin_circle
   case sf_mappin_circle_fill
   case sf_mappin_slash
@@ -2772,16 +4785,23 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_mappin_slash_circle_fill
   case sf_mappin_square
   case sf_mappin_square_fill
+  case sf_matter_logo
+  case sf_mecca
   case sf_medal
   case sf_medal_fill
+  case sf_medal_star
+  case sf_medal_star_fill
   case sf_mediastick
   case sf_medical_thermometer
   case sf_medical_thermometer_fill
   case sf_megaphone
   case sf_megaphone_fill
   case sf_memories
+  case sf_memories_badge_checkmark
   case sf_memories_badge_minus
   case sf_memories_badge_plus
+  case sf_memories_badge_xmark
+  case sf_memories_slash
   case sf_memorychip
   case sf_memorychip_fill
   case sf_menubar_arrow_down_rectangle
@@ -2792,46 +4812,60 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_menucard
   case sf_menucard_fill
   case sf_message
-  case sf_message_and_waveform
-  case sf_message_and_waveform_fill
   case sf_message_badge
   case sf_message_badge_circle
   case sf_message_badge_circle_fill
   case sf_message_badge_fill
   case sf_message_badge_filled_fill
+  case sf_message_badge_waveform
+  case sf_message_badge_waveform_fill
   case sf_message_circle
   case sf_message_circle_fill
   case sf_message_fill
   case sf_metronome
   case sf_metronome_fill
-  case sf_mic
-  case sf_mic_and_signal_meter
-  case sf_mic_and_signal_meter_fill
-  case sf_mic_badge_plus
-  case sf_mic_badge_xmark
-  case sf_mic_circle
-  case sf_mic_circle_fill
-  case sf_mic_fill
-  case sf_mic_fill_badge_plus
-  case sf_mic_fill_badge_xmark
-  case sf_mic_slash
-  case sf_mic_slash_circle
-  case sf_mic_slash_circle_fill
-  case sf_mic_slash_fill
-  case sf_mic_square
-  case sf_mic_square_fill
   case sf_microbe
   case sf_microbe_circle
   case sf_microbe_circle_fill
   case sf_microbe_fill
+  case sf_microphone
+  case sf_microphone_and_signal_meter
+  case sf_microphone_and_signal_meter_fill
+  case sf_microphone_badge_ellipsis
+  case sf_microphone_badge_ellipsis_fill
+  case sf_microphone_badge_plus
+  case sf_microphone_badge_plus_fill
+  case sf_microphone_badge_xmark
+  case sf_microphone_badge_xmark_fill
+  case sf_microphone_circle
+  case sf_microphone_circle_fill
+  case sf_microphone_dynamic_on_stand
+  case sf_microphone_dynamic_on_stand_circle
+  case sf_microphone_dynamic_on_stand_circle_fill
+  case sf_microphone_fill
+  case sf_microphone_slash
+  case sf_microphone_slash_circle
+  case sf_microphone_slash_circle_fill
+  case sf_microphone_slash_fill
+  case sf_microphone_square
+  case sf_microphone_square_fill
   case sf_microwave
   case sf_microwave_fill
   case sf_millsign
+  case sf_millsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_millsign_building_classical
+  case sf_millsign_building_classical_fill
   case sf_millsign_circle
   case sf_millsign_circle_fill
+  case sf_millsign_gauge_chart_lefthalf_righthalf
+  case sf_millsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_millsign_ring
+  case sf_millsign_ring_dashed
   case sf_millsign_square
   case sf_millsign_square_fill
   case sf_minus
+  case sf_minus_arrow_trianglehead_clockwise
+  case sf_minus_arrow_trianglehead_counterclockwise
   case sf_minus_circle
   case sf_minus_circle_fill
   case sf_minus_diamond
@@ -2846,9 +4880,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_minus_plus_batteryblock_slash
   case sf_minus_plus_batteryblock_slash_fill
   case sf_minus_plus_batteryblock_stack
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_left
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_left_fill
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_right
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_right_and_arrowtriangle_left
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_right_and_arrowtriangle_left_fill
+  case sf_minus_plus_batteryblock_stack_arrowtriangle_right_fill
   case sf_minus_plus_batteryblock_stack_exclamationmark
   case sf_minus_plus_batteryblock_stack_exclamationmark_fill
   case sf_minus_plus_batteryblock_stack_fill
+  case sf_minus_plus_lines_measurement_horizontal_aligned_bottom
   case sf_minus_rectangle
   case sf_minus_rectangle_fill
   case sf_minus_rectangle_portrait
@@ -2864,11 +4905,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_moon
   case sf_moon_circle
   case sf_moon_circle_fill
+  case sf_moon_dust
+  case sf_moon_dust_circle
+  case sf_moon_dust_circle_fill
+  case sf_moon_dust_fill
   case sf_moon_fill
   case sf_moon_haze
   case sf_moon_haze_circle
   case sf_moon_haze_circle_fill
   case sf_moon_haze_fill
+  case sf_moon_road_lanes
   case sf_moon_stars
   case sf_moon_stars_circle
   case sf_moon_stars_circle_fill
@@ -2891,8 +4937,21 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_moonphase_waxing_crescent_inverse
   case sf_moonphase_waxing_gibbous
   case sf_moonphase_waxing_gibbous_inverse
+  case sf_moonrise
+  case sf_moonrise_circle
+  case sf_moonrise_circle_fill
+  case sf_moonrise_fill
+  case sf_moonset
+  case sf_moonset_circle
+  case sf_moonset_circle_fill
+  case sf_moonset_fill
+  case sf_moped
+  case sf_moped_fill
   case sf_mosaic
   case sf_mosaic_fill
+  case sf_motor_electric_vehicle
+  case sf_motorcycle
+  case sf_motorcycle_fill
   case sf_mount
   case sf_mount_fill
   case sf_mountain_2
@@ -2902,6 +4961,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_mouth
   case sf_mouth_fill
   case sf_move_3d
+  case sf_movieclapper
+  case sf_movieclapper_fill
   case sf_mph
   case sf_mph_circle
   case sf_mph_circle_fill
@@ -2912,15 +4973,18 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_multiply_circle_fill
   case sf_multiply_square
   case sf_multiply_square_fill
-  case sf_music_mic
-  case sf_music_mic_circle
-  case sf_music_mic_circle_fill
   case sf_music_note
+  case sf_music_note_arrow_trianglehead_clockwise
   case sf_music_note_house
   case sf_music_note_house_fill
   case sf_music_note_list
+  case sf_music_note_slash
+  case sf_music_note_square_stack
+  case sf_music_note_square_stack_fill
   case sf_music_note_tv
   case sf_music_note_tv_fill
+  case sf_music_pages
+  case sf_music_pages_fill
   case sf_music_quarternote_3
   case sf_mustache
   case sf_mustache_fill
@@ -2929,35 +4993,63 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_n_square
   case sf_n_square_fill
   case sf_nairasign
+  case sf_nairasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_nairasign_building_classical
+  case sf_nairasign_building_classical_fill
   case sf_nairasign_circle
   case sf_nairasign_circle_fill
+  case sf_nairasign_gauge_chart_lefthalf_righthalf
+  case sf_nairasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_nairasign_ring
+  case sf_nairasign_ring_dashed
   case sf_nairasign_square
   case sf_nairasign_square_fill
   case sf_network
   case sf_network_badge_shield_half_filled
+  case sf_network_slash
   case sf_newspaper
   case sf_newspaper_circle
   case sf_newspaper_circle_fill
   case sf_newspaper_fill
+  case sf_norwegiankronesign
+  case sf_norwegiankronesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_norwegiankronesign_building_classical
+  case sf_norwegiankronesign_building_classical_fill
+  case sf_norwegiankronesign_circle
+  case sf_norwegiankronesign_circle_fill
+  case sf_norwegiankronesign_gauge_chart_lefthalf_righthalf
+  case sf_norwegiankronesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_norwegiankronesign_ring
+  case sf_norwegiankronesign_ring_dashed
+  case sf_norwegiankronesign_square
+  case sf_norwegiankronesign_square_fill
   case sf_nose
   case sf_nose_fill
   case sf_nosign
   case sf_nosign_app
   case sf_nosign_app_fill
-  case sf_note
-  case sf_note_text
-  case sf_note_text_badge_plus
-  case sf_number
-  case sf_number_circle
-  case sf_number_circle_fill
-  case sf_number_square
-  case sf_number_square_fill
-  case sf_numbersign
+  case sf_nosign_badge_clock
+  case sf_notequal
+  case sf_notequal_circle
+  case sf_notequal_circle_fill
+  case sf_notequal_square
+  case sf_notequal_square_fill
+  case sf_number_sign
+  case sf_number_sign_circle
+  case sf_number_sign_circle_fill
+  case sf_number_sign_square
+  case sf_number_sign_square_fill
+  case sf_numbers
+  case sf_numbers_rectangle
+  case sf_numbers_rectangle_fill
+  case sf_numero_sign
   case sf_o_circle
   case sf_o_circle_fill
   case sf_o_square
   case sf_o_square_fill
   case sf_oar_2_crossed
+  case sf_oar_2_crossed_circle
+  case sf_oar_2_crossed_circle_fill
   case sf_octagon
   case sf_octagon_bottomhalf_filled
   case sf_octagon_fill
@@ -2965,21 +5057,23 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_octagon_righthalf_filled
   case sf_octagon_tophalf_filled
   case sf_oilcan
+  case sf_oilcan_and_thermometer
+  case sf_oilcan_and_thermometer_fill
   case sf_oilcan_fill
   case sf_opticaldisc
   case sf_opticaldisc_fill
   case sf_opticaldiscdrive
   case sf_opticaldiscdrive_fill
+  case sf_opticid
+  case sf_opticid_fill
   case sf_option
   case sf_oval
   case sf_oval_bottomhalf_filled
   case sf_oval_fill
-  case sf_oval_inset_filled
   case sf_oval_lefthalf_filled
   case sf_oval_portrait
   case sf_oval_portrait_bottomhalf_filled
   case sf_oval_portrait_fill
-  case sf_oval_portrait_inset_filled
   case sf_oval_portrait_lefthalf_filled
   case sf_oval_portrait_righthalf_filled
   case sf_oval_portrait_tophalf_filled
@@ -2991,13 +5085,31 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_p_circle_fill
   case sf_p_square
   case sf_p_square_fill
+  case sf_p1_button_horizontal
+  case sf_p1_button_horizontal_fill
+  case sf_p2_button_horizontal
+  case sf_p2_button_horizontal_fill
+  case sf_p3_button_horizontal
+  case sf_p3_button_horizontal_fill
+  case sf_p4_button_horizontal
+  case sf_p4_button_horizontal_fill
+  case sf_pad_header
+  case sf_paddleshifter_left
+  case sf_paddleshifter_left_fill
+  case sf_paddleshifter_right
+  case sf_paddleshifter_right_fill
+  case sf_paint_bucket_classic
   case sf_paintbrush
   case sf_paintbrush_fill
   case sf_paintbrush_pointed
   case sf_paintbrush_pointed_fill
+  case sf_paintbrush_slash
+  case sf_paintbrush_slash_fill
   case sf_paintpalette
   case sf_paintpalette_fill
   case sf_pano
+  case sf_pano_badge_play
+  case sf_pano_badge_play_fill
   case sf_pano_fill
   case sf_paperclip
   case sf_paperclip_badge_ellipsis
@@ -3016,6 +5128,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_parkingsign_brakesignal_slash
   case sf_parkingsign_circle
   case sf_parkingsign_circle_fill
+  case sf_parkingsign_radiowaves_down_right_off
+  case sf_parkingsign_radiowaves_left_and_right
+  case sf_parkingsign_radiowaves_left_and_right_slash
+  case sf_parkingsign_radiowaves_right_and_safetycone
+  case sf_parkingsign_square
+  case sf_parkingsign_square_fill
+  case sf_parkingsign_steeringwheel
   case sf_party_popper
   case sf_party_popper_fill
   case sf_pause
@@ -3030,12 +5149,22 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_pawprint_fill
   case sf_pc
   case sf_peacesign
+  case sf_pedal_accelerator
+  case sf_pedal_accelerator_fill
+  case sf_pedal_brake
+  case sf_pedal_brake_fill
+  case sf_pedal_clutch
+  case sf_pedal_clutch_fill
   case sf_pedestrian_gate_closed
+  case sf_pedestrian_gate_closed_trianglebadge_exclamationmark
   case sf_pedestrian_gate_open
+  case sf_pedestrian_gate_open_trianglebadge_exclamationmark
   case sf_pencil
+  case sf_pencil_and_list_clipboard
   case sf_pencil_and_outline
   case sf_pencil_and_ruler
   case sf_pencil_and_ruler_fill
+  case sf_pencil_and_scribble
   case sf_pencil_circle
   case sf_pencil_circle_fill
   case sf_pencil_line
@@ -3043,8 +5172,12 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_pencil_tip
   case sf_pencil_tip_crop_circle
   case sf_pencil_tip_crop_circle_badge_arrow_forward
+  case sf_pencil_tip_crop_circle_badge_arrow_forward_fill
   case sf_pencil_tip_crop_circle_badge_minus
+  case sf_pencil_tip_crop_circle_badge_minus_fill
   case sf_pencil_tip_crop_circle_badge_plus
+  case sf_pencil_tip_crop_circle_badge_plus_fill
+  case sf_pencil_tip_crop_circle_fill
   case sf_pentagon
   case sf_pentagon_bottomhalf_filled
   case sf_pentagon_fill
@@ -3054,14 +5187,24 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_percent
   case sf_person
   case sf_person_2
+  case sf_person_2_arrow_trianglehead_counterclockwise
+  case sf_person_2_badge
+  case sf_person_2_badge_fill
   case sf_person_2_badge_gearshape
   case sf_person_2_badge_gearshape_fill
+  case sf_person_2_badge_key
+  case sf_person_2_badge_key_fill
+  case sf_person_2_badge_minus
+  case sf_person_2_badge_minus_fill
+  case sf_person_2_badge_plus
+  case sf_person_2_badge_plus_fill
   case sf_person_2_circle
   case sf_person_2_circle_fill
   case sf_person_2_crop_square_stack
   case sf_person_2_crop_square_stack_fill
   case sf_person_2_fill
-  case sf_person_2_gobackward
+  case sf_person_2_shield
+  case sf_person_2_shield_fill
   case sf_person_2_slash
   case sf_person_2_slash_fill
   case sf_person_2_wave_2
@@ -3070,18 +5213,38 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_person_3_fill
   case sf_person_3_sequence
   case sf_person_3_sequence_fill
-  case sf_person_and_arrow_left_and_arrow_right
+  case sf_person_and_arrow_left_and_arrow_right_outward
   case sf_person_and_background_dotted
+  case sf_person_and_background_striped_horizontal
+  case sf_person_badge_checkmark
+  case sf_person_badge_checkmark_fill
+  case sf_person_badge_checkmark_seal
+  case sf_person_badge_checkmark_seal_fill
   case sf_person_badge_clock
   case sf_person_badge_clock_fill
+  case sf_person_badge_creditcard
+  case sf_person_badge_creditcard_fill
+  case sf_person_badge_gearshape
+  case sf_person_badge_gearshape_fill
   case sf_person_badge_key
   case sf_person_badge_key_fill
+  case sf_person_badge_location
+  case sf_person_badge_location_fill
   case sf_person_badge_minus
   case sf_person_badge_plus
   case sf_person_badge_shield_checkmark
   case sf_person_badge_shield_checkmark_fill
+  case sf_person_badge_shield_exclamationmark
+  case sf_person_badge_shield_exclamationmark_fill
+  case sf_person_bubble
+  case sf_person_bubble_fill
+  case sf_person_building_classical
+  case sf_person_building_classical_fill
   case sf_person_bust
+  case sf_person_bust_circle
+  case sf_person_bust_circle_fill
   case sf_person_bust_fill
+  case sf_person_checkmark_and_xmark
   case sf_person_circle
   case sf_person_circle_fill
   case sf_person_crop_artframe
@@ -3090,9 +5253,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_person_crop_circle_badge_checkmark
   case sf_person_crop_circle_badge_clock
   case sf_person_crop_circle_badge_clock_fill
+  case sf_person_crop_circle_badge_ellipsis
+  case sf_person_crop_circle_badge_ellipsis_fill
   case sf_person_crop_circle_badge_exclamationmark
   case sf_person_crop_circle_badge_exclamationmark_fill
   case sf_person_crop_circle_badge_fill
+  case sf_person_crop_circle_badge_magnifyingglass
+  case sf_person_crop_circle_badge_magnifyingglass_fill
   case sf_person_crop_circle_badge_minus
   case sf_person_crop_circle_badge_moon
   case sf_person_crop_circle_badge_moon_fill
@@ -3101,6 +5268,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_person_crop_circle_badge_questionmark_fill
   case sf_person_crop_circle_badge_xmark
   case sf_person_crop_circle_dashed
+  case sf_person_crop_circle_dashed_circle
+  case sf_person_crop_circle_dashed_circle_fill
   case sf_person_crop_circle_fill
   case sf_person_crop_circle_fill_badge_checkmark
   case sf_person_crop_circle_fill_badge_minus
@@ -3113,14 +5282,23 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_person_crop_rectangle_stack
   case sf_person_crop_rectangle_stack_fill
   case sf_person_crop_square
+  case sf_person_crop_square_badge_camera
+  case sf_person_crop_square_badge_camera_fill
+  case sf_person_crop_square_badge_video
+  case sf_person_crop_square_badge_video_fill
   case sf_person_crop_square_fill
   case sf_person_crop_square_filled_and_at_rectangle
   case sf_person_crop_square_filled_and_at_rectangle_fill
+  case sf_person_crop_square_on_square_angled
+  case sf_person_crop_square_on_square_angled_fill
+  case sf_person_crop_square_slash
+  case sf_person_crop_square_slash_fill
   case sf_person_fill
-  case sf_person_fill_and_arrow_left_and_arrow_right
+  case sf_person_fill_and_arrow_left_and_arrow_right_outward
   case sf_person_fill_badge_minus
   case sf_person_fill_badge_plus
   case sf_person_fill_checkmark
+  case sf_person_fill_checkmark_and_xmark
   case sf_person_fill_questionmark
   case sf_person_fill_turn_down
   case sf_person_fill_turn_left
@@ -3131,27 +5309,71 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_person_icloud_fill
   case sf_person_line_dotted_person
   case sf_person_line_dotted_person_fill
+  case sf_person_number_sign_rectangle
+  case sf_person_number_sign_rectangle_fill
+  case sf_person_pattern_diagonalline_and_exclamationmark
+  case sf_person_slash
+  case sf_person_slash_fill
+  case sf_person_spatialaudio_3d_fill
+  case sf_person_spatialaudio_fill
+  case sf_person_spatialaudio_stereo_3d_fill
+  case sf_person_spatialaudio_stereo_fill
   case sf_person_text_rectangle
+  case sf_person_text_rectangle_badge_clock
+  case sf_person_text_rectangle_badge_clock_fill
   case sf_person_text_rectangle_fill
+  case sf_person_text_rectangle_trianglebadge_exclamationmark
+  case sf_person_text_rectangle_trianglebadge_exclamationmark_fill
   case sf_person_wave_2
   case sf_person_wave_2_fill
+  case sf_person_wave_2_inward
+  case sf_person_wave_2_inward_fill
   case sf_personalhotspot
   case sf_personalhotspot_circle
   case sf_personalhotspot_circle_fill
+  case sf_personalhotspot_slash
   case sf_perspective
+  case sf_peruviansolessign
+  case sf_peruviansolessign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_peruviansolessign_building_classical
+  case sf_peruviansolessign_building_classical_fill
+  case sf_peruviansolessign_circle
+  case sf_peruviansolessign_circle_fill
+  case sf_peruviansolessign_gauge_chart_lefthalf_righthalf
+  case sf_peruviansolessign_gauge_chart_leftthird_topthird_rightthird
+  case sf_peruviansolessign_ring
+  case sf_peruviansolessign_ring_dashed
+  case sf_peruviansolessign_square
+  case sf_peruviansolessign_square_fill
   case sf_pesetasign
+  case sf_pesetasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_pesetasign_building_classical
+  case sf_pesetasign_building_classical_fill
   case sf_pesetasign_circle
   case sf_pesetasign_circle_fill
+  case sf_pesetasign_gauge_chart_lefthalf_righthalf
+  case sf_pesetasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_pesetasign_ring
+  case sf_pesetasign_ring_dashed
   case sf_pesetasign_square
   case sf_pesetasign_square_fill
   case sf_pesosign
+  case sf_pesosign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_pesosign_building_classical
+  case sf_pesosign_building_classical_fill
   case sf_pesosign_circle
   case sf_pesosign_circle_fill
+  case sf_pesosign_gauge_chart_lefthalf_righthalf
+  case sf_pesosign_gauge_chart_leftthird_topthird_rightthird
+  case sf_pesosign_ring
+  case sf_pesosign_ring_dashed
   case sf_pesosign_square
   case sf_pesosign_square_fill
+  case sf_pet_carrier
+  case sf_pet_carrier_circle
+  case sf_pet_carrier_circle_fill
+  case sf_pet_carrier_fill
   case sf_phone
-  case sf_phone_and_waveform
-  case sf_phone_and_waveform_fill
   case sf_phone_arrow_down_left
   case sf_phone_arrow_down_left_fill
   case sf_phone_arrow_right
@@ -3161,9 +5383,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_phone_arrow_up_right_circle_fill
   case sf_phone_arrow_up_right_fill
   case sf_phone_badge_checkmark
+  case sf_phone_badge_clock
+  case sf_phone_badge_clock_fill
   case sf_phone_badge_plus
-  case sf_phone_bubble_left
-  case sf_phone_bubble_left_fill
+  case sf_phone_badge_waveform
+  case sf_phone_badge_waveform_fill
+  case sf_phone_bubble
+  case sf_phone_bubble_fill
   case sf_phone_circle
   case sf_phone_circle_fill
   case sf_phone_connection
@@ -3176,17 +5402,47 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_phone_fill
   case sf_phone_fill_badge_checkmark
   case sf_phone_fill_badge_plus
+  case sf_phone_pause
+  case sf_phone_pause_circle
+  case sf_phone_pause_circle_fill
+  case sf_phone_pause_fill
   case sf_photo
   case sf_photo_artframe
+  case sf_photo_artframe_circle
+  case sf_photo_artframe_circle_fill
+  case sf_photo_badge_arrow_down
+  case sf_photo_badge_arrow_down_fill
+  case sf_photo_badge_checkmark
+  case sf_photo_badge_checkmark_fill
+  case sf_photo_badge_exclamationmark
+  case sf_photo_badge_exclamationmark_fill
+  case sf_photo_badge_magnifyingglass
+  case sf_photo_badge_magnifyingglass_fill
+  case sf_photo_badge_plus
+  case sf_photo_badge_plus_fill
+  case sf_photo_badge_questionmark
+  case sf_photo_badge_questionmark_fill
+  case sf_photo_badge_shield_exclamationmark
+  case sf_photo_badge_shield_exclamationmark_fill
   case sf_photo_circle
   case sf_photo_circle_fill
   case sf_photo_fill
   case sf_photo_fill_on_rectangle_fill
   case sf_photo_on_rectangle
   case sf_photo_on_rectangle_angled
+  case sf_photo_on_rectangle_angled_fill
+  case sf_photo_slash
+  case sf_photo_slash_fill
   case sf_photo_stack
   case sf_photo_stack_fill
+  case sf_photo_trianglebadge_exclamationmark
+  case sf_photo_trianglebadge_exclamationmark_fill
   case sf_photo_tv
+  case sf_pi
+  case sf_pi_circle
+  case sf_pi_circle_fill
+  case sf_pi_square
+  case sf_pi_square_fill
   case sf_pianokeys
   case sf_pianokeys_inverse
   case sf_pill
@@ -3213,6 +5469,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_pip_swap
   case sf_pipe_and_drop
   case sf_pipe_and_drop_fill
+  case sf_pizza_slice
+  case sf_pizza_slice_fill
+  case sf_pl_button_horizontal
+  case sf_pl_button_horizontal_fill
   case sf_placeholdertext_fill
   case sf_platter_2_filled_ipad
   case sf_platter_2_filled_ipad_landscape
@@ -3227,11 +5487,17 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_platter_filled_top_iphone
   case sf_platter_top_applewatch_case
   case sf_play
+  case sf_play_bubble
+  case sf_play_bubble_fill
   case sf_play_circle
   case sf_play_circle_fill
   case sf_play_desktopcomputer
+  case sf_play_diamond
+  case sf_play_diamond_fill
   case sf_play_display
   case sf_play_fill
+  case sf_play_house
+  case sf_play_house_fill
   case sf_play_laptopcomputer
   case sf_play_rectangle
   case sf_play_rectangle_fill
@@ -3255,16 +5521,25 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_plus
   case sf_plus_app
   case sf_plus_app_fill
+  case sf_plus_arrow_trianglehead_clockwise
+  case sf_plus_arrow_trianglehead_counterclockwise
   case sf_plus_bubble
   case sf_plus_bubble_fill
+  case sf_plus_capsule
+  case sf_plus_capsule_fill
   case sf_plus_circle
+  case sf_plus_circle_dashed
   case sf_plus_circle_fill
   case sf_plus_diamond
   case sf_plus_diamond_fill
   case sf_plus_forwardslash_minus
+  case sf_plus_icloud
+  case sf_plus_icloud_fill
   case sf_plus_magnifyingglass
   case sf_plus_message
   case sf_plus_message_fill
+  case sf_plus_minus_capsule
+  case sf_plus_minus_capsule_fill
   case sf_plus_rectangle
   case sf_plus_rectangle_fill
   case sf_plus_rectangle_fill_on_rectangle_fill
@@ -3284,10 +5559,59 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_plusminus_circle_fill
   case sf_point_3_connected_trianglepath_dotted
   case sf_point_3_filled_connected_trianglepath_dotted
-  case sf_point_filled_topleft_down_curvedto_point_bottomright_up
-  case sf_point_topleft_down_curvedto_point_bottomright_up
-  case sf_point_topleft_down_curvedto_point_bottomright_up_fill
-  case sf_point_topleft_down_curvedto_point_filled_bottomright_up
+  case sf_point_and_arrow_3_forward
+  case sf_point_and_arrow_3_forward_fill
+  case sf_point_bottomleft_filled_forward_to_point_topright_scurvepath
+  case sf_point_bottomleft_forward_to_arrow_triangle_scurvepath
+  case sf_point_bottomleft_forward_to_arrow_triangle_scurvepath_fill
+  case sf_point_bottomleft_forward_to_arrow_triangle_uturn_scurvepath
+  case sf_point_bottomleft_forward_to_arrow_triangle_uturn_scurvepath_fill
+  case sf_point_bottomleft_forward_to_point_topright_filled_scurvepath
+  case sf_point_bottomleft_forward_to_point_topright_scurvepath
+  case sf_point_bottomleft_forward_to_point_topright_scurvepath_fill
+  case sf_point_forward_to_point_capsulepath
+  case sf_point_forward_to_point_capsulepath_fill
+  case sf_point_topleft_down_to_point_bottomright_curvepath
+  case sf_point_topleft_down_to_point_bottomright_curvepath_fill
+  case sf_point_topleft_down_to_point_bottomright_filled_curvepath
+  case sf_point_topleft_filled_down_to_point_bottomright_curvepath
+  case sf_point_topright_arrow_triangle_backward_to_point_bottomleft_filled_scurvepath
+  case sf_point_topright_arrow_triangle_backward_to_point_bottomleft_scurvepath
+  case sf_point_topright_arrow_triangle_backward_to_point_bottomleft_scurvepath_fill
+  case sf_point_topright_filled_arrow_triangle_backward_to_point_bottomleft_scurvepath
+  case sf_pointer_arrow
+  case sf_pointer_arrow_and_square_on_square_dashed
+  case sf_pointer_arrow_click
+  case sf_pointer_arrow_click_2
+  case sf_pointer_arrow_click_badge_clock
+  case sf_pointer_arrow_ipad
+  case sf_pointer_arrow_ipad_and_square_on_square_dashed
+  case sf_pointer_arrow_ipad_rays
+  case sf_pointer_arrow_ipad_slash
+  case sf_pointer_arrow_ipad_slash_square
+  case sf_pointer_arrow_ipad_slash_square_fill
+  case sf_pointer_arrow_ipad_square
+  case sf_pointer_arrow_ipad_square_fill
+  case sf_pointer_arrow_motionlines
+  case sf_pointer_arrow_motionlines_click
+  case sf_pointer_arrow_rays
+  case sf_pointer_arrow_slash
+  case sf_pointer_arrow_slash_square
+  case sf_pointer_arrow_slash_square_fill
+  case sf_pointer_arrow_square
+  case sf_pointer_arrow_square_fill
+  case sf_polishzlotysign
+  case sf_polishzlotysign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_polishzlotysign_building_classical
+  case sf_polishzlotysign_building_classical_fill
+  case sf_polishzlotysign_circle
+  case sf_polishzlotysign_circle_fill
+  case sf_polishzlotysign_gauge_chart_lefthalf_righthalf
+  case sf_polishzlotysign_gauge_chart_leftthird_topthird_rightthird
+  case sf_polishzlotysign_ring
+  case sf_polishzlotysign_ring_dashed
+  case sf_polishzlotysign_square
+  case sf_polishzlotysign_square_fill
   case sf_popcorn
   case sf_popcorn_circle
   case sf_popcorn_circle_fill
@@ -3296,6 +5620,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_power_circle
   case sf_power_circle_fill
   case sf_power_dotted
+  case sf_powercord
+  case sf_powercord_fill
+  case sf_powermeter
   case sf_poweroff
   case sf_poweron
   case sf_poweroutlet_strip
@@ -3362,13 +5689,22 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_poweroutlet_type_o_square_fill
   case sf_powerplug
   case sf_powerplug_fill
+  case sf_powerplug_portrait
+  case sf_powerplug_portrait_fill
   case sf_powersleep
+  case sf_pr_button_horizontal
+  case sf_pr_button_horizontal_fill
   case sf_printer
   case sf_printer_dotmatrix
   case sf_printer_dotmatrix_fill
   case sf_printer_dotmatrix_filled_and_paper
+  case sf_printer_dotmatrix_filled_and_paper_inverse
+  case sf_printer_dotmatrix_inverse
   case sf_printer_fill
   case sf_printer_filled_and_paper
+  case sf_printer_filled_and_paper_inverse
+  case sf_printer_inverse
+  case sf_progress_indicator
   case sf_projective
   case sf_purchased
   case sf_purchased_circle
@@ -3392,15 +5728,20 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_questionmark_bubble
   case sf_questionmark_bubble_fill
   case sf_questionmark_circle
+  case sf_questionmark_circle_dashed
   case sf_questionmark_circle_fill
   case sf_questionmark_diamond
   case sf_questionmark_diamond_fill
   case sf_questionmark_folder
   case sf_questionmark_folder_fill
   case sf_questionmark_key_filled
+  case sf_questionmark_message
+  case sf_questionmark_message_fill
   case sf_questionmark_square
   case sf_questionmark_square_dashed
   case sf_questionmark_square_fill
+  case sf_questionmark_text_page
+  case sf_questionmark_text_page_fill
   case sf_questionmark_video
   case sf_questionmark_video_fill
   case sf_quote_bubble
@@ -3408,10 +5749,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_quote_closing
   case sf_quote_opening
   case sf_quotelevel
-  case sf_r1_rectangle_roundedbottom
-  case sf_r1_rectangle_roundedbottom_fill
-  case sf_r2_rectangle_roundedtop
-  case sf_r2_rectangle_roundedtop_fill
+  case sf_r_button_roundedbottom_horizontal
+  case sf_r_button_roundedbottom_horizontal_fill
   case sf_r_circle
   case sf_r_circle_fill
   case sf_r_joystick
@@ -3426,28 +5765,50 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_r_joystick_tilt_right_fill
   case sf_r_joystick_tilt_up
   case sf_r_joystick_tilt_up_fill
-  case sf_r_rectangle_roundedbottom
-  case sf_r_rectangle_roundedbottom_fill
   case sf_r_square
   case sf_r_square_fill
   case sf_r_square_on_square
   case sf_r_square_on_square_fill
+  case sf_r1_button_roundedbottom_horizontal
+  case sf_r1_button_roundedbottom_horizontal_fill
+  case sf_r1_circle
+  case sf_r1_circle_fill
+  case sf_r2_button_angledtop_vertical_right
+  case sf_r2_button_angledtop_vertical_right_fill
+  case sf_r2_button_roundedtop_horizontal
+  case sf_r2_button_roundedtop_horizontal_fill
+  case sf_r2_circle
+  case sf_r2_circle_fill
+  case sf_r3_button_angledbottom_horizontal_right
+  case sf_r3_button_angledbottom_horizontal_right_fill
+  case sf_r4_button_horizontal
+  case sf_r4_button_horizontal_fill
+  case sf_radicand_squareroot
   case sf_radio
   case sf_radio_fill
+  case sf_rainbow
   case sf_rays
-  case sf_rb_rectangle_roundedbottom
-  case sf_rb_rectangle_roundedbottom_fill
+  case sf_rb_button_roundedbottom_horizontal
+  case sf_rb_button_roundedbottom_horizontal_fill
+  case sf_rb_circle
+  case sf_rb_circle_fill
+  case sf_receipt
+  case sf_receipt_fill
   case sf_record_circle
   case sf_record_circle_fill
   case sf_recordingtape
+  case sf_recordingtape_badge
   case sf_recordingtape_circle
   case sf_recordingtape_circle_fill
   case sf_rectangle
   case sf_rectangle_2_swap
   case sf_rectangle_3_group
-  case sf_rectangle_3_group_bubble_left
-  case sf_rectangle_3_group_bubble_left_fill
+  case sf_rectangle_3_group_bubble
+  case sf_rectangle_3_group_bubble_fill
+  case sf_rectangle_3_group_dashed
   case sf_rectangle_3_group_fill
+  case sf_rectangle_3_portrait_pano
+  case sf_rectangle_3_portrait_pano_fill
   case sf_rectangle_and_arrow_up_right_and_arrow_down_left
   case sf_rectangle_and_arrow_up_right_and_arrow_down_left_slash
   case sf_rectangle_and_hand_point_up_left
@@ -3462,17 +5823,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_badge_minus
   case sf_rectangle_badge_person_crop
   case sf_rectangle_badge_plus
+  case sf_rectangle_badge_sparkles
+  case sf_rectangle_badge_sparkles_fill
   case sf_rectangle_badge_xmark
   case sf_rectangle_bottomhalf_filled
-  case sf_rectangle_bottomhalf_inset_filled
-  case sf_rectangle_bottomthird_inset_filled
-  case sf_rectangle_center_inset_filled
-  case sf_rectangle_center_inset_filled_badge_plus
   case sf_rectangle_compress_vertical
   case sf_rectangle_connected_to_line_below
   case sf_rectangle_dashed
   case sf_rectangle_dashed_and_paperclip
   case sf_rectangle_dashed_badge_record
+  case sf_rectangle_expand_diagonal
   case sf_rectangle_expand_vertical
   case sf_rectangle_fill
   case sf_rectangle_fill_badge_checkmark
@@ -3485,39 +5845,35 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_filled_and_hand_point_up_left
   case sf_rectangle_grid_1x2
   case sf_rectangle_grid_1x2_fill
+  case sf_rectangle_grid_1x3
+  case sf_rectangle_grid_1x3_fill
   case sf_rectangle_grid_2x2
   case sf_rectangle_grid_2x2_fill
+  case sf_rectangle_grid_3x1
+  case sf_rectangle_grid_3x1_fill
   case sf_rectangle_grid_3x2
   case sf_rectangle_grid_3x2_fill
-  case sf_rectangle_inset_bottomleading_filled
-  case sf_rectangle_inset_bottomleft_filled
-  case sf_rectangle_inset_bottomright_filled
-  case sf_rectangle_inset_bottomtrailing_filled
-  case sf_rectangle_inset_filled
-  case sf_rectangle_inset_filled_and_person_filled
-  case sf_rectangle_inset_filled_on_rectangle
-  case sf_rectangle_inset_topleading_filled
-  case sf_rectangle_inset_topleft_filled
-  case sf_rectangle_inset_topright_filled
-  case sf_rectangle_inset_toptrailing_filled
+  case sf_rectangle_grid_3x3
+  case sf_rectangle_grid_3x3_fill
+  case sf_rectangle_landscape_rotate
+  case sf_rectangle_landscape_rotate_slash
   case sf_rectangle_leadinghalf_filled
-  case sf_rectangle_leadinghalf_inset_filled
-  case sf_rectangle_leadinghalf_inset_filled_arrow_leading
-  case sf_rectangle_leadingthird_inset_filled
   case sf_rectangle_lefthalf_filled
-  case sf_rectangle_lefthalf_inset_filled
-  case sf_rectangle_lefthalf_inset_filled_arrow_left
-  case sf_rectangle_leftthird_inset_filled
   case sf_rectangle_on_rectangle
   case sf_rectangle_on_rectangle_angled
+  case sf_rectangle_on_rectangle_badge_gearshape
+  case sf_rectangle_on_rectangle_button_angledtop_vertical_left
+  case sf_rectangle_on_rectangle_button_angledtop_vertical_left_fill
   case sf_rectangle_on_rectangle_circle
   case sf_rectangle_on_rectangle_circle_fill
+  case sf_rectangle_on_rectangle_dashed
   case sf_rectangle_on_rectangle_slash
   case sf_rectangle_on_rectangle_slash_circle
   case sf_rectangle_on_rectangle_slash_circle_fill
   case sf_rectangle_on_rectangle_slash_fill
   case sf_rectangle_on_rectangle_square
   case sf_rectangle_on_rectangle_square_fill
+  case sf_rectangle_pattern_checkered
   case sf_rectangle_portrait
   case sf_rectangle_portrait_and_arrow_forward
   case sf_rectangle_portrait_and_arrow_forward_fill
@@ -3525,21 +5881,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_portrait_and_arrow_right_fill
   case sf_rectangle_portrait_arrowtriangle_2_inward
   case sf_rectangle_portrait_arrowtriangle_2_outward
+  case sf_rectangle_portrait_badge_plus
+  case sf_rectangle_portrait_badge_plus_fill
   case sf_rectangle_portrait_bottomhalf_filled
-  case sf_rectangle_portrait_bottomhalf_inset_filled
-  case sf_rectangle_portrait_bottomleading_inset_filled
-  case sf_rectangle_portrait_bottomleft_inset_filled
-  case sf_rectangle_portrait_bottomright_inset_filled
-  case sf_rectangle_portrait_bottomthird_inset_filled
-  case sf_rectangle_portrait_bottomtrailing_inset_filled
-  case sf_rectangle_portrait_center_inset_filled
   case sf_rectangle_portrait_fill
-  case sf_rectangle_portrait_inset_filled
-  case sf_rectangle_portrait_leadinghalf_inset_filled
-  case sf_rectangle_portrait_leadingthird_inset_filled
   case sf_rectangle_portrait_lefthalf_filled
-  case sf_rectangle_portrait_lefthalf_inset_filled
-  case sf_rectangle_portrait_leftthird_inset_filled
   case sf_rectangle_portrait_on_rectangle_portrait
   case sf_rectangle_portrait_on_rectangle_portrait_angled
   case sf_rectangle_portrait_on_rectangle_portrait_angled_fill
@@ -3547,8 +5893,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_portrait_on_rectangle_portrait_slash
   case sf_rectangle_portrait_on_rectangle_portrait_slash_fill
   case sf_rectangle_portrait_righthalf_filled
-  case sf_rectangle_portrait_righthalf_inset_filled
-  case sf_rectangle_portrait_rightthird_inset_filled
+  case sf_rectangle_portrait_rotate
+  case sf_rectangle_portrait_rotate_slash
   case sf_rectangle_portrait_slash
   case sf_rectangle_portrait_slash_fill
   case sf_rectangle_portrait_split_2x1
@@ -3556,22 +5902,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_portrait_split_2x1_slash
   case sf_rectangle_portrait_split_2x1_slash_fill
   case sf_rectangle_portrait_tophalf_filled
-  case sf_rectangle_portrait_tophalf_inset_filled
-  case sf_rectangle_portrait_topleading_inset_filled
-  case sf_rectangle_portrait_topleft_inset_filled
-  case sf_rectangle_portrait_topright_inset_filled
-  case sf_rectangle_portrait_topthird_inset_filled
-  case sf_rectangle_portrait_toptrailing_inset_filled
-  case sf_rectangle_portrait_trailinghalf_inset_filled
-  case sf_rectangle_portrait_trailingthird_inset_filled
+  case sf_rectangle_ratio_16_to_9
+  case sf_rectangle_ratio_16_to_9_fill
+  case sf_rectangle_ratio_3_to_4
+  case sf_rectangle_ratio_3_to_4_fill
+  case sf_rectangle_ratio_4_to_3
+  case sf_rectangle_ratio_4_to_3_fill
+  case sf_rectangle_ratio_9_to_16
+  case sf_rectangle_ratio_9_to_16_fill
   case sf_rectangle_righthalf_filled
-  case sf_rectangle_righthalf_inset_filled
-  case sf_rectangle_righthalf_inset_filled_arrow_right
-  case sf_rectangle_rightthird_inset_filled
-  case sf_rectangle_roundedbottom
-  case sf_rectangle_roundedbottom_fill
-  case sf_rectangle_roundedtop
-  case sf_rectangle_roundedtop_fill
   case sf_rectangle_slash
   case sf_rectangle_slash_fill
   case sf_rectangle_split_1x2
@@ -3587,6 +5926,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_split_3x3
   case sf_rectangle_split_3x3_fill
   case sf_rectangle_stack
+  case sf_rectangle_stack_and_person
+  case sf_rectangle_stack_and_person_fill
   case sf_rectangle_stack_badge_minus
   case sf_rectangle_stack_badge_person_crop
   case sf_rectangle_stack_badge_person_crop_fill
@@ -3596,56 +5937,102 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_rectangle_stack_fill
   case sf_rectangle_stack_fill_badge_minus
   case sf_rectangle_stack_fill_badge_plus
+  case sf_rectangle_stack_slash
+  case sf_rectangle_stack_slash_fill
   case sf_rectangle_tophalf_filled
-  case sf_rectangle_tophalf_inset_filled
-  case sf_rectangle_topthird_inset_filled
   case sf_rectangle_trailinghalf_filled
-  case sf_rectangle_trailinghalf_inset_filled
-  case sf_rectangle_trailinghalf_inset_filled_arrow_trailing
-  case sf_rectangle_trailingthird_inset_filled
   case sf_refrigerator
   case sf_refrigerator_fill
   case sf_repeat
   case sf_repeat_1
   case sf_repeat_1_circle
   case sf_repeat_1_circle_fill
+  case sf_repeat_badge_xmark
   case sf_repeat_circle
   case sf_repeat_circle_fill
   case sf_restart
   case sf_restart_circle
   case sf_restart_circle_fill
   case sf_retarder_brakesignal
+  case sf_retarder_brakesignal_and_exclamationmark
+  case sf_retarder_brakesignal_slash
   case sf_return
   case sf_return_left
   case sf_return_right
   case sf_rhombus
   case sf_rhombus_fill
+  case sf_richtext_page
+  case sf_richtext_page_fill
+  case sf_right
+  case sf_right_circle
+  case sf_right_circle_fill
+  case sf_righttriangle
+  case sf_righttriangle_fill
+  case sf_righttriangle_split_diagonal
+  case sf_righttriangle_split_diagonal_fill
+  case sf_ring
+  case sf_ring_dashed
+  case sf_ring_light
+  case sf_rm_button_horizontal
+  case sf_rm_button_horizontal_fill
   case sf_road_lane_arrowtriangle_2_inward
+  case sf_road_lane_arrowtriangle_2_outward
   case sf_road_lanes
   case sf_road_lanes_curved_left
   case sf_road_lanes_curved_right
+  case sf_robotic_vacuum
+  case sf_robotic_vacuum_and_arrowtriangle_up
+  case sf_robotic_vacuum_and_arrowtriangle_up_fill
+  case sf_robotic_vacuum_and_ellipsis
+  case sf_robotic_vacuum_and_ellipsis_fill
+  case sf_robotic_vacuum_fill
   case sf_roller_shade_closed
   case sf_roller_shade_open
   case sf_roman_shade_closed
   case sf_roman_shade_open
   case sf_rosette
   case sf_rotate_3d
+  case sf_rotate_3d_circle
+  case sf_rotate_3d_circle_fill
+  case sf_rotate_3d_fill
   case sf_rotate_left
   case sf_rotate_left_fill
   case sf_rotate_right
   case sf_rotate_right_fill
-  case sf_rt_rectangle_roundedtop
-  case sf_rt_rectangle_roundedtop_fill
+  case sf_rsb_button_angledbottom_horizontal_right
+  case sf_rsb_button_angledbottom_horizontal_right_fill
+  case sf_rt_button_roundedtop_horizontal
+  case sf_rt_button_roundedtop_horizontal_fill
+  case sf_rt_circle
+  case sf_rt_circle_fill
   case sf_rublesign
+  case sf_rublesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_rublesign_building_classical
+  case sf_rublesign_building_classical_fill
   case sf_rublesign_circle
   case sf_rublesign_circle_fill
+  case sf_rublesign_gauge_chart_lefthalf_righthalf
+  case sf_rublesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_rublesign_ring
+  case sf_rublesign_ring_dashed
   case sf_rublesign_square
   case sf_rublesign_square_fill
+  case sf_rugbyball
+  case sf_rugbyball_circle
+  case sf_rugbyball_circle_fill
+  case sf_rugbyball_fill
   case sf_ruler
   case sf_ruler_fill
   case sf_rupeesign
+  case sf_rupeesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_rupeesign_building_classical
+  case sf_rupeesign_building_classical_fill
   case sf_rupeesign_circle
   case sf_rupeesign_circle_fill
+  case sf_rupeesign_gauge_chart_lefthalf_righthalf
+  case sf_rupeesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_rupeesign_ring
+  case sf_rupeesign_ring_dashed
   case sf_rupeesign_square
   case sf_rupeesign_square_fill
   case sf_s_circle
@@ -3669,6 +6056,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_scissors_circle_fill
   case sf_scooter
   case sf_scope
+  case sf_scope_continuous
   case sf_screwdriver
   case sf_screwdriver_fill
   case sf_scribble
@@ -3682,25 +6070,41 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_selection_pin_in_out
   case sf_sensor
   case sf_sensor_fill
+  case sf_sensor_radiowaves_left_and_right
+  case sf_sensor_radiowaves_left_and_right_fill
   case sf_sensor_tag_radiowaves_forward
   case sf_sensor_tag_radiowaves_forward_fill
   case sf_server_rack
+  case sf_service_dog
+  case sf_service_dog_fill
   case sf_shadow
-  case sf_shared_with_you
-  case sf_shared_with_you_slash
+  case sf_sharedwithyou
+  case sf_sharedwithyou_circle
+  case sf_sharedwithyou_circle_fill
+  case sf_sharedwithyou_slash
   case sf_shareplay
   case sf_shareplay_slash
   case sf_shazam_logo
   case sf_shazam_logo_fill
   case sf_shekelsign
+  case sf_shekelsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_shekelsign_building_classical
+  case sf_shekelsign_building_classical_fill
   case sf_shekelsign_circle
   case sf_shekelsign_circle_fill
+  case sf_shekelsign_gauge_chart_lefthalf_righthalf
+  case sf_shekelsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_shekelsign_ring
+  case sf_shekelsign_ring_dashed
   case sf_shekelsign_square
   case sf_shekelsign_square_fill
   case sf_shield
   case sf_shield_fill
   case sf_shield_lefthalf_filled
+  case sf_shield_lefthalf_filled_badge_checkmark
   case sf_shield_lefthalf_filled_slash
+  case sf_shield_lefthalf_filled_trianglebadge_exclamationmark
+  case sf_shield_pattern_checkered
   case sf_shield_righthalf_filled
   case sf_shield_slash
   case sf_shield_slash_fill
@@ -3712,6 +6116,19 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_shippingbox_circle
   case sf_shippingbox_circle_fill
   case sf_shippingbox_fill
+  case sf_shoe
+  case sf_shoe_2
+  case sf_shoe_2_fill
+  case sf_shoe_arrow_trianglehead_up_and_down
+  case sf_shoe_arrow_trianglehead_up_and_down_fill
+  case sf_shoe_arrow_trianglehead_up_right
+  case sf_shoe_arrow_trianglehead_up_right_circle
+  case sf_shoe_arrow_trianglehead_up_right_circle_fill
+  case sf_shoe_arrow_trianglehead_up_right_fill
+  case sf_shoe_circle
+  case sf_shoe_circle_fill
+  case sf_shoe_fill
+  case sf_shoe_running_and_shadow_fill
   case sf_shoeprints_fill
   case sf_shower
   case sf_shower_fill
@@ -3730,6 +6147,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_sidebar_squares_right
   case sf_sidebar_squares_trailing
   case sf_sidebar_trailing
+  case sf_signal_meter_horizontal_bars_4
+  case sf_signal_meter_vertical_bars_4
   case sf_signature
   case sf_signpost_and_arrowtriangle_up
   case sf_signpost_and_arrowtriangle_up_circle
@@ -3751,32 +6170,62 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_simcard_2
   case sf_simcard_2_fill
   case sf_simcard_fill
+  case sf_singaporedollarsign
+  case sf_singaporedollarsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_singaporedollarsign_building_classical
+  case sf_singaporedollarsign_building_classical_fill
+  case sf_singaporedollarsign_circle
+  case sf_singaporedollarsign_circle_fill
+  case sf_singaporedollarsign_gauge_chart_lefthalf_righthalf
+  case sf_singaporedollarsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_singaporedollarsign_ring
+  case sf_singaporedollarsign_ring_dashed
+  case sf_singaporedollarsign_square
+  case sf_singaporedollarsign_square_fill
   case sf_sink
   case sf_sink_fill
+  case sf_siri
+  case sf_siri_badge_chart_bar
+  case sf_siri_gen1
+  case sf_siri_gen2
+  case sf_skateboard
+  case sf_skateboard_fill
   case sf_skew
+  case sf_skis
+  case sf_skis_fill
   case sf_slash_circle
   case sf_slash_circle_fill
   case sf_sleep
   case sf_sleep_circle
   case sf_sleep_circle_fill
-  case sf_slider_horizontal_2_gobackward
-  case sf_slider_horizontal_2_rectangle_and_arrow_triangle_2_circlepath
+  case sf_slider_horizontal_2_arrow_trianglehead_counterclockwise
+  case sf_slider_horizontal_2_rectangle_and_arrow_trianglehead_2_clockwise_rotate_90
+  case sf_slider_horizontal_2_square
   case sf_slider_horizontal_2_square_badge_arrow_down
   case sf_slider_horizontal_2_square_on_square
   case sf_slider_horizontal_3
+  case sf_slider_horizontal_below_circle_lefthalf_filled
+  case sf_slider_horizontal_below_circle_lefthalf_filled_inverse
+  case sf_slider_horizontal_below_circle_righthalf_filled
+  case sf_slider_horizontal_below_circle_righthalf_filled_inverse
   case sf_slider_horizontal_below_rectangle
   case sf_slider_horizontal_below_square_and_square_filled
   case sf_slider_horizontal_below_square_filled_and_square
+  case sf_slider_horizontal_below_sun_max
+  case sf_slider_horizontal_below_sun_min
   case sf_slider_vertical_3
   case sf_slowmo
   case sf_smallcircle_circle
   case sf_smallcircle_circle_fill
   case sf_smallcircle_filled_circle
   case sf_smallcircle_filled_circle_fill
+  case sf_smartphone
   case sf_smoke
   case sf_smoke_circle
   case sf_smoke_circle_fill
   case sf_smoke_fill
+  case sf_snowboard
+  case sf_snowboard_fill
   case sf_snowflake
   case sf_snowflake_circle
   case sf_snowflake_circle_fill
@@ -3797,12 +6246,21 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_space
   case sf_sparkle
   case sf_sparkle_magnifyingglass
+  case sf_sparkle_text_clipboard
+  case sf_sparkle_text_clipboard_fill
   case sf_sparkles
+  case sf_sparkles_2
   case sf_sparkles_rectangle_stack
   case sf_sparkles_rectangle_stack_fill
   case sf_sparkles_square_filled_on_square
   case sf_sparkles_tv
   case sf_sparkles_tv_fill
+  case sf_spatial_capture
+  case sf_spatial_capture_fill
+  case sf_spatial_capture_on_hexagon
+  case sf_spatial_capture_on_hexagon_fill
+  case sf_spatial_capture_slash
+  case sf_spatial_capture_slash_fill
   case sf_speaker
   case sf_speaker_badge_exclamationmark
   case sf_speaker_badge_exclamationmark_fill
@@ -3819,11 +6277,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_speaker_slash_fill
   case sf_speaker_square
   case sf_speaker_square_fill
+  case sf_speaker_trianglebadge_exclamationmark
+  case sf_speaker_trianglebadge_exclamationmark_fill
   case sf_speaker_wave_1
+  case sf_speaker_wave_1_arrowtriangles_up_right_down_left
   case sf_speaker_wave_1_fill
   case sf_speaker_wave_2
-  case sf_speaker_wave_2_bubble_left
-  case sf_speaker_wave_2_bubble_left_fill
+  case sf_speaker_wave_2_bubble
+  case sf_speaker_wave_2_bubble_fill
   case sf_speaker_wave_2_circle
   case sf_speaker_wave_2_circle_fill
   case sf_speaker_wave_2_fill
@@ -3831,9 +6292,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_speaker_wave_3_fill
   case sf_speaker_zzz
   case sf_speaker_zzz_fill
-  case sf_speedometer
   case sf_spigot
   case sf_spigot_fill
+  case sf_spoon_serving
   case sf_sportscourt
   case sf_sportscourt_circle
   case sf_sportscourt_circle_fill
@@ -3845,6 +6306,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square
   case sf_square_2_layers_3d
   case sf_square_2_layers_3d_bottom_filled
+  case sf_square_2_layers_3d_fill
   case sf_square_2_layers_3d_top_filled
   case sf_square_3_layers_3d
   case sf_square_3_layers_3d_bottom_filled
@@ -3858,16 +6320,27 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square_3_layers_3d_slash
   case sf_square_3_layers_3d_top_filled
   case sf_square_and_arrow_down
+  case sf_square_and_arrow_down_badge_checkmark
+  case sf_square_and_arrow_down_badge_checkmark_fill
+  case sf_square_and_arrow_down_badge_clock
+  case sf_square_and_arrow_down_badge_clock_fill
+  case sf_square_and_arrow_down_badge_xmark
+  case sf_square_and_arrow_down_badge_xmark_fill
   case sf_square_and_arrow_down_fill
   case sf_square_and_arrow_down_on_square
   case sf_square_and_arrow_down_on_square_fill
   case sf_square_and_arrow_up
+  case sf_square_and_arrow_up_badge_checkmark
+  case sf_square_and_arrow_up_badge_checkmark_fill
+  case sf_square_and_arrow_up_badge_clock
+  case sf_square_and_arrow_up_badge_clock_fill
   case sf_square_and_arrow_up_circle
   case sf_square_and_arrow_up_circle_fill
   case sf_square_and_arrow_up_fill
   case sf_square_and_arrow_up_on_square
   case sf_square_and_arrow_up_on_square_fill
   case sf_square_and_arrow_up_trianglebadge_exclamationmark
+  case sf_square_and_arrow_up_trianglebadge_exclamationmark_fill
   case sf_square_and_at_rectangle
   case sf_square_and_at_rectangle_fill
   case sf_square_and_line_vertical_and_square
@@ -3875,12 +6348,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square_and_pencil
   case sf_square_and_pencil_circle
   case sf_square_and_pencil_circle_fill
+  case sf_square_arrowtriangle_4_outward
+  case sf_square_badge_plus
+  case sf_square_badge_plus_fill
   case sf_square_bottomhalf_filled
-  case sf_square_bottomthird_inset_filled
   case sf_square_circle
   case sf_square_circle_fill
   case sf_square_dashed
-  case sf_square_dashed_inset_filled
+  case sf_square_dashed_micro
   case sf_square_dotted
   case sf_square_fill
   case sf_square_fill_and_line_vertical_and_square_fill
@@ -3906,14 +6381,13 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square_grid_3x3_middleleft_filled
   case sf_square_grid_3x3_middleright_filled
   case sf_square_grid_3x3_square
+  case sf_square_grid_3x3_square_badge_ellipsis
   case sf_square_grid_3x3_topleft_filled
   case sf_square_grid_3x3_topmiddle_filled
   case sf_square_grid_3x3_topright_filled
   case sf_square_grid_4x3_fill
-  case sf_square_inset_filled
-  case sf_square_leadingthird_inset_filled
+  case sf_square_grid_month
   case sf_square_lefthalf_filled
-  case sf_square_leftthird_inset_filled
   case sf_square_on_circle
   case sf_square_on_square
   case sf_square_on_square_badge_person_crop
@@ -3921,8 +6395,10 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square_on_square_dashed
   case sf_square_on_square_intersection_dashed
   case sf_square_on_square_squareshape_controlhandles
+  case sf_square_resize
+  case sf_square_resize_down
+  case sf_square_resize_up
   case sf_square_righthalf_filled
-  case sf_square_rightthird_inset_filled
   case sf_square_slash
   case sf_square_slash_fill
   case sf_square_split_1x2
@@ -3945,36 +6421,45 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_square_stack_3d_forward_dottedline
   case sf_square_stack_3d_forward_dottedline_fill
   case sf_square_stack_3d_up
-  case sf_square_stack_3d_up_badge_a
-  case sf_square_stack_3d_up_badge_a_fill
+  case sf_square_stack_3d_up_badge_automatic
+  case sf_square_stack_3d_up_badge_automatic_fill
   case sf_square_stack_3d_up_fill
   case sf_square_stack_3d_up_slash
   case sf_square_stack_3d_up_slash_fill
+  case sf_square_stack_3d_up_trianglebadge_exclamationmark
+  case sf_square_stack_3d_up_trianglebadge_exclamationmark_fill
   case sf_square_stack_fill
   case sf_square_text_square
   case sf_square_text_square_fill
   case sf_square_tophalf_filled
-  case sf_square_topthird_inset_filled
-  case sf_square_trailingthird_inset_filled
+  case sf_squareroot
   case sf_squares_below_rectangle
   case sf_squares_leading_rectangle
+  case sf_squares_leading_rectangle_fill
   case sf_squareshape
   case sf_squareshape_controlhandles_on_squareshape_controlhandles
-  case sf_squareshape_dashed_squareshape
-  case sf_squareshape_dotted_split_2x2
+  case sf_squareshape_dotted_squareshape
   case sf_squareshape_fill
+  case sf_squareshape_on_pattern_diagonalline
   case sf_squareshape_split_2x2
-  case sf_squareshape_split_2x2_dotted
+  case sf_squareshape_split_2x2_dotted_inside
+  case sf_squareshape_split_2x2_dotted_inside_and_outside
+  case sf_squareshape_split_2x2_dotted_outside
   case sf_squareshape_split_3x3
-  case sf_squareshape_squareshape_dashed
+  case sf_squareshape_squareshape_dotted
   case sf_stairs
   case sf_star
   case sf_star_bubble
   case sf_star_bubble_fill
+  case sf_star_calendar
   case sf_star_circle
   case sf_star_circle_fill
   case sf_star_fill
+  case sf_star_hexagon
+  case sf_star_hexagon_fill
   case sf_star_leadinghalf_filled
+  case sf_star_rectangle
+  case sf_star_rectangle_fill
   case sf_star_slash
   case sf_star_slash_fill
   case sf_star_square
@@ -3985,17 +6470,34 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_staroflife_circle
   case sf_staroflife_circle_fill
   case sf_staroflife_fill
+  case sf_staroflife_shield
+  case sf_staroflife_shield_fill
   case sf_steeringwheel
+  case sf_steeringwheel_and_hands
   case sf_steeringwheel_and_heat_waves
   case sf_steeringwheel_and_key
-  case sf_steeringwheel_and_lock
+  case sf_steeringwheel_and_liquid_wave
+  case sf_steeringwheel_arrow_trianglehead_counterclockwise_and_clockwise
+  case sf_steeringwheel_arrowtriangle_left
+  case sf_steeringwheel_arrowtriangle_right
+  case sf_steeringwheel_badge_exclamationmark
+  case sf_steeringwheel_badge_lock
+  case sf_steeringwheel_circle
+  case sf_steeringwheel_circle_fill
   case sf_steeringwheel_exclamationmark
   case sf_steeringwheel_road_lane
   case sf_steeringwheel_road_lane_dashed
   case sf_steeringwheel_slash
   case sf_sterlingsign
+  case sf_sterlingsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_sterlingsign_building_classical
+  case sf_sterlingsign_building_classical_fill
   case sf_sterlingsign_circle
   case sf_sterlingsign_circle_fill
+  case sf_sterlingsign_gauge_chart_lefthalf_righthalf
+  case sf_sterlingsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_sterlingsign_ring
+  case sf_sterlingsign_ring_dashed
   case sf_sterlingsign_square
   case sf_sterlingsign_square_fill
   case sf_stethoscope
@@ -4007,9 +6509,16 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_stop_fill
   case sf_stopwatch
   case sf_stopwatch_fill
+  case sf_storefront
+  case sf_storefront_circle
+  case sf_storefront_circle_fill
+  case sf_storefront_fill
   case sf_stove
   case sf_stove_fill
   case sf_strikethrough
+  case sf_strikethrough_double
+  case sf_stroke_line_diagonal
+  case sf_stroke_line_diagonal_slash
   case sf_stroller
   case sf_stroller_fill
   case sf_studentdesk
@@ -4024,14 +6533,22 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_suitcase
   case sf_suitcase_cart
   case sf_suitcase_cart_fill
+  case sf_suitcase_circle
+  case sf_suitcase_circle_fill
   case sf_suitcase_fill
   case sf_suitcase_rolling
+  case sf_suitcase_rolling_and_film
+  case sf_suitcase_rolling_and_film_circle
+  case sf_suitcase_rolling_and_film_circle_fill
+  case sf_suitcase_rolling_and_film_fill
+  case sf_suitcase_rolling_and_suitcase
+  case sf_suitcase_rolling_and_suitcase_circle
+  case sf_suitcase_rolling_and_suitcase_circle_fill
+  case sf_suitcase_rolling_and_suitcase_fill
+  case sf_suitcase_rolling_circle
+  case sf_suitcase_rolling_circle_fill
   case sf_suitcase_rolling_fill
   case sf_sum
-  case sf_sun_and_horizon
-  case sf_sun_and_horizon_circle
-  case sf_sun_and_horizon_circle_fill
-  case sf_sun_and_horizon_fill
   case sf_sun_dust
   case sf_sun_dust_circle
   case sf_sun_dust_circle_fill
@@ -4040,6 +6557,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_sun_haze_circle
   case sf_sun_haze_circle_fill
   case sf_sun_haze_fill
+  case sf_sun_horizon
+  case sf_sun_horizon_circle
+  case sf_sun_horizon_circle_fill
+  case sf_sun_horizon_fill
+  case sf_sun_lefthalf_filled
   case sf_sun_max
   case sf_sun_max_circle
   case sf_sun_max_circle_fill
@@ -4048,6 +6570,17 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_sun_max_trianglebadge_exclamationmark_fill
   case sf_sun_min
   case sf_sun_min_fill
+  case sf_sun_rain
+  case sf_sun_rain_circle
+  case sf_sun_rain_circle_fill
+  case sf_sun_rain_fill
+  case sf_sun_righthalf_filled
+  case sf_sun_snow
+  case sf_sun_snow_circle
+  case sf_sun_snow_circle_fill
+  case sf_sun_snow_fill
+  case sf_sunglasses
+  case sf_sunglasses_fill
   case sf_sunrise
   case sf_sunrise_circle
   case sf_sunrise_circle_fill
@@ -4056,6 +6589,9 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_sunset_circle
   case sf_sunset_circle_fill
   case sf_sunset_fill
+  case sf_surfboard
+  case sf_surfboard_fill
+  case sf_suspension_shock
   case sf_suv_side
   case sf_suv_side_air_circulate
   case sf_suv_side_air_circulate_fill
@@ -4063,6 +6599,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_suv_side_air_fresh_fill
   case sf_suv_side_and_exclamationmark
   case sf_suv_side_and_exclamationmark_fill
+  case sf_suv_side_arrow_left_and_right
+  case sf_suv_side_arrow_left_and_right_fill
   case sf_suv_side_arrowtriangle_down
   case sf_suv_side_arrowtriangle_down_fill
   case sf_suv_side_arrowtriangle_up
@@ -4071,12 +6609,47 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_suv_side_arrowtriangle_up_fill
   case sf_suv_side_fill
   case sf_suv_side_front_open
+  case sf_suv_side_front_open_crop
+  case sf_suv_side_front_open_crop_fill
   case sf_suv_side_front_open_fill
+  case sf_suv_side_hill_descent_control
+  case sf_suv_side_hill_descent_control_fill
+  case sf_suv_side_hill_down
+  case sf_suv_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle
+  case sf_suv_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle_fill
+  case sf_suv_side_hill_down_fill
+  case sf_suv_side_hill_up
+  case sf_suv_side_hill_up_fill
+  case sf_suv_side_lock
+  case sf_suv_side_lock_fill
+  case sf_suv_side_lock_open
+  case sf_suv_side_lock_open_fill
   case sf_suv_side_rear_open
+  case sf_suv_side_rear_open_crop
+  case sf_suv_side_rear_open_crop_fill
   case sf_suv_side_rear_open_fill
+  case sf_suv_side_roof_cargo_carrier
+  case sf_suv_side_roof_cargo_carrier_fill
+  case sf_suv_side_roof_cargo_carrier_slash
+  case sf_suv_side_roof_cargo_carrier_slash_fill
   case sf_swatchpalette
   case sf_swatchpalette_fill
+  case sf_swedishkronasign
+  case sf_swedishkronasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_swedishkronasign_building_classical
+  case sf_swedishkronasign_building_classical_fill
+  case sf_swedishkronasign_circle
+  case sf_swedishkronasign_circle_fill
+  case sf_swedishkronasign_gauge_chart_lefthalf_righthalf
+  case sf_swedishkronasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_swedishkronasign_ring
+  case sf_swedishkronasign_ring_dashed
+  case sf_swedishkronasign_square
+  case sf_swedishkronasign_square_fill
   case sf_swift
+  case sf_swiftdata
+  case sf_swirl_circle_righthalf_filled
+  case sf_swirl_circle_righthalf_filled_inverse
   case sf_switch_2
   case sf_switch_programmable
   case sf_switch_programmable_fill
@@ -4094,6 +6667,7 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_tablecells_badge_ellipsis
   case sf_tablecells_fill
   case sf_tablecells_fill_badge_ellipsis
+  case sf_tachometer
   case sf_tag
   case sf_tag_circle
   case sf_tag_circle_fill
@@ -4116,8 +6690,15 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_teletype_circle
   case sf_teletype_circle_fill
   case sf_tengesign
+  case sf_tengesign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_tengesign_building_classical
+  case sf_tengesign_building_classical_fill
   case sf_tengesign_circle
   case sf_tengesign_circle_fill
+  case sf_tengesign_gauge_chart_lefthalf_righthalf
+  case sf_tengesign_gauge_chart_leftthird_topthird_rightthird
+  case sf_tengesign_ring
+  case sf_tengesign_ring_dashed
   case sf_tengesign_square
   case sf_tengesign_square_fill
   case sf_tennis_racket
@@ -4135,44 +6716,70 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_tent_circle
   case sf_tent_circle_fill
   case sf_tent_fill
-  case sf_terminal
-  case sf_terminal_fill
   case sf_testtube_2
   case sf_text_aligncenter
   case sf_text_alignleft
   case sf_text_alignright
-  case sf_text_and_command_macwindow
+  case sf_text_and_command_interface_window
   case sf_text_append
   case sf_text_badge_checkmark
   case sf_text_badge_minus
   case sf_text_badge_plus
   case sf_text_badge_star
   case sf_text_badge_xmark
+  case sf_text_below_folder
+  case sf_text_below_folder_fill
   case sf_text_below_photo
   case sf_text_below_photo_fill
   case sf_text_book_closed
   case sf_text_book_closed_fill
   case sf_text_bubble
+  case sf_text_bubble_badge_clock
+  case sf_text_bubble_badge_clock_fill
+  case sf_text_bubble_badge_sparkles
+  case sf_text_bubble_badge_sparkles_fill
   case sf_text_bubble_fill
+  case sf_text_document
+  case sf_text_document_fill
   case sf_text_insert
   case sf_text_justify
   case sf_text_justify_leading
   case sf_text_justify_left
   case sf_text_justify_right
   case sf_text_justify_trailing
+  case sf_text_line_2_summary
+  case sf_text_line_2_summary_badge_xmark
+  case sf_text_line_3_summary
   case sf_text_line_first_and_arrowtriangle_forward
   case sf_text_line_last_and_arrowtriangle_forward
+  case sf_text_line_magnify
   case sf_text_magnifyingglass
+  case sf_text_menu
+  case sf_text_pad_header
+  case sf_text_pad_header_badge_clock
+  case sf_text_pad_header_badge_plus
+  case sf_text_pad_header_badge_waveform
+  case sf_text_page
+  case sf_text_page_and_line_vertical_and_text_page
+  case sf_text_page_badge_magnifyingglass
+  case sf_text_page_fill
+  case sf_text_page_slash
+  case sf_text_page_slash_fill
   case sf_text_quote
+  case sf_text_rectangle
+  case sf_text_rectangle_fill
+  case sf_text_rectangle_page
+  case sf_text_rectangle_page_fill
   case sf_text_redaction
+  case sf_text_square_filled
   case sf_text_viewfinder
   case sf_text_word_spacing
   case sf_textformat
-  case sf_textformat_12
-  case sf_textformat_123
-  case sf_textformat_abc
-  case sf_textformat_abc_dottedunderline
   case sf_textformat_alt
+  case sf_textformat_characters
+  case sf_textformat_characters_arrow_left_and_right
+  case sf_textformat_characters_dottedunderline
+  case sf_textformat_numbers
   case sf_textformat_size
   case sf_textformat_size_larger
   case sf_textformat_size_smaller
@@ -4184,8 +6791,12 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_theatermasks_circle
   case sf_theatermasks_circle_fill
   case sf_theatermasks_fill
+  case sf_thermometer_and_ellipsis
   case sf_thermometer_and_liquid_waves
+  case sf_thermometer_and_liquid_waves_snowflake
+  case sf_thermometer_and_liquid_waves_trianglebadge_exclamationmark
   case sf_thermometer_brakesignal
+  case sf_thermometer_gauge_open
   case sf_thermometer_high
   case sf_thermometer_low
   case sf_thermometer_medium
@@ -4197,15 +6808,31 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_thermometer_sun_circle
   case sf_thermometer_sun_circle_fill
   case sf_thermometer_sun_fill
+  case sf_thermometer_tirepressure
   case sf_thermometer_transmission
+  case sf_thermometer_variable
+  case sf_thermometer_variable_and_figure
+  case sf_thermometer_variable_and_figure_circle
+  case sf_thermometer_variable_and_figure_circle_fill
+  case sf_thermometer_variable_badge_clock
+  case sf_thermometer_variable_badge_play
   case sf_ticket
+  case sf_ticket_circle
+  case sf_ticket_circle_fill
   case sf_ticket_fill
+  case sf_ticket_perforated
+  case sf_ticket_perforated_fill
   case sf_timelapse
+  case sf_timelapse_badge_automatic
   case sf_timeline_selection
   case sf_timer
   case sf_timer_circle
   case sf_timer_circle_fill
+  case sf_timer_slash
   case sf_timer_square
+  case sf_tire
+  case sf_tire_badge_snowflake
+  case sf_tirepressure
   case sf_togglepower
   case sf_toilet
   case sf_toilet_circle
@@ -4215,17 +6842,30 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_tornado_circle
   case sf_tornado_circle_fill
   case sf_tortoise
+  case sf_tortoise_circle
+  case sf_tortoise_circle_fill
   case sf_tortoise_fill
   case sf_torus
   case sf_touchid
+  case sf_tow_hitch
+  case sf_tow_hitch_exclamationmark
+  case sf_tow_hitch_exclamationmark_fill
+  case sf_tow_hitch_fill
+  case sf_traction_control_tirepressure
+  case sf_traction_control_tirepressure_exclamationmark
+  case sf_traction_control_tirepressure_slash
   case sf_train_side_front_car
   case sf_train_side_middle_car
   case sf_train_side_rear_car
   case sf_tram
+  case sf_tram_card
+  case sf_tram_card_fill
   case sf_tram_circle
   case sf_tram_circle_fill
   case sf_tram_fill
   case sf_tram_fill_tunnel
+  case sf_translate
+  case sf_translate_fill
   case sf_transmission
   case sf_trapezoid_and_line_horizontal
   case sf_trapezoid_and_line_horizontal_fill
@@ -4250,6 +6890,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_tray_and_arrow_down_fill
   case sf_tray_and_arrow_up
   case sf_tray_and_arrow_up_fill
+  case sf_tray_badge
+  case sf_tray_badge_fill
   case sf_tray_circle
   case sf_tray_circle_fill
   case sf_tray_fill
@@ -4264,10 +6906,11 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_triangle_circle
   case sf_triangle_circle_fill
   case sf_triangle_fill
-  case sf_triangle_inset_filled
   case sf_triangle_lefthalf_filled
   case sf_triangle_righthalf_filled
   case sf_triangle_tophalf_filled
+  case sf_triangleshape
+  case sf_triangleshape_fill
   case sf_trophy
   case sf_trophy_circle
   case sf_trophy_circle_fill
@@ -4275,50 +6918,128 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_tropicalstorm
   case sf_tropicalstorm_circle
   case sf_tropicalstorm_circle_fill
+  case sf_truck_box
+  case sf_truck_box_badge_clock
+  case sf_truck_box_badge_clock_fill
+  case sf_truck_box_fill
+  case sf_truck_pickup_side
+  case sf_truck_pickup_side_air_circulate
+  case sf_truck_pickup_side_air_circulate_fill
+  case sf_truck_pickup_side_air_fresh
+  case sf_truck_pickup_side_air_fresh_fill
+  case sf_truck_pickup_side_and_exclamationmark
+  case sf_truck_pickup_side_and_exclamationmark_fill
+  case sf_truck_pickup_side_arrow_left_and_right
+  case sf_truck_pickup_side_arrow_left_and_right_fill
+  case sf_truck_pickup_side_arrowtriangle_down
+  case sf_truck_pickup_side_arrowtriangle_down_fill
+  case sf_truck_pickup_side_arrowtriangle_up
+  case sf_truck_pickup_side_arrowtriangle_up_arrowtriangle_down
+  case sf_truck_pickup_side_arrowtriangle_up_arrowtriangle_down_fill
+  case sf_truck_pickup_side_arrowtriangle_up_fill
+  case sf_truck_pickup_side_fill
+  case sf_truck_pickup_side_front_open
+  case sf_truck_pickup_side_front_open_crop
+  case sf_truck_pickup_side_front_open_crop_fill
+  case sf_truck_pickup_side_front_open_fill
+  case sf_truck_pickup_side_hill_down
+  case sf_truck_pickup_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle
+  case sf_truck_pickup_side_hill_down_and_gauge_open_with_lines_needle_25percent_and_arrowtriangle_fill
+  case sf_truck_pickup_side_hill_down_fill
+  case sf_truck_pickup_side_hill_up
+  case sf_truck_pickup_side_hill_up_fill
+  case sf_truck_pickup_side_lock
+  case sf_truck_pickup_side_lock_fill
+  case sf_truck_pickup_side_lock_open
+  case sf_truck_pickup_side_lock_open_fill
+  case sf_truck_side_hill_descent_control
+  case sf_truck_side_hill_descent_control_fill
+  case sf_truck_side_roof_cargo_carrier
+  case sf_truck_side_roof_cargo_carrier_fill
+  case sf_truck_side_roof_cargo_carrier_slash
+  case sf_truck_side_roof_cargo_carrier_slash_fill
+  case sf_tsa
+  case sf_tsa_circle
+  case sf_tsa_circle_fill
+  case sf_tsa_slash
   case sf_tshirt
+  case sf_tshirt_circle
+  case sf_tshirt_circle_fill
   case sf_tshirt_fill
   case sf_tugriksign
+  case sf_tugriksign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_tugriksign_building_classical
+  case sf_tugriksign_building_classical_fill
   case sf_tugriksign_circle
   case sf_tugriksign_circle_fill
+  case sf_tugriksign_gauge_chart_lefthalf_righthalf
+  case sf_tugriksign_gauge_chart_leftthird_topthird_rightthird
+  case sf_tugriksign_ring
+  case sf_tugriksign_ring_dashed
   case sf_tugriksign_square
   case sf_tugriksign_square_fill
   case sf_tuningfork
   case sf_turkishlirasign
+  case sf_turkishlirasign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_turkishlirasign_building_classical
+  case sf_turkishlirasign_building_classical_fill
   case sf_turkishlirasign_circle
   case sf_turkishlirasign_circle_fill
+  case sf_turkishlirasign_gauge_chart_lefthalf_righthalf
+  case sf_turkishlirasign_gauge_chart_leftthird_topthird_rightthird
+  case sf_turkishlirasign_ring
+  case sf_turkishlirasign_ring_dashed
   case sf_turkishlirasign_square
   case sf_turkishlirasign_square_fill
   case sf_tv
   case sf_tv_and_hifispeaker_fill
   case sf_tv_and_mediabox
   case sf_tv_and_mediabox_fill
+  case sf_tv_badge_wifi
+  case sf_tv_badge_wifi_fill
   case sf_tv_circle
   case sf_tv_circle_fill
   case sf_tv_fill
-  case sf_tv_inset_filled
+  case sf_tv_slash
+  case sf_tv_slash_fill
   case sf_u_circle
   case sf_u_circle_fill
   case sf_u_square
   case sf_u_square_fill
   case sf_uiwindow_split_2x1
   case sf_umbrella
+  case sf_umbrella_circle
+  case sf_umbrella_circle_fill
   case sf_umbrella_fill
+  case sf_umbrella_gauge_open
   case sf_umbrella_percent
   case sf_umbrella_percent_fill
+  case sf_umbrella_sensor_tag_radiowaves_left_and_right
+  case sf_umbrella_sensor_tag_radiowaves_left_and_right_fill
   case sf_underline
+  case sf_underline_double
   case sf_v_circle
   case sf_v_circle_fill
   case sf_v_square
   case sf_v_square_fill
+  case sf_vent_airflow_diffused
+  case sf_vent_airflow_focused
+  case sf_vent_airflow_manual
+  case sf_vent_airflow_oscillating
+  case sf_vent_heat_waves_upward
   case sf_vial_viewfinder
   case sf_video
-  case sf_video_and_waveform
-  case sf_video_and_waveform_fill
   case sf_video_badge_checkmark
   case sf_video_badge_ellipsis
   case sf_video_badge_plus
-  case sf_video_bubble_left
-  case sf_video_bubble_left_fill
+  case sf_video_badge_questionmark
+  case sf_video_badge_questionmark_fill
+  case sf_video_badge_shield_exclamationmark
+  case sf_video_badge_shield_exclamationmark_fill
+  case sf_video_badge_waveform
+  case sf_video_badge_waveform_fill
+  case sf_video_bubble
+  case sf_video_bubble_fill
   case sf_video_circle
   case sf_video_circle_fill
   case sf_video_doorbell
@@ -4328,6 +7049,8 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_video_fill_badge_ellipsis
   case sf_video_fill_badge_plus
   case sf_video_slash
+  case sf_video_slash_circle
+  case sf_video_slash_circle_fill
   case sf_video_slash_fill
   case sf_video_square
   case sf_video_square_fill
@@ -4336,8 +7059,30 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_view_2d
   case sf_view_3d
   case sf_viewfinder
+  case sf_viewfinder_and_person
   case sf_viewfinder_circle
   case sf_viewfinder_circle_fill
+  case sf_viewfinder_rectangular
+  case sf_viewfinder_trianglebadge_exclamationmark
+  case sf_vision_pro
+  case sf_vision_pro_and_arrow_forward
+  case sf_vision_pro_and_arrow_forward_fill
+  case sf_vision_pro_badge_checkmark
+  case sf_vision_pro_badge_checkmark_fill
+  case sf_vision_pro_badge_exclamationmark
+  case sf_vision_pro_badge_exclamationmark_fill
+  case sf_vision_pro_badge_play
+  case sf_vision_pro_badge_play_fill
+  case sf_vision_pro_circle
+  case sf_vision_pro_circle_fill
+  case sf_vision_pro_fill
+  case sf_vision_pro_slash
+  case sf_vision_pro_slash_circle
+  case sf_vision_pro_slash_circle_fill
+  case sf_vision_pro_slash_fill
+  case sf_vision_pro_trianglebadge_exclamationmark
+  case sf_vision_pro_trianglebadge_exclamationmark_fill
+  case sf_voiceover
   case sf_volleyball
   case sf_volleyball_circle
   case sf_volleyball_circle_fill
@@ -4349,23 +7094,47 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_wake
   case sf_wake_circle
   case sf_wake_circle_fill
+  case sf_wallet_bifold
+  case sf_wallet_bifold_fill
   case sf_wallet_pass
   case sf_wallet_pass_fill
+  case sf_wallet_sensor_tag_radiowaves_left_and_right
+  case sf_wallet_sensor_tag_radiowaves_left_and_right_fill
+  case sf_wand_and_outline
+  case sf_wand_and_outline_inverse
   case sf_wand_and_rays
   case sf_wand_and_rays_inverse
-  case sf_wand_and_stars
-  case sf_wand_and_stars_inverse
+  case sf_wand_and_sparkles
+  case sf_wand_and_sparkles_inverse
+  case sf_warninglight
+  case sf_warninglight_fill
   case sf_washer
+  case sf_washer_circle
+  case sf_washer_circle_fill
   case sf_washer_fill
+  case sf_watch_analog
   case sf_watchface_applewatch_case
   case sf_water_waves
-  case sf_water_waves_and_arrow_down
-  case sf_water_waves_and_arrow_down_trianglebadge_exclamationmark
-  case sf_water_waves_and_arrow_up
+  case sf_water_waves_and_arrow_trianglehead_down
+  case sf_water_waves_and_arrow_trianglehead_down_trianglebadge_exclamationmark
+  case sf_water_waves_and_arrow_trianglehead_up
   case sf_water_waves_slash
+  case sf_waterbottle
+  case sf_waterbottle_fill
   case sf_wave_3_backward
   case sf_wave_3_backward_circle
   case sf_wave_3_backward_circle_fill
+  case sf_wave_3_down
+  case sf_wave_3_down_car_side
+  case sf_wave_3_down_car_side_fill
+  case sf_wave_3_down_circle
+  case sf_wave_3_down_circle_fill
+  case sf_wave_3_down_convertible_side
+  case sf_wave_3_down_convertible_side_fill
+  case sf_wave_3_down_pickup_side
+  case sf_wave_3_down_pickup_side_fill
+  case sf_wave_3_down_suv_side
+  case sf_wave_3_down_suv_side_fill
   case sf_wave_3_forward
   case sf_wave_3_forward_circle
   case sf_wave_3_forward_circle_fill
@@ -4375,27 +7144,56 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_wave_3_right
   case sf_wave_3_right_circle
   case sf_wave_3_right_circle_fill
+  case sf_wave_3_up
+  case sf_wave_3_up_circle
+  case sf_wave_3_up_circle_fill
   case sf_waveform
-  case sf_waveform_and_magnifyingglass
-  case sf_waveform_and_mic
+  case sf_waveform_and_person
+  case sf_waveform_badge_checkmark
   case sf_waveform_badge_exclamationmark
+  case sf_waveform_badge_magnifyingglass
+  case sf_waveform_badge_microphone
   case sf_waveform_badge_minus
   case sf_waveform_badge_plus
+  case sf_waveform_badge_xmark
   case sf_waveform_circle
   case sf_waveform_circle_fill
+  case sf_waveform_low
+  case sf_waveform_mid
   case sf_waveform_path
   case sf_waveform_path_badge_minus
   case sf_waveform_path_badge_plus
   case sf_waveform_path_ecg
+  case sf_waveform_path_ecg_magnifyingglass
   case sf_waveform_path_ecg_rectangle
   case sf_waveform_path_ecg_rectangle_fill
+  case sf_waveform_path_ecg_text
+  case sf_waveform_path_ecg_text_clipboard
+  case sf_waveform_path_ecg_text_clipboard_fill
+  case sf_waveform_path_ecg_text_page
+  case sf_waveform_path_ecg_text_page_fill
   case sf_waveform_slash
   case sf_web_camera
   case sf_web_camera_fill
+  case sf_wheelchair
+  case sf_widget_extralarge
+  case sf_widget_extralarge_badge_plus
+  case sf_widget_grid_2x1_rectangle
+  case sf_widget_grid_2x1_rectangle_fill
+  case sf_widget_large
+  case sf_widget_large_badge_plus
+  case sf_widget_medium
+  case sf_widget_medium_badge_plus
+  case sf_widget_small
+  case sf_widget_small_badge_exclamationmark
+  case sf_widget_small_badge_plus
   case sf_wifi
+  case sf_wifi_badge_lock
   case sf_wifi_circle
   case sf_wifi_circle_fill
   case sf_wifi_exclamationmark
+  case sf_wifi_exclamationmark_circle
+  case sf_wifi_exclamationmark_circle_fill
   case sf_wifi_router
   case sf_wifi_router_fill
   case sf_wifi_slash
@@ -4435,11 +7233,19 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_windshield_rear_and_wiper_and_spray
   case sf_windshield_rear_and_wiper_exclamationmark
   case sf_windshield_rear_and_wiper_intermittent
+  case sf_windsock
   case sf_wineglass
   case sf_wineglass_fill
   case sf_wonsign
+  case sf_wonsign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_wonsign_building_classical
+  case sf_wonsign_building_classical_fill
   case sf_wonsign_circle
   case sf_wonsign_circle_fill
+  case sf_wonsign_gauge_chart_lefthalf_righthalf
+  case sf_wonsign_gauge_chart_leftthird_topthird_rightthird
+  case sf_wonsign_ring
+  case sf_wonsign_ring_dashed
   case sf_wonsign_square
   case sf_wonsign_square_fill
   case sf_wrench_adjustable
@@ -4452,7 +7258,6 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_x_circle_fill
   case sf_x_square
   case sf_x_square_fill
-  case sf_x_squareroot
   case sf_xbox_logo
   case sf_xmark
   case sf_xmark_app
@@ -4462,11 +7267,14 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_xmark_bin_circle_fill
   case sf_xmark_bin_fill
   case sf_xmark_circle
+  case sf_xmark_circle_badge_airplane
+  case sf_xmark_circle_badge_airplane_fill
   case sf_xmark_circle_fill
   case sf_xmark_diamond
   case sf_xmark_diamond_fill
   case sf_xmark_icloud
   case sf_xmark_icloud_fill
+  case sf_xmark_interface_window
   case sf_xmark_octagon
   case sf_xmark_octagon_fill
   case sf_xmark_rectangle
@@ -4479,23 +7287,37 @@ public enum SFSymbol: String, CaseIterable, Codable, Sendable {
   case sf_xmark_shield_fill
   case sf_xmark_square
   case sf_xmark_square_fill
+  case sf_xmark_triangle_circle_square
+  case sf_xmark_triangle_circle_square_fill
+  case sf_xmark_viewfinder
   case sf_xserve
+  case sf_xserve_raid
   case sf_y_circle
   case sf_y_circle_fill
   case sf_y_square
   case sf_y_square_fill
   case sf_yensign
+  case sf_yensign_arrow_trianglehead_counterclockwise_rotate_90
+  case sf_yensign_building_classical
+  case sf_yensign_building_classical_fill
   case sf_yensign_circle
   case sf_yensign_circle_fill
+  case sf_yensign_gauge_chart_lefthalf_righthalf
+  case sf_yensign_gauge_chart_leftthird_topthird_rightthird
+  case sf_yensign_ring
+  case sf_yensign_ring_dashed
   case sf_yensign_square
   case sf_yensign_square_fill
+  case sf_yieldsign
+  case sf_yieldsign_fill
   case sf_z_circle
   case sf_z_circle_fill
   case sf_z_square
   case sf_z_square_fill
-  case sf_zl_rectangle_roundedtop
-  case sf_zl_rectangle_roundedtop_fill
-  case sf_zr_rectangle_roundedtop
-  case sf_zr_rectangle_roundedtop_fill
+  case sf_zipper_page
+  case sf_zl_button_roundedtop_horizontal
+  case sf_zl_button_roundedtop_horizontal_fill
+  case sf_zr_button_roundedtop_horizontal
+  case sf_zr_button_roundedtop_horizontal_fill
   case sf_zzz
 }

@@ -10,6 +10,7 @@ categories=(
   communication
   connectivity
   devices
+  draw
   editing
   fitness
   gaming
@@ -18,6 +19,7 @@ categories=(
   human
   indices
   keyboard
+  maps
   maths
   media
   multicolour
